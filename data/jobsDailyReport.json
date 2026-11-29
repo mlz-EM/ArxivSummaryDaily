@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T09:24:36-05:00",
+  "generatedAt": "2026-11-29T09:30:52-05:00",
   "model": "gemini-3.6-flash",
-  "runId": "46153673566",
+  "runId": "46272003361",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.6-flash"
@@ -13,21 +13,62 @@
       "nextModel": "gemini-3.6-flash"
     }
   ],
-  "inputJobs": 140,
-  "alreadyProcessed": 138,
-  "prefiltered": 1,
+  "inputJobs": 200,
+  "alreadyProcessed": 181,
+  "prefiltered": 11,
   "prefilterReasons": {
-    "clinical_or_health": 1
+    "non_tenure_track": 3,
+    "clinical_or_health": 8
   },
-  "accepted": 0,
-  "rejected": 1,
+  "accepted": 2,
+  "rejected": 6,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.linkedin.com/jobs/view/4491518798",
+      "url": "https://www.linkedin.com/jobs/view/4496083085",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4496069638",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4494758652",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4494477613",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4493982196",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4494308881",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4492922577",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4492528732",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491177563",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491749648",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4487084243",
       "reason": "clinical_or_health"
     }
   ]

@@ -2,7 +2,7 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.6-flash",
-    "generatedAt": "2026-11-28T09:26:35-05:00",
+    "generatedAt": "2026-11-29T09:31:17-05:00",
     "source": "Chronicle Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from The Chronicle of Higher Education Jobs.",
@@ -11,6 +11,34 @@
   },
   "items": [
     {
+      "id": "jobs-38071601",
+      "title": "Open Rank Professor (Tenure-Track/Tenured) in Biomedical Engineering Quantitative Systems",
+      "url": "https://jobs.chronicle.com/job/38071601",
+      "date": "2026-11-29",
+      "location": "University of Delaware at Delaware, United States",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "jobs-38071593",
+      "title": "Assistant Professor",
+      "url": "https://jobs.chronicle.com/job/38071593",
+      "date": "2026-11-28",
+      "location": "University of North Carolina Wilmington at Wilmington, NC, US",
+      "description": "Tenure-track Assistant Professor in geology focusing on igneous or metamorphic petrology, mineralogy, and high-temperature geochemistry.",
+      "fitScore": 1,
+      "isNew": true,
+      "keywords": [
+        "geology",
+        "mineralogy",
+        "petrology",
+        "geochemistry",
+        "electron microscopy"
+      ]
+    },
+    {
       "id": "jobs-38071555",
       "title": "Tenure-Track Assistant Professor in Mechatronics and Robotic Systems",
       "url": "https://jobs.chronicle.com/job/38071555",
@@ -18,7 +46,7 @@
       "location": "American University of Beirut at Beirut, LB",
       "description": "Tenure-track assistant professor position in mechatronics and intelligent robotic systems with focus on dynamics and control.",
       "fitScore": 1,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "mechatronics",
         "robotics",
@@ -35,7 +63,7 @@
       "location": "American University of Beirut at Beirut, LB",
       "description": "Tenure-track position focused on experimental fluid mechanics, thermofluids, heat transfer, and advanced flow diagnostics.",
       "fitScore": 1,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "experimental fluid mechanics",
         "heat transfer",
@@ -52,7 +80,7 @@
       "location": "University of Hong Kong at Hong Kong, HK",
       "description": "Tenure-track positions in chemistry covering functional materials, operando characterization, physical chemistry, and computational materials.",
       "fitScore": 3,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "functional materials",
         "materials characterization",
@@ -69,7 +97,7 @@
       "location": "University of Macau at Macau (MO)",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -80,7 +108,7 @@
       "location": "University of Hong Kong at Hong Kong",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -91,7 +119,7 @@
       "location": "Emeritus at Hyderabad, Andhra Pradesh (IN)",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -102,7 +130,7 @@
       "location": "Emeritus at Hyderabad, Andhra Pradesh (IN)",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -113,7 +141,7 @@
       "location": "California State University - Fresno at Fresno, California, United States",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -124,29 +152,7 @@
       "location": "Marist University at Poughkeepsie, New York, United States",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "jobs-38071511",
-      "title": "Assistant Professor of Autism",
-      "url": "https://jobs.chronicle.com/job/38071511",
-      "date": "2026-11-25",
-      "location": "Georgia State University at Atlanta, Georgia, United States",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "jobs-38071515",
-      "title": "Assistant/Associate Professor",
-      "url": "https://jobs.chronicle.com/job/38071515",
-      "date": "2026-11-23",
-      "location": "Elizabeth City State University at Elizabeth City, North Carolina, United States",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -226,6 +232,17 @@
       "url": "https://jobs.chronicle.com/job/38071460",
       "date": "2026-11-26",
       "location": "Emeritus at Hyderabad, Andhra Pradesh (IN)",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "jobs-38071511",
+      "title": "Assistant Professor of Autism",
+      "url": "https://jobs.chronicle.com/job/38071511",
+      "date": "2026-11-25",
+      "location": "Georgia State University at Atlanta, Georgia, United States",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -919,6 +936,17 @@
       "url": "https://jobs.chronicle.com/job/38070600",
       "date": "2026-11-24",
       "location": "University of Massachusetts Lowell at Lowell, Massachusetts (US)",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "jobs-38071515",
+      "title": "Assistant/Associate Professor",
+      "url": "https://jobs.chronicle.com/job/38071515",
+      "date": "2026-11-23",
+      "location": "Elizabeth City State University at Elizabeth City, North Carolina, United States",
       "description": "",
       "fitScore": 0,
       "isNew": false,

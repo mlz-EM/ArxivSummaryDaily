@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T09:26:35-05:00",
+  "generatedAt": "2026-11-29T09:31:16-05:00",
   "model": "gemini-3.6-flash",
-  "runId": "46153673566",
+  "runId": "46272003361",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.6-flash"
@@ -13,12 +13,12 @@
       "nextModel": "gemini-3.6-flash"
     }
   ],
-  "inputJobs": 11,
+  "inputJobs": 2,
   "alreadyProcessed": 0,
   "prefiltered": 0,
   "prefilterReasons": {},
-  "accepted": 3,
-  "rejected": 8,
+  "accepted": 1,
+  "rejected": 1,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
