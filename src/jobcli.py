@@ -3,17 +3,22 @@
 import argparse
 import json
 import os
+import re
+import time
+from collections import Counter
 from pathlib import Path
 from typing import Any, Dict, List
 
 from jobspy import scrape_jobs
 
 from config.settings import JOB_CONFIG, LLM_CONFIG, OUTPUT_DIR
+from .apify_jobs import fetch_google_jobs
 from .job_summarizer import JobSummarizer
 
 
 PENDING_FILENAME = "jobSpyJobsPending.json"
 PENDING_SCHEMA_VERSION = 1
+LINKEDIN_COOLDOWNS_SECONDS = (300, 600, 900)
 
 
 def _build_parser() -> argparse.ArgumentParser:
@@ -101,17 +106,57 @@ def _records_from_dataframe(jobs: Any) -> List[Dict[str, Any]]:
     return json.loads(ordered.to_json(orient="records", date_format="iso"))
 
 
+def _jobspy_results(config):
+    jobs = scrape_jobs(**config)
+    errors = dict(getattr(jobs, "attrs", {}).get("errors", {}))
+    return _records_from_dataframe(jobs), errors
+
+
+def _scan_jobspy(config):
+    records, errors = _jobspy_results(config)
+    yield records, errors
+
+    for delay in LINKEDIN_COOLDOWNS_SECONDS:
+        if not re.search(r"\b429\b", errors.get("linkedin", "")):
+            break
+
+        print(f"LinkedIn returned HTTP 429. Retrying LinkedIn in {delay // 60} minutes.")
+        time.sleep(delay)
+        records, retry_errors = _jobspy_results({**config, "site_name": ["linkedin"]})
+        errors.pop("linkedin", None)
+        errors.update(retry_errors)
+        yield records, errors
+
+
 def scan(output_dir: str, source: str) -> int:
     """Scrape one provider group and append its records to the shared queue."""
     try:
-        jobs = scrape_jobs(**_config_for_source(source))
-        incoming = _records_from_dataframe(jobs)
+        config = _config_for_source(source)
         path = _pending_path(output_dir)
-        pending = _merge_pending_jobs(_load_pending_jobs(path), incoming)
-        _write_pending_jobs(path, pending)
+        pending = _load_pending_jobs(path)
+        incoming = []
+        if source == "google":
+            batches = [(fetch_google_jobs(config), {})]
+        else:
+            batches = _scan_jobspy(config)
+        for records, errors in batches:
+            incoming = _merge_pending_jobs(incoming, records)
+            pending = _merge_pending_jobs(pending, records)
+            _write_pending_jobs(path, pending)
     except Exception as exc:
         print(f"::warning::JobSpy {source} scan failed; its existing queue was retained: {exc}")
         return 0
+
+    counts = Counter(job.get("site") for job in incoming)
+    for site in config["site_name"]:
+        name = str(site).lower()
+        if name in errors:
+            print(
+                f"::warning::JobSpy {name} scan incomplete (result count {counts[name]}). "
+                "See the provider error above."
+            )
+        else:
+            print(f"JobSpy {name} result count was {counts[name]}.")
 
     print(
         f"JobSpy {source} scan fetched {len(incoming)} jobs; "

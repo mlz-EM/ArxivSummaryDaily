@@ -9,7 +9,8 @@ on:
   
 jobs:
   build:
-    timeout-minutes: 120
+    # Keep time for summarization and publishing after a full LinkedIn cooldown.
+    timeout-minutes: 155
     env:
       LLM_MODEL: gemini-3.8-flash
       LLM_FALLBACK_MODELS: gemini-3.6-flash,gemini-3.5-flash-lite
@@ -93,6 +94,8 @@ jobs:
       - name: Scrape Google Jobs
         id: scrape-jobspy-google
         continue-on-error: true
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: jobsummary scan --source google
 
       - name: Discover new Interfolio jobs

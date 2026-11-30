@@ -21,8 +21,8 @@ class TestJobCli(unittest.TestCase):
 
             with mock.patch.object(
                 jobcli,
-                "scrape_jobs",
-                side_effect=RuntimeError("provider returned HTTP 429"),
+                "fetch_google_jobs",
+                side_effect=RuntimeError("Apify returned HTTP 429"),
             ), mock.patch.object(jobcli, "JobSummarizer") as summarizer_cls, mock.patch(
                 "builtins.print"
             ) as print_mock:
@@ -52,16 +52,12 @@ class TestJobCli(unittest.TestCase):
                 }
             ]
         )
-        google_jobs = pd.DataFrame(
-            [
-                {
-                    "id": "go-1",
-                    "site": "google",
-                    "date_posted": "2026-09-03",
-                    "job_url": "https://example.com/google-1",
-                }
-            ]
-        )
+        google_jobs = [{
+            "id": "go-1",
+            "site": "google",
+            "date_posted": "2026-09-03",
+            "job_url": "https://example.com/google-1",
+        }]
         config = {
             "site_name": ["indeed", "linkedin", "google"],
             "search_term": "professor",
@@ -71,8 +67,10 @@ class TestJobCli(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, mock.patch.object(
             jobcli, "JOB_CONFIG", config
         ), mock.patch.object(
-            jobcli, "scrape_jobs", side_effect=[other_jobs, google_jobs]
-        ) as scrape_mock:
+            jobcli, "scrape_jobs", return_value=other_jobs
+        ) as scrape_mock, mock.patch.object(
+            jobcli, "fetch_google_jobs", return_value=google_jobs
+        ) as google_mock:
             self.assertEqual(
                 jobcli.main(["--output-dir", directory, "scan", "--source", "other"]),
                 0,
@@ -89,11 +87,62 @@ class TestJobCli(unittest.TestCase):
         self.assertEqual(
             {job["site"] for job in payload["jobs"]}, {"google", "linkedin"}
         )
-        other_config = scrape_mock.call_args_list[0].kwargs
-        google_config = scrape_mock.call_args_list[1].kwargs
+        other_config = scrape_mock.call_args.kwargs
+        google_config = google_mock.call_args.args[0]
         self.assertEqual(other_config["site_name"], ["indeed", "linkedin"])
         self.assertNotIn("google_search_term", other_config)
         self.assertEqual(google_config["site_name"], ["google"])
+
+    def test_linkedin_cooldowns_stop_at_30_minutes_and_preserve_indeed(self):
+        indeed_job = {
+            "site": "indeed",
+            "date_posted": "2026-09-02",
+            "job_url": "https://example.com/indeed-1",
+        }
+        other_jobs = pd.DataFrame([indeed_job])
+        other_jobs.attrs["errors"] = {"linkedin": "HTTP 429"}
+        linkedin_jobs = pd.DataFrame()
+        linkedin_jobs.attrs["errors"] = {"linkedin": "HTTP 429"}
+
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(
+            jobcli, "JOB_CONFIG", {"site_name": ["indeed", "linkedin", "google"]}
+        ), mock.patch.object(
+            jobcli, "scrape_jobs", side_effect=[other_jobs] + [linkedin_jobs] * 3
+        ) as scrape_mock, mock.patch.object(
+            jobcli.time, "sleep"
+        ) as sleep_mock, mock.patch("builtins.print") as print_mock:
+            self.assertEqual(jobcli.scan(directory, "other"), 0)
+            pending = jobcli._load_pending_jobs(Path(directory) / jobcli.PENDING_FILENAME)
+
+        self.assertEqual(pending, [indeed_job])
+        self.assertEqual(sleep_mock.call_args_list, [mock.call(300), mock.call(600), mock.call(900)])
+        self.assertEqual(
+            [call.kwargs["site_name"] for call in scrape_mock.call_args_list],
+            [["indeed", "linkedin"], ["linkedin"], ["linkedin"], ["linkedin"]],
+        )
+        print_mock.assert_any_call("JobSpy indeed result count was 1.")
+        print_mock.assert_any_call(
+            "::warning::JobSpy linkedin scan incomplete (result count 0). "
+            "See the provider error above."
+        )
+
+    def test_linkedin_cooldown_stops_as_soon_as_a_retry_succeeds(self):
+        limited = pd.DataFrame()
+        limited.attrs["errors"] = {"linkedin": "response status code 429"}
+        recovered = pd.DataFrame([{
+            "site": "linkedin",
+            "date_posted": "2026-11-30",
+            "job_url": "https://example.com/linkedin-1",
+        }])
+
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(
+            jobcli, "scrape_jobs", side_effect=[limited, recovered]
+        ), mock.patch.object(jobcli.time, "sleep") as sleep_mock:
+            self.assertEqual(jobcli.scan(directory, "other"), 0)
+            pending = jobcli._load_pending_jobs(Path(directory) / jobcli.PENDING_FILENAME)
+
+        sleep_mock.assert_called_once_with(300)
+        self.assertEqual(pending[0]["job_url"], "https://example.com/linkedin-1")
 
     def test_summary_clears_shared_queue_only_after_success(self):
         jobs = [
