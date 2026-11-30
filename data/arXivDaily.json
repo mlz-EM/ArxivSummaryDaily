@@ -1,15 +1,81 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-11-29T09:27:06-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-30T12:04:19-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 483 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 489 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2611.36781v1",
+      "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+      "url": "https://arxiv.org/abs/2611.36781v1",
+      "date": "2026-11-27",
+      "summary": "Uses depth-resolved electron microscopy and machine-learning modeling to reveal spatially registered, topologically compensated polar skyrmion lattices in twisted NaNbO3 oxide membranes, establishing a platform for engineering coupled polar textures.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.36679v1",
+      "title": "Structural and electronic transport investigation of in situ grown InAs-ZnTe core-shell nanowires",
+      "url": "https://arxiv.org/abs/2611.36679v1",
+      "date": "2026-11-26",
+      "summary": "Investigates in situ grown InAs-ZnTe core-shell nanowires using molecular beam epitaxy and electron microscopy. Key findings show epitaxial interfaces, insulating ZnTe shells with tunable thickness, and mobilities comparable to core-only devices, offering a pathway to hybrid superconductor-semiconductor devices with tunable tunnel barriers.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.36672v1",
+      "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+      "url": "https://arxiv.org/abs/2611.36672v1",
+      "date": "2026-11-26",
+      "summary": "Develops an end-to-end AI scientist to operate a quantum diamond microscope for autonomous magnetic mineral characterization. The agent successfully plans measurements, correlates quantum magnetic imaging with electron microscopy, and discovers significant magnetic heterogeneity in rare-earth-bearing deposit mine tailings.",
+      "tags": [
+        "quant-ph",
+        "physics-app-ph",
+        "physics-ins-det"
+      ]
+    },
+    {
+      "id": "arxiv-2611.36623v1",
+      "title": "A common control and data layer for automated electron microscopy",
+      "url": "https://arxiv.org/abs/2611.36623v1",
+      "date": "2026-11-26",
+      "summary": "Presents NIMBUS, an open control and data platform that unifies JEOL and Thermo Fisher Scientific microscopes under a generalized API for automated electron microscopy. Key findings demonstrate successful execution of multi-vendor correlated imaging, spectroscopy, and automated tomography workflows with standardized data logging.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "physics-ins-det"
+      ]
+    },
+    {
+      "id": "arxiv-2611.35661v1",
+      "title": "Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy",
+      "url": "https://arxiv.org/abs/2611.35661v1",
+      "date": "2026-11-26",
+      "summary": "Uses in situ five-dimensional scanning transmission electron microscopy to measure local structural relaxation in Pd42.5Ni7.5Cu30P20 metallic glass. Results reveal that nanoscale relaxation consists of two distinct local components linked to atomic structure, transitioning to single-component behavior as temperature increases toward the glass transition.",
+      "tags": [
+        "cond-mat-soft",
+        "cond-mat-dis-nn",
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.35293v1",
+      "title": "Correlating electron microscopy and synchrotron X-ray measurements: design and implementation of a TEM-holder-compatible vacuum chamber at the Advanced Light Source",
+      "url": "https://arxiv.org/abs/2611.35293v1",
+      "date": "2026-11-25",
+      "summary": "Designs and implements a TEM-holder-compatible vacuum chamber at the Advanced Light Source to enable air-free sample transfer between a transmission electron microscope and synchrotron X-ray endstations. Key findings demonstrate successful cross-correlative synchrotron spectroscopy and TEM imaging without air exposure.",
+      "tags": [
+        "physics-app-ph",
+        "physics-ins-det"
+      ]
+    },
     {
       "id": "arxiv-2611.32664v1",
       "title": "A library-based approach for inverse reconstruction of cavity depth using angle-resolved cathodoluminescence",
