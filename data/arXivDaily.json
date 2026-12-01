@@ -2,20 +2,109 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-11-30T12:04:19-05:00",
+    "generatedAt": "2026-12-01T13:00:42-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 489 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 497 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2611.41385v1",
+      "title": "Flow localization and rarefied gas flow in hierarchical porous aerogels",
+      "url": "https://arxiv.org/abs/2611.41385v1",
+      "date": "2026-11-30",
+      "summary": "Investigates rarefied gas transport in hierarchically porous aerogels using a two-field Gaussian random field framework and pore network simulations. The findings show that transport concentrates in a sparse macropore backbone, and sorption-based estimates systematically overpredict rarefaction-induced permeability enhancement compared to the proposed model.",
+      "tags": [
+        "physics-flu-dyn",
+        "cond-mat-mtrl-sci",
+        "cond-mat-soft",
+        "cond-mat-stat-mech"
+      ]
+    },
+    {
+      "id": "arxiv-2611.40639v1",
+      "title": "UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation",
+      "url": "https://arxiv.org/abs/2611.40639v1",
+      "date": "2026-11-30",
+      "summary": "Introduces UniSTEM, a unified multimodal model for electron microscopy that addresses understanding and generation tasks through weak-task identification, feedback, and parallel branch assembly. UniSTEM outperforms task-specific experts on 9 of 13 metrics, notably improving dislocation detection and conductivity prediction.",
+      "tags": [
+        "cs-ai",
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.40398v1",
+      "title": "Nanophotonic Cooling of Free Electrons Without Active Feedback",
+      "url": "https://arxiv.org/abs/2611.40398v1",
+      "date": "2026-11-30",
+      "summary": "Proposes an active-feedback-free method to reduce free-electron energy spread using frequency-dependent spontaneous photon emission controlled by a dispersion-engineered photonic structure. The technique resembles cavity-assisted laser cooling of atoms and outperforms existing electron monochromators under ideal conditions.",
+      "tags": [
+        "physics-optics",
+        "physics-acc-ph",
+        "physics-atom-ph",
+        "physics-plasm-ph",
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2611.40044v1",
+      "title": "Time-resolved X-ray Magnetic Circular Dichroism Ptychography at the HERMES beamline of synchrotron SOLEIL",
+      "url": "https://arxiv.org/abs/2611.40044v1",
+      "date": "2026-11-29",
+      "summary": "Implements time resolution in soft-X-ray ptychography magnetic imaging at the HERMES beamline of synchrotron SOLEIL. The method achieves sub-100 ps resolution for monitoring domain-wall dynamics, magnetization switching, and spin-wave propagation at gigahertz frequencies with nanometer spatial resolution.",
+      "tags": [
+        "cond-mat-mes-hall"
+      ]
+    },
+    {
+      "id": "arxiv-2611.39901v1",
+      "title": "Study of induced defects of Ascorbic Acid incorporated in Graphene Oxide",
+      "url": "https://arxiv.org/abs/2611.39901v1",
+      "date": "2026-11-29",
+      "summary": "Studies the structural defects induced by functionalizing graphene oxide with L-ascorbic acid at 65 °C over various time intervals. FTIR, Raman spectroscopy, and SEM analyses reveal increased defect density, changes in the D-to-G band intensity ratio, and morphological transitions from smooth sheets to compact, crumpled structures.",
+      "tags": [
+        "cond-mat-mes-hall",
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.39888v1",
+      "title": "Influence of the pH on the synthesis of carbon quantum dots and graphene quantum dots with applications potential nanosensors",
+      "url": "https://arxiv.org/abs/2611.39888v1",
+      "date": "2026-11-29",
+      "summary": "Examines the role of pH in the synthesis of carbon quantum dots and graphene quantum dots via carbonization and sulfonation of microcrystalline cellulose. Optical and HR-TEM analyses confirm pH-dependent structural and optical properties, highlighting their potential application as nanosensors due to functional group reactivity.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.39043v1",
+      "title": "Orientation-Multiplexed Shadow XMCD-PEEM Tomography of 3D Nanomagnets",
+      "url": "https://arxiv.org/abs/2611.39043v1",
+      "date": "2026-11-28",
+      "summary": "Introduces orientation-multiplexed shadow XMCD-PEEM tomography to reconstruct 3D magnetization vector fields in curved nanostructures without requiring sample rotation. Using nominally identical nanostructures at different azimuthal orientations, the method successfully maps complex 3D magnetic states and domain responses.",
+      "tags": [
+        "physics-app-ph"
+      ]
+    },
     {
       "id": "arxiv-2611.36781v1",
       "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
       "url": "https://arxiv.org/abs/2611.36781v1",
       "date": "2026-11-27",
       "summary": "Uses depth-resolved electron microscopy and machine-learning modeling to reveal spatially registered, topologically compensated polar skyrmion lattices in twisted NaNbO3 oxide membranes, establishing a platform for engineering coupled polar textures.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2611.38289v1",
+      "title": "Mixed-Topology Bubbles Mediate Dipole Skyrmion Formation in Fe/Gd Multilayers",
+      "url": "https://arxiv.org/abs/2611.38289v1",
+      "date": "2026-11-27",
+      "summary": "Combines Lorentz TEM, magnetic induction reconstruction, and micromagnetic simulations to study dipole skyrmion formation in Fe/Gd multilayers. The results demonstrate that mixed-topology bubbles act as intermediates during field-driven stripe collapse, governed by competing demagnetizing fields and Bloch-line interactions.",
       "tags": [
         "cond-mat-mtrl-sci"
       ]

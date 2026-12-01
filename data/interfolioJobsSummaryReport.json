@@ -1,33 +1,51 @@
 {
-  "generatedAt": "2026-11-30T12:04:21-05:00",
-  "model": "gemini-3.8-flash",
-  "runId": "46467861762",
+  "generatedAt": "2026-12-01T13:00:49-05:00",
+  "model": "gemini-3.5-flash-lite",
+  "runId": "46701733400",
   "summaryPasses": 1,
-  "modelsUsed": [],
-  "modelFallbacks": [],
-  "inputJobs": 3,
+  "modelsUsed": [
+    "gemini-3.5-flash-lite"
+  ],
+  "modelFallbacks": [
+    {
+      "model": "gemini-3.8-flash",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.6-flash"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.5-flash-lite"
+    }
+  ],
+  "inputJobs": 15,
   "alreadyProcessed": 0,
-  "prefiltered": 3,
+  "prefiltered": 4,
   "prefilterReasons": {
-    "clinical_or_health": 3
+    "clinical_or_health": 3,
+    "life_sciences": 1
   },
-  "accepted": 0,
-  "rejected": 0,
+  "accepted": 3,
+  "rejected": 8,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://apply.interfolio.com/197697",
+      "url": "https://apply.interfolio.com/196562",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198088",
+      "url": "https://apply.interfolio.com/198141",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://apply.interfolio.com/198160",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198259",
+      "url": "https://apply.interfolio.com/198205",
       "reason": "clinical_or_health"
     }
   ]
