@@ -1,81 +1,42 @@
 {
-  "generatedAt": "2026-12-01T13:00:45-05:00",
-  "model": "gemini-3.5-flash-lite",
-  "runId": "46701733400",
+  "generatedAt": "2026-12-01T19:36:07-05:00",
+  "model": "gemini-3.6-flash",
+  "runId": "46774181597",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.5-flash-lite"
+    "gemini-3.6-flash"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
       "nextModel": "gemini-3.6-flash"
-    },
-    {
-      "model": "gemini-3.6-flash",
-      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 201,
-  "alreadyProcessed": 170,
-  "prefiltered": 11,
+  "inputJobs": 173,
+  "alreadyProcessed": 163,
+  "prefiltered": 3,
   "prefilterReasons": {
-    "humanities_or_social_science": 4,
-    "non_tenure_track": 4,
-    "life_sciences": 1,
-    "clinical_or_health": 2
+    "humanities_or_social_science": 2,
+    "clinical_or_health": 1
   },
-  "accepted": 1,
-  "rejected": 19,
+  "accepted": 0,
+  "rejected": 7,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=384ff0c7090670f3",
+      "url": "https://www.indeed.com/viewjob?jk=8756d1f848b34c7e",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=3689a16185b5818f",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=00351e5cd23f33c4",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=7360a436e445b3a8",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496081873",
-      "reason": "life_sciences"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4494570735",
+      "url": "https://www.linkedin.com/jobs/view/4497215476",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4496321897",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496525824",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496371207",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496369242",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.jobleads.com/us/job/tenure-track-professor-of-modern-jewish-history--college-park--e28070d6da6a3ae01483aa09d85b190da",
+      "url": "https://www.google.com/goto?url=CAESjAIBxCJF13qR3jyM8cbtzUHqQDhPVS7VI437Vj1gaSPcDs8ZMS1kENgSPe2Owp9EcvY-PIqVZVIlEG6d85uCdaUxBweeLLLzDHP7ATfNnCpYxaYG4kgaFXRDfvRR2zp-KMCET4DDlMqwcpE-l7hSQbn0IT1nu_0beTyO_y-wpB7qVuKUJW1gFvkDr20jPJ6MceSnQU5oxaUkBzVn3wZzx58_v-_s1DouyOITXIbfY0aA3HedBTPAAn4eJoDVH0AtxFjQkL39cpYmQQteZpNooX-smxPjSWJp1XBl3dAlZe6yUw_MNQznoxHym2abyzsV2gWekhvMpwbZlMwjD4FziDIK6zpWrRANZVah3LNa&gsessionid=SuTybM0X1MKP8ilk4LTsjz6PKxCscJGI8A4pTScgyMn6aeWUvC8wcg",
       "reason": "humanities_or_social_science"
     }
   ]
