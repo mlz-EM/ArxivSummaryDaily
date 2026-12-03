@@ -1,15 +1,48 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-01T19:32:50-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-03T00:44:46-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 497 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 501 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.01931v1",
+      "title": "Potential of Secondary Electron Electron Beam-Induced Current (SEEBIC) for the Nanoscale Characterization of Supported and Porous Catalyst Materials",
+      "url": "https://arxiv.org/abs/2612.01931v1",
+      "date": "2026-12-01",
+      "summary": "Demonstrates secondary-electron electron-beam-induced current (SEEBIC) in STEM as a surface-sensitive technique to characterize complex 3D nanostructures in supported and porous catalysts, offering complementary structural insights that overcome limitations of conventional 2D projection imaging.",
+      "tags": [
+        "physics-app-ph",
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.01880v1",
+      "title": "Dielectric Engineering of Rashba Spin-Orbit Coupling at Oxide Interfaces",
+      "url": "https://arxiv.org/abs/2612.01880v1",
+      "date": "2026-12-01",
+      "summary": "Investigates the role of host dielectric response in controlling Rashba spin-orbit coupling at oxide interfaces. By enhancing SrTiO3 dielectric polarizability via Ca substitution, the study achieves a substantial increase in the Rashba coefficient, establishing dielectric engineering as a strategy for quantum materials.",
+      "tags": [
+        "cond-mat-mes-hall",
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.01579v1",
+      "title": "Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy",
+      "url": "https://arxiv.org/abs/2612.01579v1",
+      "date": "2026-12-01",
+      "summary": "Examines the influence of reduction temperature on TiO2/rGO nanotubes prepared via dip-coating. Using Raman spectroscopy and complementary characterization, the study finds an optimum thermal treatment at 420 °C, yielding uniform nanotubes with reduced functional groups and fewer defects, promising for photocatalysis.",
+      "tags": [
+        "cond-mat-mes-hall",
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2611.41385v1",
       "title": "Flow localization and rarefied gas flow in hierarchical porous aerogels",
@@ -46,6 +79,16 @@
         "physics-atom-ph",
         "physics-plasm-ph",
         "quant-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.00273v1",
+      "title": "Probing phase robustness and size effect in 2D nanosized copper chalcogenides via in situ tracking",
+      "url": "https://arxiv.org/abs/2612.00273v1",
+      "date": "2026-11-30",
+      "summary": "Investigates the thermal phase evolution of 2D colloidal CuS and CuSe nanostructures using in-situ transmission electron microscopy and X-ray diffraction. Results show that thermal robustness is tunable by lateral size, while the anion governs the transformation temperature range during conversion to a cubic copper-rich phase.",
+      "tags": [
+        "cond-mat-mtrl-sci"
       ]
     },
     {

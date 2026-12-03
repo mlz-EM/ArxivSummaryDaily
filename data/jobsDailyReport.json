@@ -1,42 +1,90 @@
 {
-  "generatedAt": "2026-12-01T19:36:07-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "46774181597",
+  "generatedAt": "2026-12-03T00:44:50-05:00",
+  "model": "gemini-3.5-flash-lite",
+  "runId": "47039952595",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.6-flash"
+    "gemini-3.5-flash-lite"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.6-flash"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 173,
-  "alreadyProcessed": 163,
-  "prefiltered": 3,
+  "inputJobs": 138,
+  "alreadyProcessed": 115,
+  "prefiltered": 13,
   "prefilterReasons": {
-    "humanities_or_social_science": 2,
+    "non_tenure_track": 3,
+    "life_sciences": 2,
+    "humanities_or_social_science": 6,
+    "business_or_law": 1,
     "clinical_or_health": 1
   },
-  "accepted": 0,
-  "rejected": 7,
+  "accepted": 2,
+  "rejected": 8,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=8756d1f848b34c7e",
+      "url": "https://www.indeed.com/viewjob?jk=5624d33ee1041355",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=ad22795c16799667",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=45f4812a60ce4660",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=f39bf224b6b65ecc",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=1854d13bc7ecb260",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4497215476",
+      "url": "https://www.indeed.com/viewjob?jk=65b2dc22cd28f742",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=409d2dfe6f458687",
+      "reason": "business_or_law"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4496906997",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESjAIBxCJF13qR3jyM8cbtzUHqQDhPVS7VI437Vj1gaSPcDs8ZMS1kENgSPe2Owp9EcvY-PIqVZVIlEG6d85uCdaUxBweeLLLzDHP7ATfNnCpYxaYG4kgaFXRDfvRR2zp-KMCET4DDlMqwcpE-l7hSQbn0IT1nu_0beTyO_y-wpB7qVuKUJW1gFvkDr20jPJ6MceSnQU5oxaUkBzVn3wZzx58_v-_s1DouyOITXIbfY0aA3HedBTPAAn4eJoDVH0AtxFjQkL39cpYmQQteZpNooX-smxPjSWJp1XBl3dAlZe6yUw_MNQznoxHym2abyzsV2gWekhvMpwbZlMwjD4FziDIK6zpWrRANZVah3LNa&gsessionid=SuTybM0X1MKP8ilk4LTsjz6PKxCscJGI8A4pTScgyMn6aeWUvC8wcg",
+      "url": "https://mensaworks.org/jobs/country/united-states/level/experienced/state_province/illinois",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES6QEBxCJF13Sm0pJKH3ZvCQM2aJJnw4OvjYXjeQ0N9ckxaXxvtmPBOSsVPAl4ID_O8HZqSS_zDjlzDQF72cz7JLadBIJStojDCAFdnP_qXwyADVLGedY9nTpyeSGJ179vqmpJZSBuMm2iRBEZ0q1arMZaeHHcDFOmZYz8ENxY8FkAbnGedhYKhECAgDBEhJZ58fF91FuwPLZUIDEvWSSCFeAfDRKN1c-i-lwNSjXxwsaqrFCjOGwz9dkCdAQr_mmLHxxmnke-mjVqRM12IUn55L0eFbEtYmu6-kWvb_xROtvZLFlDyOTlsOg6xw&gsessionid=WdEn2B8MwnjVae7VOTfofG3On8ZFrh94oAw8aUQnJCRIltqLySkzLw",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESvQEBxCJF1wh3OcQNPO2JBhlwdszTZhUwiUh6p0_XpEeB8GtUIWq9od6q2xGnbI-JWvo23VzvqwdXykarF7nvkq8ASXQD7-Xrz5yuEkJiDsDeqCwftE2ci7OFhzcojW6Pytm5sBzVbL2vffJXolvAdt6VaQDWBUjq9iLm63IWpCoIsL9CJidaHFV6bolTjUja2OatVUyFcXWiKZFwf1-3Z71SkoNBydYpN2nEw43f8cHliQwDzVDFhA2ZQRDGmJY&gsessionid=WdEn2B8MwnjVae7VOTfofG3On8ZFrh94oAw8aUQnJCRIltqLySkzLw",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAES1wEBxCJF15n8jWU9Mgbzi6ZRFGpgkj8DJNuMzjKhHgQYsrUzjyhXxgvjBMEq-E8AMBwRhDcLK0ir4yqYgH9vTg-qLrKuDg6Uav10pbm4-nnkvbC7iSZLiq6zecCw9j9q8D8tYUw4xIDj7hRaQtCXy1EFWBRbf4_fZolYnqB4QgfvMoxLZ7F6A6ZlSBM-6dtizVBhLsMRCQ2FIT_l6rGjVbq4BYVIbydztgqGagaq7rgHWQ1QjtqlXCXD6Eq6OT3nfTdKIRgOzLNZJsfmf2rwL4Wpc_UV1bFfnA&gsessionid=WdEn2B8MwnjVae7VOTfofG3On8ZFrh94oAw8aUQnJCRIltqLySkzLw",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESkAIBxCJF12zarwZLv6dhhuSnLXc51e1-hGI0NkoN5yYl7bWBUpP7-nJnEoCyJ3tAJ_FuFHRpmcDAe4EV6JwaYkCzhjBrI6i_cr-FRS-WolN9cbD8f1m01hIik7p_6r4p7TxLdsnEpTj6bNGpcc5-1O2PpP-OuuXJD5vhEpfLZh8vTqJbFuT0wvtiejbe3bT5BUPck4AKiu5Qzfsfq5OJ8WbT2ai07D7zYqY39C82BSe5rC4XeHzX7B05VwRjDMIIa6NvQ1n1B7X-iHRQ3-egD6I6VHSTgbX2HF60lflsHlrYyc4HU4BITvydyWp5_kcmi_rZ-hyTpc-w2tHSiUqG6Brf5jDfSo2LJDYKvYQflcHEPQ&gsessionid=WdEn2B8MwnjVae7VOTfofG3On8ZFrh94oAw8aUQnJCRIltqLySkzLw",
       "reason": "humanities_or_social_science"
     }
   ]
