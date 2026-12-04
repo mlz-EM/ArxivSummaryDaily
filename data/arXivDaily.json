@@ -1,15 +1,46 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-03T00:44:46-05:00",
+    "model": "gemini-3.6-flash",
+    "generatedAt": "2026-12-04T01:39:44-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 501 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 504 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.05652v1",
+      "title": "Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite",
+      "url": "https://arxiv.org/abs/2612.05652v1",
+      "date": "2026-12-03",
+      "summary": "This study aims to develop sustainable, lead-free energy storage dielectrics for power electronics. By deploying multi-polar order engineering and sub-angstrom electronic state optimization, the authors synthesized a lead-free perovskite achieving record efficiency (~95%), high energy density (12 J cm⁻³), and ultrafast discharge response (32 ns) from commodity precursors, offering a cost-effective alternative to lead- and rare-earth-based capacitors.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "physics-app-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.05451v1",
+      "title": "Microstructure-Engineered High-Energy Cathode Materials from Earth-Abundant Metals",
+      "url": "https://arxiv.org/abs/2612.05451v1",
+      "date": "2026-12-03",
+      "summary": "This study aims to design high-performance Li-ion cathodes from earth-abundant metals by utilizing beneficial structural transformations during cycling. By introducing mobile Mn³⁺ and Cr³⁺, the authors engineered a stable spinel-in-layered-matrix microstructure. This material eliminates voltage fade and achieves a high initial energy density of 843 Wh/kg, retaining over 750 Wh/kg after 100 cycles.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.05031v1",
+      "title": "High-resolution transmission electron microscopy of a self-rolled germanium membrane formed by proton ion-cut",
+      "url": "https://arxiv.org/abs/2612.05031v1",
+      "date": "2026-12-03",
+      "summary": "The study aims to structurally characterize self-rolled germanium (Ge) microtubes formed from single-crystalline wafers via proton ion-cut. Using high-resolution transmission electron microscopy (HRTEM), the authors confirmed microtube formation with an incomplete annular wall and hollow lumen, demonstrating that the curved Ge wall retains single-crystalline order and dynamic stability across multiple examined lattice fields.",
+      "tags": [
+        "physics-app-ph"
+      ]
+    },
     {
       "id": "arxiv-2612.01931v1",
       "title": "Potential of Secondary Electron Electron Beam-Induced Current (SEEBIC) for the Nanoscale Characterization of Supported and Porous Catalyst Materials",
