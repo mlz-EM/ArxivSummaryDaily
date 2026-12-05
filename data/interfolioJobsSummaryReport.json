@@ -1,60 +1,45 @@
 {
-  "generatedAt": "2026-12-04T01:40:59-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "47277764603",
+  "generatedAt": "2026-12-05T10:11:29-05:00",
+  "model": "gemini-3.8-flash",
+  "runId": "47530391733",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.6-flash"
+    "gemini-3.8-flash"
   ],
-  "modelFallbacks": [
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.6-flash"
-    }
-  ],
-  "inputJobs": 18,
+  "modelFallbacks": [],
+  "inputJobs": 13,
   "alreadyProcessed": 0,
-  "prefiltered": 7,
+  "prefiltered": 5,
   "prefilterReasons": {
-    "business_or_law": 1,
     "humanities_or_social_science": 1,
-    "life_sciences": 2,
-    "clinical_or_health": 3
+    "clinical_or_health": 3,
+    "business_or_law": 1
   },
-  "accepted": 1,
-  "rejected": 10,
+  "accepted": 0,
+  "rejected": 8,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://apply.interfolio.com/198355",
-      "reason": "business_or_law"
-    },
-    {
-      "url": "https://apply.interfolio.com/198370",
+      "url": "https://apply.interfolio.com/198159",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://apply.interfolio.com/198437",
-      "reason": "life_sciences"
-    },
-    {
-      "url": "https://apply.interfolio.com/198504",
+      "url": "https://apply.interfolio.com/198379",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198521",
-      "reason": "life_sciences"
-    },
-    {
-      "url": "https://apply.interfolio.com/198533",
+      "url": "https://apply.interfolio.com/198441",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198534",
+      "url": "https://apply.interfolio.com/198478",
+      "reason": "business_or_law"
+    },
+    {
+      "url": "https://apply.interfolio.com/198519",
       "reason": "clinical_or_health"
     }
   ]
