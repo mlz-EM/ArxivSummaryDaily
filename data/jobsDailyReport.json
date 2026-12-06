@@ -1,57 +1,60 @@
 {
-  "generatedAt": "2026-12-05T10:08:35-05:00",
-  "model": "gemini-3.8-flash",
-  "runId": "47530391733",
+  "generatedAt": "2026-12-06T10:13:42-05:00",
+  "model": "gemini-3.5-flash-lite",
+  "runId": "47660901355",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.8-flash"
+    "gemini-3.5-flash-lite"
   ],
-  "modelFallbacks": [],
+  "modelFallbacks": [
+    {
+      "model": "gemini-3.8-flash",
+      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
+      "nextModel": "gemini-3.6-flash"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.5-flash-lite"
+    }
+  ],
   "inputJobs": 146,
-  "alreadyProcessed": 126,
-  "prefiltered": 8,
+  "alreadyProcessed": 136,
+  "prefiltered": 6,
   "prefilterReasons": {
-    "non_tenure_track": 3,
-    "clinical_or_health": 1,
+    "business_or_law": 1,
+    "non_tenure_track": 1,
     "humanities_or_social_science": 4
   },
   "accepted": 0,
-  "rejected": 12,
+  "rejected": 4,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=a55d5f81a87878a2",
+      "url": "https://www.indeed.com/viewjob?jk=8338048f858bd4e6",
+      "reason": "business_or_law"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4496996010",
       "reason": "non_tenure_track"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=ca6d2e158c85ebde",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=194e30e64d1ff750",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4498874972",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://jobs.chronicle.com/job/38057988/assistant-professor-of-public-history/",
+      "url": "https://main.hercjobs.org/jobs/22732375/assistant-professor-of-history",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESvQEBxCJF157A228jdMYt9IIH8XAPiX0uxHe8qwuSAppv8_5cifaWBihwCmKM-e_XR8TJri-YY_oxx5QNriP949pi1wrtVsKRsUgvW0kgIzZWkCHqDW_Smd0s2y76InU5hi_qS56S__1T8nA3RW2j6XV82ibnaJdqithIGClzRzKKdk4J9Ggk1yJX8AWXgTxyESlGGyaUYCLTJRZIj2eOlICZHOO8iZIymYMvYIfdUO9r9J1payoPde4L5uJpAp0&gsessionid=nLW09mxw6Lyq-wBz91XM43sDDASSsb4ffaTOE7piROTlG4272l-q2w",
+      "url": "https://www.google.com/goto?url=CAESvQEBxCJF1yy5wJ5-zrVY8NTq0tKcOy4PDepyMf4GUgEqUbfLNokY2rQ5C89IfNEo5aqhAJU83D_QQIWVtI2jBb3kR2J65stkEp-aGQ7csZhpse4oiGQO4OIkKiccyY5glSwRM081NyP77oEu8tZAueIch2oSICnECsiJOqb6_uj9t2ybrMjsGlWoPpbAsGN0jTy3yuWzIsucKtZcNOePkma8m88FzwFHFAjntYPrPjbgCYBXc_5s9jeNWA4QLf0&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESjgIBxCJF1_z4V3t9hWSvFFKi-NzmmyrUs29C5UZCpWFSvOpy8_K885qxD5GAHCLR3ZoezXFnURsOxgIrgI9gdMmlLARfyP_yMiQp4wF5v9pxeTJnPn2Zl9zRFbMx_Kw8j7lT-bbVJQRvK5zc9vi3Dz-G8-2S8WKFWrPBXc2P5ps4QWWrQlOPcFrRWlOGvn9Do1ftckR9byyuKqd14TaPFzYRUBmhWmMqkxrswAt-yoqzWQ2ALX-P7dQ9vGENbaGGQhKQYyWUq1G8WxTjthySuzZDNOxPxtchXKHm5XBQZO243OYLHWGsyf7amw2kAfJkFxlWuwYCRt-gJ1vI0IX2iPtIhanEfytFtyyv7KffdbY&gsessionid=nLW09mxw6Lyq-wBz91XM43sDDASSsb4ffaTOE7piROTlG4272l-q2w",
+      "url": "https://www.google.com/goto?url=CAESjAIBxCJF1y3W4YO5EqWpNcjSYV-3RpTuzfqPPq6BQg8iK75oJ-dXRlokVHJ0_JtyxCw0LGzOaBUZ-HedSIaV186L7WZ9wGqRs0WEDaEqahsjr4V_Vup8x879u9rl_61u5vAgy-7PB3YiqPCrIqrt0MlJDT1wJxQLdgIho4P4vQtyqV5Hcc2fHaBVMwT-o22X0EPupmQJrmKOT-agw5vsoPzuH-_2-2UR3547QiTiCnbEz7ZpwQSxq41Na7CsoofGzB93XrZ-hgcaokrOFIT7sLEvx25ReXjaipW4GICRrUFnH_mNyh5TWrGCwpPhSTr4ZuvnNYJY22T6VrTwBfMPqirrmrLgi6VK4l-jvAPO&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESkAIBxCJF17AssV-4Qij0_4HgLXWetbhejf9FAhMU8PwTdKc5IOTBw0Vy-bcqh0TOBXcB9NT5KskucmG7c-FD5XOWkzLVaRInwk34xZjtPZPmkjmIwgfyCQphYip-AXH3WPphMU3pk6OS9xFRvprDgGk-TO1vfeXF7jdCXfDMozhLdnc6GMAnYr3tJlBNHclwxM_2s_I_KBuk1TD_VCwAffqj0oKH7qOwkK3lulYGk2tTFUCDBnaFEII-ehz6h3GnqhM1GHnM5KoY6PWgg1GJR7cNznuaz8LxQtQiZzSPvSsXZa7F9DbehlSn2H-T5NY-hgdQgQPdUDColVBWrTS2fRfSysX6Bi5dVspDNYWDKQDmGw&gsessionid=nLW09mxw6Lyq-wBz91XM43sDDASSsb4ffaTOE7piROTlG4272l-q2w",
+      "url": "https://www.google.com/goto?url=CAESjgIBxCJF128wqNaTOfUDrPbXlnOVzlRA8gPA5xFTnxyDrXwsLMHTI6cIJzHFD7ngG4aEWwEOMPQRbw2faTt1bGKBKh2dB5HnYuK_7galjfmdceW0M8tx7qwty97go10GMgRih6kbt04McoFijyEICk9BtrPG0x3ChIl4zAZ8liJzxejx-7ul0hz2d45p-FebbTiKOFL6cHbhpvb0YSkoiHFlgNAFkXrBMKUs1WmODJmqRtQZthjuUPZOJ2xGQDG18Ro13--kPIkNjlenGoE3wD5rYguoX9symoa68Sa3vBY8SHrxRd70xOHnsnUzFzBqTasVsksKtM66ECi42c5U3p9KDjV1bala2c2THiVnZW0&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
       "reason": "humanities_or_social_science"
     }
   ]
