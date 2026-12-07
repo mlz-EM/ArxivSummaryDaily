@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T10:13:42-05:00",
+  "generatedAt": "2026-12-07T12:43:07-05:00",
   "model": "gemini-3.5-flash-lite",
-  "runId": "47660901355",
+  "runId": "47874025800",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.5-flash-lite"
@@ -9,7 +9,7 @@
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.6-flash"
     },
     {
@@ -18,43 +18,37 @@
       "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 146,
-  "alreadyProcessed": 136,
-  "prefiltered": 6,
+  "inputJobs": 126,
+  "alreadyProcessed": 119,
+  "prefiltered": 5,
   "prefilterReasons": {
-    "business_or_law": 1,
-    "non_tenure_track": 1,
-    "humanities_or_social_science": 4
+    "humanities_or_social_science": 5
   },
   "accepted": 0,
-  "rejected": 4,
+  "rejected": 2,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=8338048f858bd4e6",
-      "reason": "business_or_law"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496996010",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://main.hercjobs.org/jobs/22732375/assistant-professor-of-history",
+      "url": "https://www.indeed.com/viewjob?jk=0849e2310dac3f6c",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESvQEBxCJF1yy5wJ5-zrVY8NTq0tKcOy4PDepyMf4GUgEqUbfLNokY2rQ5C89IfNEo5aqhAJU83D_QQIWVtI2jBb3kR2J65stkEp-aGQ7csZhpse4oiGQO4OIkKiccyY5glSwRM081NyP77oEu8tZAueIch2oSICnECsiJOqb6_uj9t2ybrMjsGlWoPpbAsGN0jTy3yuWzIsucKtZcNOePkma8m88FzwFHFAjntYPrPjbgCYBXc_5s9jeNWA4QLf0&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
+      "url": "https://jobs.socialstudies.org/jobs/category/us-north-america",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESjAIBxCJF1y3W4YO5EqWpNcjSYV-3RpTuzfqPPq6BQg8iK75oJ-dXRlokVHJ0_JtyxCw0LGzOaBUZ-HedSIaV186L7WZ9wGqRs0WEDaEqahsjr4V_Vup8x879u9rl_61u5vAgy-7PB3YiqPCrIqrt0MlJDT1wJxQLdgIho4P4vQtyqV5Hcc2fHaBVMwT-o22X0EPupmQJrmKOT-agw5vsoPzuH-_2-2UR3547QiTiCnbEz7ZpwQSxq41Na7CsoofGzB93XrZ-hgcaokrOFIT7sLEvx25ReXjaipW4GICRrUFnH_mNyh5TWrGCwpPhSTr4ZuvnNYJY22T6VrTwBfMPqirrmrLgi6VK4l-jvAPO&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
+      "url": "https://www.google.com/goto?url=CAESvAEBxCJF14Ug8CXSlS31rwV8nRRTTXgoXqgk9DTXXonkBXd0fAfIUZF_UV8A8nIAVTTnjq_RkD6HKjA6dq0m92gWHK9fXR24wPuhx8kwhg-X-089FNmEIHw4Xa-Mt0r7xSw49tXE7rb2dxkLpTMkPL8lZz1BPZvfTgVlPHxepqyQNb1pMET9SHeTfDBJVAgDE6dc1yIBvm7G3JXrG-I5XMiktMWfwDaPqwJNxuLzhcQjSGvz2Y8bbRP9r4hWgw&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESjgIBxCJF128wqNaTOfUDrPbXlnOVzlRA8gPA5xFTnxyDrXwsLMHTI6cIJzHFD7ngG4aEWwEOMPQRbw2faTt1bGKBKh2dB5HnYuK_7galjfmdceW0M8tx7qwty97go10GMgRih6kbt04McoFijyEICk9BtrPG0x3ChIl4zAZ8liJzxejx-7ul0hz2d45p-FebbTiKOFL6cHbhpvb0YSkoiHFlgNAFkXrBMKUs1WmODJmqRtQZthjuUPZOJ2xGQDG18Ro13--kPIkNjlenGoE3wD5rYguoX9symoa68Sa3vBY8SHrxRd70xOHnsnUzFzBqTasVsksKtM66ECi42c5U3p9KDjV1bala2c2THiVnZW0&gsessionid=eYMqk_wMUZd5-et2usA-o5Js3AqrAINxvKz4KpBoGAuF0Q7mhX4sZw",
+      "url": "https://www.google.com/goto?url=CAESvAEBxCJF1wt_TDPNDVEz-hp2QiZZtEdq-Tlm4GINFSiFncMfM-8wFn_WXI71faj5_QlO4AYgBv-mHlHVwOe41m4fizhXeMjXrbhga-g9gfZjQIBsmpYsMCgBhxPkMuYTguFiHogZiHf02yvdHN1w_OApgb2MhGI-ckJq7qnzALonaZzFh4570jCwDotuAS8OKafyR30EB-l8bd2jPwiVr1rwrdIAAngVuFVa2JOcyeBsqMUS-M3p1kJYPSICgA&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESiwIBxCJF192TJjKLgRiS6hCKtCcYvyK7BowbTYcxXyA5-RP9eobLXEC8dNrFMPWyEuFaw77fvghm7RVAHaaiV4jubYS-IQ7NmYFSQERLQq5NJDdA7PNPu-hTxA5FHMGAOYX9UqDqZ4BJCB73uLnAl1beRrse262gm1Cu9L34sQrihSCqE8ru8fK8OTu4VOqosYAJLv-UOlYqY01LbX0kvQVMQyOgT5qN7OiSalO1h-LO0qgZi53qJ2otGT9RUpqLSOUzikiyoXEI3GhbuRVVs-X2H9O35QQYNBNTyBr2sYXt0l3VEN_0EZYARGes3Sh-0tC6Cz4QRnhKfMu60ELOb6QADTQrnPlW4Nz43Is&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
       "reason": "humanities_or_social_science"
     }
   ]

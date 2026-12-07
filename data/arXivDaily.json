@@ -1,15 +1,49 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-06T10:09:55-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-07T12:43:04-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 504 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 508 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.07499v1",
+      "title": "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data",
+      "url": "https://arxiv.org/abs/2612.07499v1",
+      "date": "2026-12-04",
+      "summary": "To address low-dose beam sensitivity in four-dimensional scanning transmission electron microscopy, this study uses a self-supervised denoising network with hidden patches. The method successfully resolves the boundary and overlap region between differently oriented cellulose microfibril layers in plant cell walls from single, extremely low-dose diffraction patterns without requiring secondary exposures.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-soft",
+        "physics-data-an"
+      ]
+    },
+    {
+      "id": "arxiv-2612.07218v1",
+      "title": "Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy",
+      "url": "https://arxiv.org/abs/2612.07218v1",
+      "date": "2026-12-04",
+      "summary": "This study explores three-dimensional magnetic configurations in chiral double helix nanostructures using lab-based scanning probe microscopy. By mapping stray fields via magnetic force microscopy and nitrogen vacancy magnetometry, the authors identify single domain states, stable locked domain walls with topological stray fields, and highly anisotropic three-dimensional magnetic susceptibility.",
+      "tags": [
+        "cond-mat-mes-hall"
+      ]
+    },
+    {
+      "id": "arxiv-2612.07078v1",
+      "title": "Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy",
+      "url": "https://arxiv.org/abs/2612.07078v1",
+      "date": "2026-12-04",
+      "summary": "This paper introduces optically referenced computational electron spectroscopy to replace complex electron-optical hardware aberration correction. By using a photonic-chip microresonator to imprint a reference photon sideband comb onto the electron beam, the approach suppresses electronvolt-scale spectral distortions down to a few millielectronvolts, successfully recovering both low-loss and core-loss spectral features.",
+      "tags": [
+        "physics-optics",
+        "physics-app-ph",
+        "quant-ph"
+      ]
+    },
     {
       "id": "arxiv-2612.05652v1",
       "title": "Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite",
@@ -39,6 +73,17 @@
       "summary": "The study aims to structurally characterize self-rolled germanium (Ge) microtubes formed from single-crystalline wafers via proton ion-cut. Using high-resolution transmission electron microscopy (HRTEM), the authors confirmed microtube formation with an incomplete annular wall and hollow lumen, demonstrating that the curved Ge wall retains single-crystalline order and dynamic stability across multiple examined lattice fields.",
       "tags": [
         "physics-app-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.06499v1",
+      "title": "Hidden topology and depth-dependent helicity of magnetic bubbles in ferrimagnetic DyCo$_3$ thin films",
+      "url": "https://arxiv.org/abs/2612.06499v1",
+      "date": "2026-12-03",
+      "summary": "This study investigates hidden magnetic bubble topologies and depth-dependent helicity in 50nm-thick ferrimagnetic DyCo3 films using micromagnetic simulations and X-ray imaging. The findings reveal two metastable bubble states with indistinguishable normal-incidence contrast but distinct interior structures, which can be clearly differentiated using tilted differential X-ray contrast or Lorentz transmission electron microscopy.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall"
       ]
     },
     {
