@@ -1,52 +1,60 @@
 {
-  "generatedAt": "2026-12-07T12:50:02-05:00",
-  "model": "gemini-3.5-flash-lite",
-  "runId": "47874025800",
-  "summaryPasses": 2,
+  "generatedAt": "2026-12-08T12:26:25-05:00",
+  "model": "gemini-3.6-flash",
+  "runId": "48110036809",
+  "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.5-flash-lite"
+    "gemini-3.6-flash"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
       "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.6-flash"
-    },
-    {
-      "model": "gemini-3.6-flash",
-      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 12,
+  "inputJobs": 11,
   "alreadyProcessed": 0,
-  "prefiltered": 4,
+  "prefiltered": 7,
   "prefilterReasons": {
-    "life_sciences": 2,
-    "clinical_or_health": 2
+    "life_sciences": 1,
+    "clinical_or_health": 3,
+    "humanities_or_social_science": 3
   },
-  "accepted": 1,
-  "rejected": 7,
+  "accepted": 2,
+  "rejected": 2,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://apply.interfolio.com/198380",
+      "url": "https://apply.interfolio.com/198335",
       "reason": "life_sciences"
     },
     {
-      "url": "https://apply.interfolio.com/198431",
+      "url": "https://apply.interfolio.com/198400",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198553",
+      "url": "https://apply.interfolio.com/198550",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://apply.interfolio.com/198614",
-      "reason": "life_sciences"
+      "url": "https://apply.interfolio.com/198629",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://apply.interfolio.com/198649",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://apply.interfolio.com/198652",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://apply.interfolio.com/198654",
+      "reason": "clinical_or_health"
     }
   ]
 }

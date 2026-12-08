@@ -1,15 +1,25 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-07T12:43:04-05:00",
+    "model": "gemini-3.6-flash",
+    "generatedAt": "2026-12-08T12:24:40-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 508 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 509 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.09210v1",
+      "title": "Low-Temperature Synthesis of Graphene-Confined Two-Dimensional Metal Iodides",
+      "url": "https://arxiv.org/abs/2612.09210v1",
+      "date": "2026-12-05",
+      "summary": "This study aims to synthesize experimentally challenging two-dimensional metal iodides using a scalable, low-temperature method. The authors introduce synthesis in graphene oxide (SinGO), successfully producing and encapsulating eight distinct graphene-confined 2D metal iodides (mono-, di-, and triiodides) during graphene oxide reduction. Structural and chemical characterizations via STEM, EELS, and XAS confirm their distinct crystalline phases.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.07499v1",
       "title": "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data",

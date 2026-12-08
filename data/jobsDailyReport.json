@@ -1,54 +1,68 @@
 {
-  "generatedAt": "2026-12-07T12:43:07-05:00",
-  "model": "gemini-3.5-flash-lite",
-  "runId": "47874025800",
+  "generatedAt": "2026-12-08T12:25:22-05:00",
+  "model": "gemini-3.6-flash",
+  "runId": "48110036809",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.5-flash-lite"
+    "gemini-3.6-flash"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
       "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.6-flash"
-    },
-    {
-      "model": "gemini-3.6-flash",
-      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 126,
-  "alreadyProcessed": 119,
-  "prefiltered": 5,
+  "inputJobs": 147,
+  "alreadyProcessed": 131,
+  "prefiltered": 9,
   "prefilterReasons": {
-    "humanities_or_social_science": 5
+    "life_sciences": 3,
+    "clinical_or_health": 2,
+    "business_or_law": 1,
+    "humanities_or_social_science": 3
   },
   "accepted": 0,
-  "rejected": 2,
+  "rejected": 7,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=0849e2310dac3f6c",
+      "url": "https://www.linkedin.com/jobs/view/4496845575",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=dc8c833f31960f65",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=464befc14ac40a17",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=1e1673f645ee3c56",
+      "reason": "business_or_law"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=136ebf53d809b898",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://jobs.socialstudies.org/jobs/category/us-north-america",
+      "url": "https://www.indeed.com/viewjob?jk=bd291d22e5ea50ce",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=323cf077a02161e8",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESvAEBxCJF14Ug8CXSlS31rwV8nRRTTXgoXqgk9DTXXonkBXd0fAfIUZF_UV8A8nIAVTTnjq_RkD6HKjA6dq0m92gWHK9fXR24wPuhx8kwhg-X-089FNmEIHw4Xa-Mt0r7xSw49tXE7rb2dxkLpTMkPL8lZz1BPZvfTgVlPHxepqyQNb1pMET9SHeTfDBJVAgDE6dc1yIBvm7G3JXrG-I5XMiktMWfwDaPqwJNxuLzhcQjSGvz2Y8bbRP9r4hWgw&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
-      "reason": "humanities_or_social_science"
+      "url": "https://www.talent.com/view?id=648832455762843323",
+      "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.google.com/goto?url=CAESvAEBxCJF1wt_TDPNDVEz-hp2QiZZtEdq-Tlm4GINFSiFncMfM-8wFn_WXI71faj5_QlO4AYgBv-mHlHVwOe41m4fizhXeMjXrbhga-g9gfZjQIBsmpYsMCgBhxPkMuYTguFiHogZiHf02yvdHN1w_OApgb2MhGI-ckJq7qnzALonaZzFh4570jCwDotuAS8OKafyR30EB-l8bd2jPwiVr1rwrdIAAngVuFVa2JOcyeBsqMUS-M3p1kJYPSICgA&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.google.com/goto?url=CAESiwIBxCJF192TJjKLgRiS6hCKtCcYvyK7BowbTYcxXyA5-RP9eobLXEC8dNrFMPWyEuFaw77fvghm7RVAHaaiV4jubYS-IQ7NmYFSQERLQq5NJDdA7PNPu-hTxA5FHMGAOYX9UqDqZ4BJCB73uLnAl1beRrse262gm1Cu9L34sQrihSCqE8ru8fK8OTu4VOqosYAJLv-UOlYqY01LbX0kvQVMQyOgT5qN7OiSalO1h-LO0qgZi53qJ2otGT9RUpqLSOUzikiyoXEI3GhbuRVVs-X2H9O35QQYNBNTyBr2sYXt0l3VEN_0EZYARGes3Sh-0tC6Cz4QRnhKfMu60ELOb6QADTQrnPlW4Nz43Is&gsessionid=tRTiXANAlp6QPTwGGViL8CBdRnSCemNGVPPVxoJKCTWpzDQookab-w",
+      "url": "https://www.talent.com/view?id=643726665694519271",
       "reason": "humanities_or_social_science"
     }
   ]
