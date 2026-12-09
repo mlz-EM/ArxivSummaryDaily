@@ -1,68 +1,41 @@
 {
-  "generatedAt": "2026-12-08T12:25:22-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "48110036809",
+  "generatedAt": "2026-12-09T14:31:32-05:00",
+  "model": "gemini-3.8-flash",
+  "runId": "48380471732",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.6-flash"
+    "gemini-3.8-flash"
   ],
-  "modelFallbacks": [
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.6-flash"
-    }
-  ],
-  "inputJobs": 147,
-  "alreadyProcessed": 131,
-  "prefiltered": 9,
+  "modelFallbacks": [],
+  "inputJobs": 129,
+  "alreadyProcessed": 113,
+  "prefiltered": 4,
   "prefilterReasons": {
-    "life_sciences": 3,
-    "clinical_or_health": 2,
-    "business_or_law": 1,
-    "humanities_or_social_science": 3
+    "clinical_or_health": 1,
+    "humanities_or_social_science": 2,
+    "life_sciences": 1
   },
-  "accepted": 0,
-  "rejected": 7,
+  "accepted": 3,
+  "rejected": 9,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.linkedin.com/jobs/view/4496845575",
-      "reason": "life_sciences"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=dc8c833f31960f65",
+      "url": "https://www.indeed.com/viewjob?jk=ca6fe5f3c912248e",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=464befc14ac40a17",
-      "reason": "life_sciences"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=1e1673f645ee3c56",
-      "reason": "business_or_law"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=136ebf53d809b898",
+      "url": "https://www.indeed.com/viewjob?jk=accc07d194359a34",
       "reason": "humanities_or_social_science"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=bd291d22e5ea50ce",
+      "url": "https://www.indeed.com/viewjob?jk=d7866711dc093dbb",
       "reason": "life_sciences"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=323cf077a02161e8",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.talent.com/view?id=648832455762843323",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.talent.com/view?id=643726665694519271",
+      "url": "https://www.learn4good.com/jobs/greensboro/north-carolina/education/5716186571/e/",
       "reason": "humanities_or_social_science"
     }
   ]

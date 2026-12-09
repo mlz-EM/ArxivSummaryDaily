@@ -1,15 +1,65 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-08T12:24:40-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-09T14:08:46-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 509 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 514 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.12543v1",
+      "title": "Disturbance-resistant macroscopic Fourier ptychographic imaging with spatially encoded synthetic aperture",
+      "url": "https://arxiv.org/abs/2612.12543v1",
+      "date": "2026-12-08",
+      "summary": "The objective is to overcome detector undersampling and motion blur in macroscopic Fourier ptychography. The authors develop a disturbance-resistant framework with a rotating double-slit aperture and adaptive reconstruction. It doubles resolution to resolve 49 μm features across a 34 cm² field of view, achieving a 15-fold throughput increase.",
+      "tags": [
+        "physics-optics"
+      ]
+    },
+    {
+      "id": "arxiv-2612.12360v1",
+      "title": "Evidence for Size-Induced Ferroelectricity in Antiferroelectric DyScO3",
+      "url": "https://arxiv.org/abs/2612.12360v1",
+      "date": "2026-12-08",
+      "summary": "This study investigates nanoscale phase transitions in DyScO3 to enhance dielectric energy-storage density. The authors discover a size-induced antiferroelectric-to-ferroelectric phase transition exhibiting large spontaneous polarization (~65.4 μC/cm²). This transition yields a theoretical energy-storage density limit up to 299.8 J/cm³ at 7 MV/cm, exceeding conventional relaxor ferroelectrics.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.12255v1",
+      "title": "Molecular Gating in Clay-Water Interaction",
+      "url": "https://arxiv.org/abs/2612.12255v1",
+      "date": "2026-12-08",
+      "summary": "The objective is to probe and control molecular-level clay-water interactions during montmorillonite swelling. The authors show that CO2 nanobubbles alter swelling pathways by acting as molecular gates. Unlike deionized water, which causes localized delamination, CO2-enriched solutions foster distributed crystalline swelling and modulate clay slurry viscosity by over an order of magnitude.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.12093v1",
+      "title": "Microwave-Induced Formation of Gold Nanoparticles on CVD-Grown Graphene for Flexible Transparent Electrodes",
+      "url": "https://arxiv.org/abs/2612.12093v1",
+      "date": "2026-12-07",
+      "summary": "The study aims to synthesize gold nanoparticles on CVD graphene via rapid microwave irradiation to lower sheet resistance for flexible transparent electrodes. A 30-second microwave exposure optimally reduced monolayer sheet resistance to ~170 Ω sq⁻¹ at 95.5% transmittance, while decorated trilayer graphene achieved ~85 Ω sq⁻¹ with robust mechanical durability under cyclic bending.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.12002v1",
+      "title": "Composition-Driven Perpendicular Magnetic Anisotropy in Potentiostatically Electrodeposited $\\mathrm{Co}_{1-x}\\mathrm{Tb}_{x}$ Thin Films",
+      "url": "https://arxiv.org/abs/2612.12002v1",
+      "date": "2026-12-07",
+      "summary": "The study investigates the composition-dependent magnetic properties of potentiostatically electrodeposited Co1-xTbx thin films for spintronics. The authors discover that while Co-rich and Tb-rich films show in-plane magnetization, intermediate compositions (x = 0.22, 0.28) exhibit robust perpendicular magnetic anisotropy driven by 3d–4f orbital hybridization, with surface mounded features actively pinning domain boundaries.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.09210v1",
       "title": "Low-Temperature Synthesis of Graphene-Confined Two-Dimensional Metal Iodides",
