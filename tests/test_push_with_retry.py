@@ -37,11 +37,17 @@ class TestPushWithRetry(unittest.TestCase):
                 env=env,
             )
             attempts = int(counter.read_text(encoding="utf-8"))
+            other = Path(f"{counter}.other")
+            self.other_git_calls = other.read_text(encoding="utf-8").splitlines() if other.exists() else []
             return result, attempts
 
     def test_retries_transient_failure_then_succeeds(self):
         result, attempts = self._run_with_fake_commands(
             """#!/usr/bin/env bash
+if [[ "$1" != "push" ]]; then
+  echo "$*" >> "$ATTEMPT_FILE.other"
+  exit 0
+fi
 attempts=0
 [[ -f "$ATTEMPT_FILE" ]] && attempts=$(cat "$ATTEMPT_FILE")
 attempts=$((attempts + 1))
@@ -54,10 +60,12 @@ echo "$attempts" > "$ATTEMPT_FILE"
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(attempts, 2)
         self.assertIn("retrying in 1s", result.stdout)
+        self.assertEqual(self.other_git_calls, ["pull --rebase --autostash upstream main"])
 
     def test_stops_after_configured_attempt_limit(self):
         result, attempts = self._run_with_fake_commands(
             """#!/usr/bin/env bash
+[[ "$1" == "push" ]] || exit 1
 attempts=0
 [[ -f "$ATTEMPT_FILE" ]] && attempts=$(cat "$ATTEMPT_FILE")
 attempts=$((attempts + 1))

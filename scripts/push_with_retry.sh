@@ -20,4 +20,10 @@ for ((attempt = 1; attempt <= max_attempts; attempt++)); do
   delay=$((base_delay * attempt))
   echo "::warning::git push attempt ${attempt}/${max_attempts} failed; retrying in ${delay}s."
   sleep "$delay"
+
+  # The branch may have moved during a long run; replay our commit on top of it.
+  if ! git pull --rebase --autostash "$remote" "$branch"; then
+    echo "::warning::could not rebase onto ${remote}/${branch}; retrying the push as is."
+    git rebase --abort 2>/dev/null || true
+  fi
 done
