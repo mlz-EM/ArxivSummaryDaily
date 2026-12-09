@@ -1,7 +1,7 @@
 name: pages
 on:
   schedule:
-    # Runs at 4:17 AM Eastern, after the Pacific daily-quota reset and off the hour.
+    # Runs at 12:17 AM Eastern, off the hour.
     - cron: '17 0 * * *'
       timezone: 'America/New_York'
   # Or you can trigger it manually
@@ -86,10 +86,14 @@ jobs:
         continue-on-error: true
         run: arxivsummary scan
 
+      # LinkedIn cooldowns can take 30 minutes, so this scan runs in the
+      # background while the other sources are scraped and summarized.
       - name: Scrape non-Google JobSpy providers
         id: scrape-jobspy-other
         continue-on-error: true
-        run: jobsummary scan --source other
+        run: |
+          nohup jobsummary scan --source other > "$RUNNER_TEMP/jobspy-other.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/jobspy-other.pid"
 
       - name: Scrape Google Jobs
         id: scrape-jobspy-google
@@ -149,13 +153,6 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
         run: arxivsummary summarize
 
-      - name: Summarize JobSpy jobs
-        id: summarize-jobspy
-        continue-on-error: true
-        env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-        run: jobsummary summarize
-
       - name: Summarize new Interfolio jobs
         id: summarize-interfolio
         continue-on-error: true
@@ -185,6 +182,23 @@ jobs:
           if [ -s data/insideHigherEdJobsPending.json ]; then
             insidehigheredjobs --output-dir data summarize
           fi
+
+      - name: Wait for JobSpy background scan
+        continue-on-error: true
+        run: |
+          pid="$(cat "$RUNNER_TEMP/jobspy-other.pid")"
+          # Stream the scan log until the process exits; stop it after 40 minutes.
+          if ! timeout 2400 tail --pid="$pid" -n +1 -f "$RUNNER_TEMP/jobspy-other.log"; then
+            echo "::warning::JobSpy background scan did not finish in time; summarizing what it queued so far."
+            kill "$pid" 2>/dev/null || true
+          fi
+
+      - name: Summarize JobSpy jobs
+        id: summarize-jobspy
+        continue-on-error: true
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: jobsummary summarize
 
       - name: Retry unfinished queues after provider cooldowns
         id: retry-pending

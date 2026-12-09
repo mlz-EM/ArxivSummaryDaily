@@ -1,11 +1,13 @@
 """Command-line workflow for isolated JobSpy scans and summarization."""
 
 import argparse
+import fcntl
 import json
 import os
 import re
 import time
 from collections import Counter
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any, Dict, List
 
@@ -81,6 +83,26 @@ def _merge_pending_jobs(
     return list(merged.values())
 
 
+@contextmanager
+def _pending_lock(path: Path):
+    """Serialize queue updates: the non-Google scan may run beside other steps."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.with_name(f".{path.name}.lock").open("w") as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(handle, fcntl.LOCK_UN)
+
+
+def _append_pending_jobs(path: Path, records: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Merge records into the queue as it is on disk now, not as first loaded."""
+    with _pending_lock(path):
+        pending = _merge_pending_jobs(_load_pending_jobs(path), records)
+        _write_pending_jobs(path, pending)
+    return pending
+
+
 def _config_for_source(source: str) -> Dict[str, Any]:
     config = dict(JOB_CONFIG)
     configured_sites = config.get("site_name", [])
@@ -141,8 +163,7 @@ def scan(output_dir: str, source: str) -> int:
             batches = _scan_jobspy(config)
         for records, errors in batches:
             incoming = _merge_pending_jobs(incoming, records)
-            pending = _merge_pending_jobs(pending, records)
-            _write_pending_jobs(path, pending)
+            pending = _append_pending_jobs(path, records)
     except Exception as exc:
         print(f"::warning::JobSpy {source} scan failed; its existing queue was retained: {exc}")
         return 0
