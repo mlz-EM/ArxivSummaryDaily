@@ -1,41 +1,45 @@
 {
-  "generatedAt": "2026-12-09T14:31:32-05:00",
+  "generatedAt": "2026-12-10T16:28:21-05:00",
   "model": "gemini-3.8-flash",
-  "runId": "48380471732",
+  "runId": "48645397479",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.8-flash"
   ],
   "modelFallbacks": [],
-  "inputJobs": 129,
+  "inputJobs": 124,
   "alreadyProcessed": 113,
-  "prefiltered": 4,
+  "prefiltered": 5,
   "prefilterReasons": {
-    "clinical_or_health": 1,
-    "humanities_or_social_science": 2,
-    "life_sciences": 1
+    "business_or_law": 2,
+    "non_tenure_track": 2,
+    "humanities_or_social_science": 1
   },
-  "accepted": 3,
-  "rejected": 9,
+  "accepted": 1,
+  "rejected": 5,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=ca6fe5f3c912248e",
-      "reason": "clinical_or_health"
+      "url": "https://www.indeed.com/viewjob?jk=b4736494d8f51862",
+      "reason": "business_or_law"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=accc07d194359a34",
-      "reason": "humanities_or_social_science"
+      "url": "https://www.indeed.com/viewjob?jk=a9beab578e061a50",
+      "reason": "business_or_law"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=d7866711dc093dbb",
-      "reason": "life_sciences"
+      "url": "https://www.indeed.com/viewjob?jk=b82758a729a552d6",
+      "reason": "non_tenure_track"
     },
     {
-      "url": "https://www.learn4good.com/jobs/greensboro/north-carolina/education/5716186571/e/",
+      "url": "https://www.indeed.com/viewjob?jk=0c59c0f7fc96a7bb",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=b4a8f6169d09e200",
       "reason": "humanities_or_social_science"
     }
   ]

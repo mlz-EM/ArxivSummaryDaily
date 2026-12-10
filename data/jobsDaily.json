@@ -2,7 +2,7 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-09T14:31:32-05:00",
+    "generatedAt": "2026-12-10T16:28:21-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
       "This report includes recent tenure-track engineering-related positions from Google, LinkedIn and Indeed.",
@@ -12,13 +12,140 @@
   "items": [
     {
       "id": "www-viewjob",
+      "title": "Assistant Professor, Seafood & Coastal Economics",
+      "url": "https://www.indeed.com/viewjob?jk=b4736494d8f51862",
+      "date": "2026-12-10",
+      "location": "Virginia Tech at Hampton, VA, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant/Associate Professor Accounting",
+      "url": "https://www.indeed.com/viewjob?jk=a9beab578e061a50",
+      "date": "2026-12-10",
+      "location": "The College of St. Scholastica at Duluth, MN, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Teaching Professor of Multimedia Journalism (Non-Tenure Track)",
+      "url": "https://www.indeed.com/viewjob?jk=b82758a729a552d6",
+      "date": "2026-12-10",
+      "location": "Roosevelt University at Chicago, IL, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Non-tenure track Assistant Professor",
+      "url": "https://www.indeed.com/viewjob?jk=0c59c0f7fc96a7bb",
+      "date": "2026-12-10",
+      "location": "Colorado State University at Fort Collins, CO, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor of Chemistry",
+      "url": "https://www.indeed.com/viewjob?jk=a319ca0cd661f7c2",
+      "date": "2026-12-10",
+      "location": "Georgia College at Milledgeville, GA, US",
+      "description": "Tenure-track assistant professor position teaching analytical chemistry and introductory chemistry while leading undergraduate research.",
+      "fitScore": 1,
+      "isNew": true,
+      "keywords": [
+        "analytical chemistry",
+        "instrumental analysis",
+        "materials characterization",
+        "general chemistry",
+        "undergraduate research"
+      ]
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant/Associate Professor of Financial Planning",
+      "url": "https://www.indeed.com/viewjob?jk=734e383e5dd5de8f",
+      "date": "2026-12-10",
+      "location": "Wheaton College at Wheaton, IL, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor, Anatomy",
+      "url": "https://www.indeed.com/viewjob?jk=2a068520d5f7ce4d",
+      "date": "2026-12-10",
+      "location": "San Bernardino Community College District at San Bernardino, CA, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor of Linguistics",
+      "url": "https://www.indeed.com/viewjob?jk=b4a8f6169d09e200",
+      "date": "2026-12-09",
+      "location": "University of Wisconsin–Madison at Madison, WI, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor of Management (Tenure-Track)",
+      "url": "https://www.indeed.com/viewjob?jk=0667bde9fc2632e2",
+      "date": "2026-12-09",
+      "location": "City University of New York at New York, NY, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant or Associate Professor of Chemistry (Organic)",
+      "url": "https://www.indeed.com/viewjob?jk=04629481eacd4d6a",
+      "date": "2026-12-09",
+      "location": "Hofstra University at Hempstead, NY, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor 102890",
+      "url": "https://www.indeed.com/viewjob?jk=4cf7dc713d448fad",
+      "date": "2026-12-09",
+      "location": "University of West Florida at Pensacola, FL, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
       "title": "Assistant Professor ~ Social Work",
       "url": "https://www.indeed.com/viewjob?jk=ca6fe5f3c912248e",
       "date": "2026-12-09",
       "location": "Nazareth University at Rochester, NY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -29,7 +156,7 @@
       "location": "Florida Atlantic University at Boca Raton, FL, US",
       "description": "Tenure-track position focusing on semiconductor devices, materials, microelectronics fabrication, and characterization.",
       "fitScore": 2,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "semiconductor materials",
         "microelectronics",
@@ -46,7 +173,7 @@
       "location": "UC San Diego at San Diego, CA, US",
       "description": "Tenure-track data science role welcoming physical sciences applications, AI for natural sciences, and computational modeling.",
       "fitScore": 1,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "AI for natural sciences",
         "data science",
@@ -63,7 +190,7 @@
       "location": "San Bernardino Community College District at San Bernardino, CA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -74,7 +201,7 @@
       "location": "Western Carolina University at Cullowhee, NC, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -85,7 +212,7 @@
       "location": "Emporia State University at Emporia, KS, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -96,7 +223,7 @@
       "location": "Abilene Christian University at Abilene, TX, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -107,7 +234,7 @@
       "location": "Southern Illinois University Carbondale at Carbondale, IL, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -118,7 +245,7 @@
       "location": "Farmingdale State College at Farmingdale, NY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -129,7 +256,7 @@
       "location": "Clarkson University at Potsdam, NY, US",
       "description": "Tenure-track faculty position in chemistry and biochemistry with explicit interest in biomaterials and bioanalytical chemistry.",
       "fitScore": 1,
-      "isNew": true,
+      "isNew": false,
       "keywords": [
         "biomaterials",
         "bioanalytical chemistry",
@@ -145,7 +272,7 @@
       "location": "University of North Carolina at Pembroke at Pembroke, NC, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -156,7 +283,7 @@
       "location": "Kettering University at Flint, MI, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -167,40 +294,7 @@
       "location": "Texas Tech University Health Sciences Center at Amarillo, TX, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-e",
-      "title": "Tenure-Track Political Science Professor & Mentor",
-      "url": "https://www.learn4good.com/jobs/greensboro/north-carolina/education/5716186571/e/",
-      "date": "2026-12-07",
-      "location": "N.C. A&T at Greensboro, NC",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-viewjob",
-      "title": "Assistant Professor",
-      "url": "https://www.indeed.com/viewjob?jk=149ab63cf17053d8",
-      "date": "2026-12-07",
-      "location": "University of Central Arkansas at Conway, AR, USA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-jobdetail-481809-tenure-track-assistant-professor-or-associate-professor",
-      "title": "Tenure Track, Assistant Professor or Associate Professor",
-      "url": "https://www.communitycollegejobs.com/jobdetail-481809-tenure-track-assistant-professor-or-associate-professor",
-      "date": "2026-11-24",
-      "location": "University of North Carolina at Chapel Hill at North Carolina",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -297,6 +391,28 @@
       "url": "https://www.indeed.com/viewjob?jk=a2fc0c024fc65c10",
       "date": "2026-12-08",
       "location": "Auburn University Montgomery at Montgomery, AL, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-e",
+      "title": "Tenure-Track Political Science Professor & Mentor",
+      "url": "https://www.learn4good.com/jobs/greensboro/north-carolina/education/5716186571/e/",
+      "date": "2026-12-07",
+      "location": "N.C. A&T at Greensboro, NC",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor",
+      "url": "https://www.indeed.com/viewjob?jk=149ab63cf17053d8",
+      "date": "2026-12-07",
+      "location": "University of Central Arkansas at Conway, AR, USA",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -1848,6 +1964,17 @@
       "url": "https://www.indeed.com/viewjob?jk=6fcde3c81e87e8c0",
       "date": "2026-11-25",
       "location": "SUNY Morrisville at Morrisville, NY, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-jobdetail-481809-tenure-track-assistant-professor-or-associate-professor",
+      "title": "Tenure Track, Assistant Professor or Associate Professor",
+      "url": "https://www.communitycollegejobs.com/jobdetail-481809-tenure-track-assistant-professor-or-associate-professor",
+      "date": "2026-11-24",
+      "location": "University of North Carolina at Chapel Hill at North Carolina",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -65214,17 +65341,6 @@
       "url": "https://www.indeed.com/viewjob?jk=b062404db73b7ce3",
       "date": "2025-12-10",
       "location": "Chicago State University at Chicago, IL, US",
-      "description": "",
-      "fitScore": 0,
-      "isNew": false,
-      "keywords": []
-    },
-    {
-      "id": "www-viewjob",
-      "title": "Assistant Professor of English (Tenure-Track, Rank Open)",
-      "url": "https://www.indeed.com/viewjob?jk=c0346bc44a81bf8e",
-      "date": "2025-12-09",
-      "location": "University of West Alabama (UWA) at Livingston, AL, US",
       "description": "",
       "fitScore": 0,
       "isNew": false,

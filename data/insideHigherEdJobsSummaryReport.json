@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T14:13:57-05:00",
+  "generatedAt": "2026-12-10T16:04:36-05:00",
   "model": "gemini-3.6-flash",
-  "runId": "48380471732",
+  "runId": "48645397479",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.6-flash"
@@ -9,16 +9,16 @@
   "modelFallbacks": [
     {
       "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.6-flash"
     }
   ],
-  "inputJobs": 32,
+  "inputJobs": 29,
   "alreadyProcessed": 0,
   "prefiltered": 0,
   "prefilterReasons": {},
-  "accepted": 3,
-  "rejected": 29,
+  "accepted": 5,
+  "rejected": 24,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",

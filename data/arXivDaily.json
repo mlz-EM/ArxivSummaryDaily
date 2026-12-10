@@ -1,15 +1,25 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-09T14:08:46-05:00",
+    "model": "gemini-3.6-flash",
+    "generatedAt": "2026-12-10T16:03:13-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 514 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 516 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.15011v1",
+      "title": "Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design",
+      "url": "https://arxiv.org/abs/2612.15011v1",
+      "date": "2026-12-09",
+      "summary": "This study investigates how introducing an ultra-thin ALD AlOxHy interlayer affects nanoscale microstructure and adhesion at aluminum-polyimide interfaces. Using high-resolution characterization techniques, the authors identified four interfacial phase regimes and found that the ALD wetting layer significantly enhances adhesion, yielding a 35% increase in interfacial shear strength and a 2.7-fold increase in adhesion energy.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.12543v1",
       "title": "Disturbance-resistant macroscopic Fourier ptychographic imaging with spatially encoded synthetic aperture",
@@ -37,6 +47,17 @@
       "date": "2026-12-08",
       "summary": "The objective is to probe and control molecular-level clay-water interactions during montmorillonite swelling. The authors show that CO2 nanobubbles alter swelling pathways by acting as molecular gates. Unlike deionized water, which causes localized delamination, CO2-enriched solutions foster distributed crystalline swelling and modulate clay slurry viscosity by over an order of magnitude.",
       "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.13844v1",
+      "title": "Observation of superlubric sliding ferroelectricity",
+      "url": "https://arxiv.org/abs/2612.13844v1",
+      "date": "2026-12-08",
+      "summary": "This paper investigates whether structural superlubricity and sliding ferroelectricity can coexist in van der Waals heterostructures. Using operando TEM and KPFM, the authors demonstrated superlubric sliding ferroelectricity in MoS2/hBN/MoS2 heterostructures at room temperature, revealing an order-of-magnitude reduction in both stacking-energy barriers and switching energy.",
+      "tags": [
+        "cond-mat-mes-hall",
         "cond-mat-mtrl-sci"
       ]
     },
