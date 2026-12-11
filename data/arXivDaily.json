@@ -1,15 +1,66 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-10T16:03:13-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-11T17:09:23-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 516 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 521 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.17134v1",
+      "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
+      "url": "https://arxiv.org/abs/2612.17134v1",
+      "date": "2026-12-10",
+      "summary": "This study aims to determine the microscopic origin of subgap optical absorption in disordered s-wave superconductors. Microscopic calculations reveal that spatially correlated disorder, rather than inhomogeneity alone, creates extended suppressed-superconductivity regions hosting low-energy states that enable subgap transitions. A model incorporating correlated disorder successfully reproduces the measured terahertz absorption spectrum and subgap tail of NbN films.",
+      "tags": [
+        "cond-mat-supr-con"
+      ]
+    },
+    {
+      "id": "arxiv-2612.16396v1",
+      "title": "Mechanical and Structural Properties of Ultra-Low-Density Silica Aerogels Prepared by a Thermally Assisted One-Step TMOS Route",
+      "url": "https://arxiv.org/abs/2612.16396v1",
+      "date": "2026-12-10",
+      "summary": "This study investigates the structural and mechanical properties of ultra-low-density silica aerogels synthesized via a thermally assisted one-step TMOS route. Heating drastically reduced gelation time, yielding monoliths with up to 99.79% porosity. The Young's modulus dropped significantly with decreasing density, while varying synthesis parameters modulated stiffness independently of BET surface area and mass-fractal dimensions.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.16308v1",
+      "title": "Epitaxial Synthesis of a Complex Cubic Phase of FeMn",
+      "url": "https://arxiv.org/abs/2612.16308v1",
+      "date": "2026-12-10",
+      "summary": "The objective is to epitaxially synthesize and characterize thin films of a rare complex cubic phase of FeMn. Using molecular beam epitaxy, the authors successfully stabilized this 58-atom-per-unit-cell cubic phase on MgO(111) substrates and observed substrate-dependent crystallographic orientations on LaSrAlO4(001), establishing a platform to explore emergent magnetic phenomena and structural complexity.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.16301v1",
+      "title": "Orientation-dependent interfacial ferroelectricity coupled to superconductivity at LaAlO3/KTaO3 interfaces",
+      "url": "https://arxiv.org/abs/2612.16301v1",
+      "date": "2026-12-10",
+      "summary": "This study examines interfacial ferroelectricity and its coupling to superconductivity across different LaAlO3/KTaO3 crystal orientations. The authors demonstrate switchable electric polarization and resistance hysteresis at (110) and (111) interfaces, whereas (100) interfaces exhibit no ferroelectric switching. This orientation dependence directly mirrors the emergence of interfacial superconductivity, indicating an intimate connection between the two phenomena.",
+      "tags": [
+        "cond-mat-supr-con"
+      ]
+    },
+    {
+      "id": "arxiv-2612.16231v1",
+      "title": "Physics-Informed Electron-Probe Metrology for Quantitative Performance Assessment in Scanning Electron Microscopy",
+      "url": "https://arxiv.org/abs/2612.16231v1",
+      "date": "2026-12-10",
+      "summary": "This work aims to develop a physics-informed framework for quantitatively reconstructing two-dimensional electron-probe intensity distributions from backscattered-electron SEM images. By integrating Monte Carlo transport simulations into an unconstrained inverse method, the authors successfully reconstructed asymmetric probe morphologies and current delivery profiles without assuming Gaussian distributions, outperforming conventional scalar resolution metrics in predicting local image contrast.",
+      "tags": [
+        "physics-ins-det",
+        "physics-app-ph"
+      ]
+    },
     {
       "id": "arxiv-2612.15011v1",
       "title": "Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design",

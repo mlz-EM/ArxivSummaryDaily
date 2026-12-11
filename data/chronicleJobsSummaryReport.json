@@ -1,16 +1,25 @@
 {
-  "generatedAt": "2026-12-10T16:03:39-05:00",
+  "generatedAt": "2026-12-11T17:37:39-05:00",
   "model": "gemini-3.8-flash",
-  "runId": "48645397479",
-  "summaryPasses": 1,
-  "modelsUsed": [],
-  "modelFallbacks": [],
-  "inputJobs": 0,
+  "runId": "48884608561",
+  "summaryPasses": 2,
+  "modelsUsed": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+  ],
+  "modelFallbacks": [
+    {
+      "model": "gemini-3.8-flash",
+      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
+      "nextModel": "gemini-3.6-flash"
+    }
+  ],
+  "inputJobs": 303,
   "alreadyProcessed": 0,
   "prefiltered": 0,
   "prefilterReasons": {},
-  "accepted": 0,
-  "rejected": 0,
+  "accepted": 54,
+  "rejected": 249,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
