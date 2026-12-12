@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T17:37:39-05:00",
-  "runId": "48884608561",
+  "generatedAt": "2026-12-12T16:18:18-05:00",
+  "runId": "49024208449",
   "complete": true,
   "remainingQueued": {
     "Chronicle": 0,
@@ -10,41 +10,16 @@
     "arXiv": 0
   },
   "stopReason": "",
-  "rounds": [
-    {
-      "pass": 1,
-      "waitSeconds": 321.5,
-      "before": {
-        "Chronicle": 1,
-        "Inside Higher Ed": 0,
-        "Interfolio": 0,
-        "JobSpy": 0,
-        "arXiv": 0
-      },
-      "after": {
-        "Chronicle": 0,
-        "Inside Higher Ed": 0,
-        "Interfolio": 0,
-        "JobSpy": 0,
-        "arXiv": 0
-      },
-      "outcomes": [
-        {
-          "source": "Chronicle",
-          "exitCode": 0
-        }
-      ]
-    }
-  ],
+  "rounds": [],
   "runtime": {
-    "runId": "48884608561",
-    "startedAt": 1797026897.1822824,
+    "runId": "49024208449",
+    "startedAt": 1797108749.6446753,
     "requests": {
-      "gemini-3.8-flash": 5,
-      "gemini-3.6-flash": 12
+      "gemini-3.8-flash": 4,
+      "gemini-3.6-flash": 1
     },
     "serviceFailures": {
-      "gemini-3.8-flash": 2
+      "gemini-3.8-flash": 1
     }
   }
 }

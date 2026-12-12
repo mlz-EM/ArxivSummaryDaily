@@ -1,28 +1,19 @@
 {
-  "generatedAt": "2026-12-11T17:10:50-05:00",
+  "generatedAt": "2026-12-12T15:52:29-05:00",
   "model": "gemini-3.8-flash",
-  "runId": "48884608561",
+  "runId": "49024208449",
   "summaryPasses": 1,
-  "modelsUsed": [
-    "gemini-3.8-flash"
-  ],
+  "modelsUsed": [],
   "modelFallbacks": [],
-  "inputJobs": 13,
+  "inputJobs": 0,
   "alreadyProcessed": 0,
-  "prefiltered": 1,
-  "prefilterReasons": {
-    "clinical_or_health": 1
-  },
+  "prefiltered": 0,
+  "prefilterReasons": {},
   "accepted": 0,
-  "rejected": 12,
+  "rejected": 0,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
-  "prefilterExamples": [
-    {
-      "url": "https://apply.interfolio.com/198811",
-      "reason": "clinical_or_health"
-    }
-  ]
+  "prefilterExamples": []
 }

@@ -1,8 +1,8 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-11T17:31:56-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-12T16:18:17-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
       "This report includes recent tenure-track engineering-related positions from Google, LinkedIn and Indeed.",
@@ -11,6 +11,39 @@
   },
   "items": [
     {
+      "id": "www-viewjob",
+      "title": "Assistant Professor, Health Sciences Librarian",
+      "url": "https://www.indeed.com/viewjob?jk=1da5ef3d7474ad00",
+      "date": "2026-12-12",
+      "location": "Oakland University at Rochester, MI, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor- Mathematics and Computer Science",
+      "url": "https://www.indeed.com/viewjob?jk=80ec7d6b421cd535",
+      "date": "2026-12-12",
+      "location": "City University of New York at Queens, NY, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Faculty.Professor.Research Assistant - Full-Time",
+      "url": "https://www.indeed.com/viewjob?jk=bf0d142eb87688ae",
+      "date": "2026-12-08",
+      "location": "University of Pittsburgh at Pittsburgh, PA, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
       "id": "www-4500164520",
       "title": "Instructor- Veterinarian",
       "url": "https://www.linkedin.com/jobs/view/4500164520",
@@ -18,7 +51,7 @@
       "location": "Southern Union State Community College at Valley, AL, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -29,7 +62,7 @@
       "location": "City University of New York at New York, NY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -40,7 +73,7 @@
       "location": "LSU Health Sciences Center - New Orleans at New Orleans, LA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -51,7 +84,7 @@
       "location": "North Greenville University at Tigerville, SC, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -62,7 +95,7 @@
       "location": "US Acute Care Solutions at Pittsburgh, PA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -73,7 +106,7 @@
       "location": "University of Louisville at Louisville, KY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -84,7 +117,7 @@
       "location": "Norfolk State University at Norfolk, VA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -95,7 +128,7 @@
       "location": "City University of New York at Queens, NY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -106,7 +139,7 @@
       "location": "Louisiana State University at New Orleans, LA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -117,7 +150,7 @@
       "location": "Bellarmine University at Louisville, KY, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -128,7 +161,7 @@
       "location": "San Bernardino Community College District at San Bernardino, CA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -139,7 +172,7 @@
       "location": "Western University of Health Sciences at Pomona, CA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -150,7 +183,7 @@
       "location": "University of the Pacific at Stockton, CA, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -161,68 +194,7 @@
       "location": "University of West Florida at Fort Walton Beach, FL, USA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-viewjob",
-      "title": "Assistant Professor",
-      "url": "https://www.indeed.com/viewjob?jk=129e5721fc9b1250",
-      "date": "2026-12-09",
-      "location": "Florida Atlantic University at Boca Raton, FL, US",
-      "description": "Florida Atlantic University seeks a tenure-track assistant professor in quantum computing with applications including materials science.",
-      "fitScore": 2,
-      "isNew": true,
-      "keywords": [
-        "quantum computing",
-        "materials science",
-        "electrical engineering",
-        "computer science",
-        "advanced computing"
-      ]
-    },
-    {
-      "id": "www-viewjob",
-      "title": "Assistant Professor Space Operations",
-      "url": "https://www.indeed.com/viewjob?jk=1f7a8e658b151355",
-      "date": "2026-12-05",
-      "location": "Embry-Riddle Aeronautical University at Daytona Beach, FL, USA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-4498809668",
-      "title": "PhD Assistant Professor or Associate Professor or Professor",
-      "url": "https://www.linkedin.com/jobs/view/4498809668",
-      "date": "2026-12-04",
-      "location": "Oregon Health & Science University at Portland, Oregon Metropolitan Area",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-jobdetail-482985-clinical-assistant-professor",
-      "title": "Clinical Assistant Professor",
-      "url": "https://www.communitycollegejobs.com/jobdetail-482985-clinical-assistant-professor",
-      "date": "2026-12-01",
-      "location": "University of North Carolina at Chapel Hill at North Carolina",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "www-4491750552",
-      "title": "Assistant Professor Instruction - School of Nursing Graduate Studies",
-      "url": "https://www.linkedin.com/jobs/view/4491750552",
-      "date": "2026-11-17",
-      "location": "American Association of Colleges of Nursing (AACN) at Galveston, TX, USA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -307,6 +279,23 @@
       "fitScore": 0,
       "isNew": false,
       "keywords": []
+    },
+    {
+      "id": "www-viewjob",
+      "title": "Assistant Professor",
+      "url": "https://www.indeed.com/viewjob?jk=129e5721fc9b1250",
+      "date": "2026-12-09",
+      "location": "Florida Atlantic University at Boca Raton, FL, US",
+      "description": "Florida Atlantic University seeks a tenure-track assistant professor in quantum computing with applications including materials science.",
+      "fitScore": 2,
+      "isNew": false,
+      "keywords": [
+        "quantum computing",
+        "materials science",
+        "electrical engineering",
+        "computer science",
+        "advanced computing"
+      ]
     },
     {
       "id": "www-viewjob",
@@ -668,6 +657,17 @@
     },
     {
       "id": "www-viewjob",
+      "title": "Assistant Professor Space Operations",
+      "url": "https://www.indeed.com/viewjob?jk=1f7a8e658b151355",
+      "date": "2026-12-05",
+      "location": "Embry-Riddle Aeronautical University at Daytona Beach, FL, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-viewjob",
       "title": "Associate/Full Professor Faculty Position in Reservoir Engineering School of Minerals and Subsurface Energy",
       "url": "https://www.indeed.com/viewjob?jk=6055453c930fe432",
       "date": "2026-12-05",
@@ -716,6 +716,17 @@
       "url": "https://www.indeed.com/viewjob?jk=a601589af0be7c46",
       "date": "2026-12-05",
       "location": "Old Dominion University at Norfolk, VA, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-4498809668",
+      "title": "PhD Assistant Professor or Associate Professor or Professor",
+      "url": "https://www.linkedin.com/jobs/view/4498809668",
+      "date": "2026-12-04",
+      "location": "Oregon Health & Science University at Portland, Oregon Metropolitan Area",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -1194,6 +1205,17 @@
       "url": "https://www.google.com/goto?url=CAES3QEBxCJF13eRBDa3VNFtu72ZwgbA35Do3lUTBXXyHsHj8eH70Le9CK2FGGh-MZPAHTkdQpfJrBrr_5NGomwPgt2xC7yAvitapEy7zHItGoH6W64nn2FTW4-IhSGMdA4BzcFtUSEdtOWGFuSt7dq-tc4CrEB4xad-tRkRObqwtDCS22JYulgAukMkguqOSHYxTGJd7ExapwcRGL5jezkgUStWZxov79hKqx1ZAlwngKTBjVmz9iJEntu5bG2cfyi57QYwm47PZc3kY-YogI_zQPBrJnjc-JjLFqWzYVddIw&gsessionid=WdEn2B8MwnjVae7VOTfofG3On8ZFrh94oAw8aUQnJCRIltqLySkzLw",
       "date": "2026-12-02",
       "location": "H-Net at Wilmington, NC",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-jobdetail-482985-clinical-assistant-professor",
+      "title": "Clinical Assistant Professor",
+      "url": "https://www.communitycollegejobs.com/jobdetail-482985-clinical-assistant-professor",
+      "date": "2026-12-01",
+      "location": "University of North Carolina at Chapel Hill at North Carolina",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -4027,6 +4049,17 @@
       "url": "https://www.indeed.com/viewjob?jk=491e2b1568932d99",
       "date": "2026-11-18",
       "location": "Montclair State University at Montclair, NJ, USA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "www-4491750552",
+      "title": "Assistant Professor Instruction - School of Nursing Graduate Studies",
+      "url": "https://www.linkedin.com/jobs/view/4491750552",
+      "date": "2026-11-17",
+      "location": "American Association of Colleges of Nursing (AACN) at Galveston, TX, USA",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -65534,17 +65567,6 @@
       "url": "https://www.indeed.com/viewjob?jk=2a62fce04ce56a4b",
       "date": "2025-12-12",
       "location": "West Virginia University at Beckley, WV, US",
-      "description": "",
-      "fitScore": 0,
-      "isNew": false,
-      "keywords": []
-    },
-    {
-      "id": "www-viewjob",
-      "title": "Teaching Assistant Professor of Voice - School of Music",
-      "url": "https://www.indeed.com/viewjob?jk=7b3f359cc121b349",
-      "date": "2025-12-11",
-      "location": "West Virginia University at Morgantown, WV, US",
       "description": "",
       "fitScore": 0,
       "isNew": false,
