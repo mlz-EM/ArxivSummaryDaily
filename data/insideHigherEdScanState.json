@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "bootstrapComplete": true,
-  "lastRunAt": "2026-12-12T20:59:18Z",
-  "lastSitemapCount": 24212,
-  "lastSitemapMaxId": 3586486,
+  "lastRunAt": "2026-12-13T20:04:03Z",
+  "lastSitemapCount": 24127,
+  "lastSitemapMaxId": 3586489,
   "seenIds": [
     1660101,
     1670303,
@@ -66234,7 +66234,9 @@
     3586483,
     3586484,
     3586485,
-    3586486
+    3586486,
+    3586488,
+    3586489
   ],
   "pendingErrors": {
     "3547552": {
@@ -66244,14 +66246,14 @@
     }
   },
   "lastScanReport": {
-    "sitemapJobs": 24212,
-    "requests": 685,
-    "knownSkipped": 23527,
-    "queued": 38,
-    "titleExcluded": 597,
-    "profileExcluded": 37,
-    "dateExcluded": 12,
-    "expired": 1,
+    "sitemapJobs": 24127,
+    "requests": 2,
+    "knownSkipped": 24125,
+    "queued": 0,
+    "titleExcluded": 2,
+    "profileExcluded": 0,
+    "dateExcluded": 0,
+    "expired": 0,
     "missing": 0,
     "errors": 0
   }

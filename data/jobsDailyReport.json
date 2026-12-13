@@ -1,21 +1,51 @@
 {
-  "generatedAt": "2026-12-12T16:18:17-05:00",
+  "generatedAt": "2026-12-13T15:31:30-05:00",
   "model": "gemini-3.8-flash",
-  "runId": "49024208449",
+  "runId": "49156513548",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.8-flash"
   ],
   "modelFallbacks": [],
-  "inputJobs": 153,
-  "alreadyProcessed": 150,
-  "prefiltered": 0,
-  "prefilterReasons": {},
-  "accepted": 0,
-  "rejected": 3,
+  "inputJobs": 176,
+  "alreadyProcessed": 158,
+  "prefiltered": 6,
+  "prefilterReasons": {
+    "humanities_or_social_science": 2,
+    "life_sciences": 1,
+    "non_tenure_track": 2,
+    "clinical_or_health": 1
+  },
+  "accepted": 4,
+  "rejected": 8,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
-  "prefilterExamples": []
+  "prefilterExamples": [
+    {
+      "url": "https://www.indeed.com/viewjob?jk=ac5691adf15f2190",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=712fb99e185960b4",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=977d48b555cc52af",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=e3708ed8a18572ba",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4499798315",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4497757858",
+      "reason": "clinical_or_health"
+    }
+  ]
 }
