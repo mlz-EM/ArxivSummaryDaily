@@ -38,11 +38,11 @@ QUERY = '(all:"ptychography" OR all:"electron microscopy")'     # Papers in CATE
 # LLM API settings
 LLM_CONFIG = {
     'api_key': os.getenv("LLM_API_KEY", "YOUR_API_HERE"),                  # API key from the environment
-    'model': os.getenv("LLM_MODEL", "gemini-3.8-flash"),                  # Try 3.8 first, then independent free-tier fallbacks
-    'fallback_models': [name.strip() for name in os.getenv("LLM_FALLBACK_MODELS", "gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if name.strip()],
+    'model': os.getenv("LLM_MODEL", "gemini-4-hydrogen"),
+    'fallback_models': [name.strip() for name in os.getenv("LLM_FALLBACK_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if name.strip()],
     'api_url': "https://generativelanguage.googleapis.com/v1beta/models",   # API base URL
     'temperature': 0.5,                                                     # Temperature
-    'max_output_tokens': 65536,                                             # Supported by both configured models
+    'max_output_tokens': 65536,                                             # Supported by all configured models
     'job_batch_size': 500,                                                  # Ceiling; token budgets reduce long batches
     'job_batch_input_tokens': 100000,                                       # Fit many jobs without half-million-token requests
     'job_output_tokens_per_item': 256,                                      # Budget for an all-accepted response
@@ -65,12 +65,11 @@ LAST_RUN_FILE = "last_run.json"  # Persist the newest fetched arXiv entry for in
 
 # Job query
 JOB_CONFIG = {
-    'site_name': ["indeed", "linkedin", "google", ],
+    'site_name': ["indeed", "linkedin"],
     'search_term': "professor tenure -adjunct -dean -chair -lecturer -temporary -medical -clinical -visiting",
-    'google_search_term': "tenure tracked professor in the north america",
     'location': "USA",
-    'results_wanted': 100,
-    'hours_old': 30*24,
+    'results_wanted': 1000,
+    'hours_old': 7 * 24,
     'country_indeed': 'USA',
     'linkedin_fetch_description': True  # Gets more info such as description, direct job URL (slower)
     # proxies=["208.195.175.46:65095", "208.195.175.45:65095", "localhost"],

@@ -12,8 +12,8 @@ jobs:
     # Keep time for summarization and publishing after a full LinkedIn cooldown.
     timeout-minutes: 155
     env:
-      LLM_MODEL: gemini-3.8-flash
-      LLM_FALLBACK_MODELS: gemini-3.6-flash,gemini-3.5-flash-lite
+      LLM_MODEL: gemini-4-hydrogen
+      LLM_FALLBACK_MODELS: gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite
       LLM_QUOTA_STATE_FILE: /tmp/arxivsummary-llm-quota-state.json
       PYTHONUNBUFFERED: '1'
     concurrency:
@@ -88,19 +88,27 @@ jobs:
 
       # LinkedIn cooldowns can take 30 minutes, so this scan runs in the
       # background while the other sources are scraped and summarized.
-      - name: Scrape non-Google JobSpy providers
-        id: scrape-jobspy-other
+      - name: Scrape Indeed and LinkedIn with JobSpy
+        id: scrape-jobspy
         continue-on-error: true
         run: |
-          nohup jobsummary scan --source other > "$RUNNER_TEMP/jobspy-other.log" 2>&1 &
-          echo $! > "$RUNNER_TEMP/jobspy-other.pid"
+          nohup jobsummary scan --source jobspy > "$RUNNER_TEMP/jobspy.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/jobspy.pid"
 
-      - name: Scrape Google Jobs
-        id: scrape-jobspy-google
+      # Share one daily budget. LinkedIn uses what HigherEdJobs leaves.
+      - name: Scrape HigherEdJobs daily
+        id: scrape-higheredjobs
         continue-on-error: true
         env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: jobsummary scan --source google
+          HIGHEREDJOBS_APIFY_TOKEN: ${{ secrets.HIGHEREDJOBS_APIFY_TOKEN }}
+        run: jobsummary scan --source higheredjobs
+
+      - name: Scrape additional LinkedIn jobs daily
+        id: scrape-linkedin
+        continue-on-error: true
+        env:
+          LINKEDIN_APIFY_TOKEN: ${{ secrets.LINKEDIN_APIFY_TOKEN }}
+        run: jobsummary scan --source linkedin
 
       - name: Discover new Interfolio jobs
         id: scrape-interfolio
@@ -186,9 +194,9 @@ jobs:
       - name: Wait for JobSpy background scan
         continue-on-error: true
         run: |
-          pid="$(cat "$RUNNER_TEMP/jobspy-other.pid")"
+          pid="$(cat "$RUNNER_TEMP/jobspy.pid")"
           # Stream the scan log until the process exits; stop it after 40 minutes.
-          if ! timeout 2400 tail --pid="$pid" -n +1 -f "$RUNNER_TEMP/jobspy-other.log"; then
+          if ! timeout 2400 tail --pid="$pid" -n +1 -f "$RUNNER_TEMP/jobspy.log"; then
             echo "::warning::JobSpy background scan did not finish in time; summarizing what it queued so far."
             kill "$pid" 2>/dev/null || true
           fi

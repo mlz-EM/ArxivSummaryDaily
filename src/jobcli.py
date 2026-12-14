@@ -8,13 +8,16 @@ import re
 import time
 from collections import Counter
 from contextlib import contextmanager
+from datetime import date, datetime
+from decimal import Decimal
 from pathlib import Path
 from typing import Any, Dict, List
 
 from jobspy import scrape_jobs
 
 from config.settings import JOB_CONFIG, LLM_CONFIG, OUTPUT_DIR
-from .apify_jobs import fetch_google_jobs
+from .apify_jobs import ACTORS, DAILY_USD, ScanBudget, error_message, higheredjobs_batches, linkedin_batches
+from .feed_utils import EASTERN_TIME, canonical_job_url, date_sort_key
 from .job_summarizer import JobSummarizer
 
 
@@ -31,9 +34,9 @@ def _build_parser() -> argparse.ArgumentParser:
     scan_parser = subparsers.add_parser("scan", help="scrape one isolated provider group")
     scan_parser.add_argument(
         "--source",
-        choices=("google", "other"),
+        choices=("jobspy", *ACTORS),
         required=True,
-        help="Google alone, or every configured non-Google provider",
+        help="Run JobSpy, or run the daily paid scans in order (higheredjobs then linkedin)",
     )
     subparsers.add_parser("summarize", help="summarize all queued JobSpy records")
     return parser
@@ -64,28 +67,40 @@ def _job_key(job: Dict[str, Any]) -> str:
     return json.dumps(job, sort_keys=True, ensure_ascii=False)
 
 
-def _write_pending_jobs(path: Path, jobs: List[Dict[str, Any]]) -> None:
+def _write_json(path: Path, payload: Dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary_path = path.with_name(f".{path.name}.tmp")
-    payload = {"schemaVersion": PENDING_SCHEMA_VERSION, "jobs": jobs}
     with temporary_path.open("w", encoding="utf-8") as handle:
         json.dump(payload, handle, indent=2, ensure_ascii=False)
         handle.write("\n")
     os.replace(temporary_path, path)
 
 
+def _write_pending_jobs(path: Path, jobs: List[Dict[str, Any]]) -> None:
+    _write_json(path, {"schemaVersion": PENDING_SCHEMA_VERSION, "jobs": jobs})
+
+
 def _merge_pending_jobs(
     existing: List[Dict[str, Any]], incoming: List[Dict[str, Any]]
 ) -> List[Dict[str, Any]]:
-    merged = {_job_key(job): job for job in existing}
-    for job in incoming:
-        merged[_job_key(job)] = job
+    merged = {}
+    for job in existing + incoming:
+        if job.get("job_url"):
+            job = {**job, "job_url": canonical_job_url(job["job_url"])}
+        key = _job_key(job)
+        previous = merged.get(key)
+        if previous and job.get("site") in ("linkedin", "higheredjobs"):
+            # Parallel sources can finish in either order. Keep the richer text.
+            if len(previous.get("description") or "") > len(job.get("description") or ""):
+                job, previous = previous, job
+            job = {**previous, **{k: v for k, v in job.items() if v is not None and v != ""}}
+        merged[key] = job
     return list(merged.values())
 
 
 @contextmanager
 def _pending_lock(path: Path):
-    """Serialize queue updates: the non-Google scan may run beside other steps."""
+    """Serialize queue and budget updates while JobSpy runs in the background."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.with_name(f".{path.name}.lock").open("w") as handle:
         fcntl.flock(handle, fcntl.LOCK_EX)
@@ -103,22 +118,46 @@ def _append_pending_jobs(path: Path, records: List[Dict[str, Any]]) -> List[Dict
     return pending
 
 
-def _config_for_source(source: str) -> Dict[str, Any]:
-    config = dict(JOB_CONFIG)
-    configured_sites = config.get("site_name", [])
-    if isinstance(configured_sites, str):
-        configured_sites = [configured_sites]
+def _paid_batches(path: Path, source: str):
+    actor = ACTORS[source]
+    if not os.getenv(actor.token_name, "").strip():
+        print(f"::warning::{actor.token_name} is missing. Skipping {source}.")
+        return
 
-    if source == "google":
-        selected_sites = [site for site in configured_sites if str(site).lower() == "google"]
-    else:
-        selected_sites = [site for site in configured_sites if str(site).lower() != "google"]
-        config.pop("google_search_term", None)
+    today = datetime.now(EASTERN_TIME).date()
+    ledger = path.with_name("apifyDaily.json")
+    with _pending_lock(path):
+        state = json.loads(ledger.read_text(encoding="utf-8")) if ledger.exists() else {}
+        if not state or date.fromisoformat(state["date"]) < today:
+            state = {"date": today.isoformat()}
+        if state["date"] != today.isoformat() or source in state:
+            print(f"Skipping {source}. An attempt is already reserved for {state['date']}.")
+            return
+        available = DAILY_USD - sum(Decimal(state.get(name, "0")) for name in ACTORS)
+        if not 0 < available <= DAILY_USD:
+            print(f"::warning::No daily Apify funds available for {source}.")
+            return
+        # Hold the full remainder until this scan finishes. An interrupted
+        # process cannot leave its allocation available for another scan.
+        state[source] = str(available)
+        _write_json(ledger, state)
 
-    if not selected_sites:
-        raise ValueError(f"No JobSpy providers are configured for source group: {source}")
-    config["site_name"] = selected_sites
-    return config
+    budget = ScanBudget(actor, available)
+    try:
+        if source == "higheredjobs":
+            batches = higheredjobs_batches(budget, today)
+        else:
+            batches = linkedin_batches(budget, today, JOB_CONFIG["search_term"])
+        for records in batches:
+            yield records, {}
+    finally:
+        with _pending_lock(path):
+            state = json.loads(ledger.read_text(encoding="utf-8"))
+            if state["date"] == today.isoformat():
+                state[source] = str(budget.spent)
+                _write_json(ledger, state)
+        print(f"Apify {source} accounted for ${budget.spent:.5f}. "
+              f"${available - budget.spent:.5f} remains today.")
 
 
 def _records_from_dataframe(jobs: Any) -> List[Dict[str, Any]]:
@@ -135,41 +174,55 @@ def _jobspy_results(config):
 
 
 def _scan_jobspy(config):
-    records, errors = _jobspy_results(config)
-    yield records, errors
+    """Request the past day first. Share one cooldown schedule across both windows."""
+    delays = iter(LINKEDIN_COOLDOWNS_SECONDS)
+    errors = {}
+    counts = Counter()
+    for hours in (24, config["hours_old"]):
+        sites = [site for site in config["site_name"]
+                 if site not in errors and counts[site] < config["results_wanted"]]
+        while sites:
+            records, issues = _jobspy_results({**config, "site_name": sites, "hours_old": hours})
+            counts.update(job.get("site") for job in records)
+            for site in sites:
+                errors.pop(site, None)
+            errors.update(issues)
+            yield records, errors
 
-    for delay in LINKEDIN_COOLDOWNS_SECONDS:
-        if not re.search(r"\b429\b", errors.get("linkedin", "")):
-            break
-
-        print(f"LinkedIn returned HTTP 429. Retrying LinkedIn in {delay // 60} minutes.")
-        time.sleep(delay)
-        records, retry_errors = _jobspy_results({**config, "site_name": ["linkedin"]})
-        errors.pop("linkedin", None)
-        errors.update(retry_errors)
-        yield records, errors
+            if "linkedin" not in sites or not re.search(r"\b429\b", errors.get("linkedin", "")):
+                break
+            delay = next(delays, None)
+            if delay is None:
+                break
+            print(f"LinkedIn returned HTTP 429. Retrying LinkedIn in {delay // 60} minutes.")
+            time.sleep(delay)
+            sites = ["linkedin"]
 
 
 def scan(output_dir: str, source: str) -> int:
     """Scrape one provider group and append its records to the shared queue."""
+    provider = "JobSpy" if source == "jobspy" else "Apify"
     try:
-        config = _config_for_source(source)
         path = _pending_path(output_dir)
         pending = _load_pending_jobs(path)
         incoming = []
-        if source == "google":
-            batches = [(fetch_google_jobs(config), {})]
+        errors = {}
+        if source == "jobspy":
+            sites = JOB_CONFIG["site_name"]
+            batches = _scan_jobspy(JOB_CONFIG)
         else:
-            batches = _scan_jobspy(config)
+            sites = [source]
+            batches = _paid_batches(path, source)
         for records, errors in batches:
             incoming = _merge_pending_jobs(incoming, records)
             pending = _append_pending_jobs(path, records)
     except Exception as exc:
-        print(f"::warning::JobSpy {source} scan failed; its existing queue was retained: {exc}")
+        reason = error_message(exc) if source in ACTORS else str(exc)
+        print(f"::warning::{provider} {source} scan failed. Existing queue retained. {reason}")
         return 0
 
     counts = Counter(job.get("site") for job in incoming)
-    for site in config["site_name"]:
+    for site in sites:
         name = str(site).lower()
         if name in errors:
             print(
@@ -177,26 +230,27 @@ def scan(output_dir: str, source: str) -> int:
                 "See the provider error above."
             )
         else:
-            print(f"JobSpy {name} result count was {counts[name]}.")
+            print(f"{provider} {name} result count was {counts[name]}.")
 
     print(
-        f"JobSpy {source} scan fetched {len(incoming)} jobs; "
+        f"{provider} scan fetched {len(incoming)} jobs. "
         f"{len(pending)} total records are queued."
     )
     return 0
 
 
 def summarize(output_dir: str) -> int:
-    """Summarize the shared Google and non-Google pending queue."""
+    """Summarize the shared pending queue, newest postings first."""
     path = _pending_path(output_dir)
     if not path.exists():
         print("No JobSpy pending queue was produced; leaving the existing feed unchanged.")
         return 0
 
     try:
-        jobs = _load_pending_jobs(path)
+        jobs = _merge_pending_jobs([], _load_pending_jobs(path))
+        jobs.sort(key=lambda job: date_sort_key(job, "date_posted"), reverse=True)
         output_file = os.path.join(output_dir, "jobsDaily.json")
-        job_summarizer = JobSummarizer(LLM_CONFIG["api_key"], LLM_CONFIG.get("model"))
+        job_summarizer = JobSummarizer(LLM_CONFIG["api_key"], LLM_CONFIG.get("model"), canonical_job_url)
         success = job_summarizer.summarize_jobs(jobs, output_file)
     except Exception as exc:
         print(f"Error generating JobSpy summary: {exc}")
@@ -223,10 +277,8 @@ def main(argv=None) -> int:
     if command == "summarize":
         return summarize(args.output_dir)
 
-    # Preserve the original one-command experience while isolating Google from
-    # the other providers internally.
-    scan(args.output_dir, "other")
-    scan(args.output_dir, "google")
+    for source in ("jobspy", "higheredjobs", "linkedin"):
+        scan(args.output_dir, source)
     return summarize(args.output_dir)
 
 

@@ -237,7 +237,7 @@ class TestIncrementalPaperFlow(unittest.TestCase):
 
 
 class TestIncrementalJobFlow(unittest.TestCase):
-    def test_job_prompt_excludes_biological_backgrounds(self):
+    def test_job_prompt_limits_exclusions_to_restricted_research_scopes(self):
         job = {
             "title": "Tenure-Track Faculty Positions",
             "company": "Example University",
@@ -258,18 +258,14 @@ class TestIncrementalJobFlow(unittest.TestCase):
 
         self.assertTrue(success)
         self.assertEqual(items[0]["fitScore"], 0)
-        self.assertIn("Remove it entirely; do not output it with fitScore 1", captured["prompt"])
-        self.assertIn("cryo-electron microscopy", captured["prompt"])
-        self.assertIn("do not make a biological position a fit", captured["prompt"])
-        self.assertIn(
-            'Format location as "<school> at <city/locality>, <state/region code>, <country code>"',
-            captured["prompt"],
-        )
-        self.assertIn(
-            'Texas A&M University at College Station, TX, US',
-            captured["prompt"],
-        )
-        self.assertIn("two-letter country codes", captured["prompt"])
+        prompt = " ".join(captured["prompt"].split())
+        self.assertIn("Reject searches limited to polymers, soft matter or biological and biomedical", prompt)
+        self.assertIn("alone or combined", prompt)
+        self.assertIn("Keep mixed calls with a separate relevant direction", prompt)
+        self.assertIn("3 — An explicit research priority directly matches", prompt)
+        self.assertIn("2 — A relevant open-area call", prompt)
+        self.assertIn("School at City, State, Country code", prompt)
+        self.assertNotIn(job["date_posted"], prompt)
 
     def test_job_summarizer_skips_jobs_already_present_in_json(self):
         job = {

@@ -5,6 +5,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List
+from urllib.parse import parse_qsl, urlparse
 from zoneinfo import ZoneInfo
 
 
@@ -27,6 +28,40 @@ def to_https_url(url: Any) -> str:
     if normalized.startswith("http://"):
         return "https://" + normalized[len("http://") :]
     return normalized
+
+
+def higheredjobs_code(url: Any) -> str:
+    """Identify the same posting across HigherEdJobs search and faculty links."""
+    if not isinstance(url, str) or "higheredjobs.com" not in url.lower():
+        return ""
+    try:
+        parsed = urlparse(url)
+    except ValueError:
+        return ""
+    if parsed.hostname not in {"higheredjobs.com", "www.higheredjobs.com"}:
+        return ""
+    for key, value in parse_qsl(parsed.query):
+        if key.lower() == "jobcode" and value.isdecimal():
+            return value
+    return ""
+
+
+def canonical_job_url(url: Any) -> str:
+    """Match job-board IDs across slugs, campaign links and provider feeds."""
+    url = to_https_url(url)
+    code = higheredjobs_code(url)
+    if code:
+        return f"https://www.higheredjobs.com/faculty/details.cfm?JobCode={code}"
+    if "linkedin.com" in url.lower():
+        try:
+            parsed = urlparse(url)
+        except ValueError:
+            return url
+        if parsed.hostname and (parsed.hostname == "linkedin.com" or parsed.hostname.endswith(".linkedin.com")):
+            match = re.fullmatch(r"/jobs/view/(?:[^/]+-)?([0-9]+)/?", parsed.path)
+            if match:
+                return f"https://www.linkedin.com/jobs/view/{match.group(1)}"
+    return url
 
 
 def normalize_date(raw: Any) -> str:

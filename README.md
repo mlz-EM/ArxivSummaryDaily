@@ -2,9 +2,10 @@
 
 Forked from [https://github.com/dong-zehao/ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily) and pipelined to [personal site](https://mlz-em.github.io/personal-site/arxiv)
 
-Daily processing starts with `gemini-3.8-flash`, then falls back to
-`gemini-3.6-flash` and `gemini-3.5-flash-lite`. See [pricing](https://ai.google.dev/gemini-api/docs/pricing)
-and [model limits](https://aistudio.google.com/docs/models/gemini-3.8-flash).
+Daily processing starts with `gemini-4-hydrogen`, then falls back to
+`gemini-3.8-flash`, `gemini-3.6-flash` and `gemini-3.5-flash-lite` in order.
+See [pricing](https://ai.google.dev/gemini-api/docs/pricing) and
+[project rate limits](https://ai.google.dev/gemini-api/docs/rate-limits).
 Gemini 3.7 is an alias routed to 3.8 and does not provide independent capacity.
 Override the primary with `LLM_MODEL` and the comma-separated fallback list with
 `LLM_FALLBACK_MODELS`; an empty fallback list disables rotation.
@@ -40,11 +41,60 @@ still apply and may be lower than the local attempt budget.
 `data/summaryRetryReport.json` records recovery passes, remaining queues, request
 counts and the stop reason. Any pending jobs or papers make the final Actions
 status fail, after the database and partial feeds have been committed and pushed.
-The daily schedule is 4:17 AM in `America/New_York` (including daylight saving),
-after the daily quota reset and away from the start of the hour. GitHub's
+The daily schedule is 12:17 AM in `America/New_York` (including daylight saving). GitHub's
 scheduler can still start late, and no scheduled time guarantees Gemini capacity.
 
-The local profile filter excludes only explicit unrelated title fields and
-appointment types. Unknown titles and potential engineering/physical-science
-fits continue to the LLM. Materials evidence preserves interdisciplinary
-searches, including chemical/biological engineering, biomaterials and soft matter.
+Gemini screens the research the hire would lead. Calls limited to polymers,
+soft matter or biological and biomedical work are excluded, including combinations
+of these areas. Mixed calls remain eligible when a separate relevant direction
+is open. General materials searches receive two stars. Three stars require a
+specific advertised priority that directly matches the research profile.
+
+## Daily faculty job searches
+
+The workflow starts `jobsummary scan --source jobspy` in the background.
+JobSpy searches Indeed and LinkedIn for the past 24 hours, then requests the
+past seven days for providers that returned fewer than 1,000 results. It saves
+each batch before any LinkedIn rate-limit cooldown. Both windows share the
+5, 10 and 15 minute retry delays. JobSpy uses no Apify credit.
+
+The two paid steps run in the following order. Each Actions secret needs
+permission to run its actor and read its runs and datasets. An absent token
+skips that source with a warning.
+
+| Command | Actor | Actions secret | Free-plan cost per 1,000 rows |
+| --- | --- | --- | ---: |
+| `jobsummary scan --source higheredjobs` | [HigherEdJobs](https://apify.com/getascraper/higheredjobs-com-scraper) | `HIGHEREDJOBS_APIFY_TOKEN` | $1.49 |
+| `jobsummary scan --source linkedin` | [LinkedIn](https://apify.com/webdatatools/linkedin-jobs-scraper/pricing) | `LINKEDIN_APIFY_TOKEN` | $0.25 |
+
+HigherEdJobs first requests 15 faculty postings from the past day for each of
+materials science, materials engineering, chemical engineering, physics and
+chemistry. Searches that filled their share split any unused slots. If the
+total is still below 75, the search widens to seven days, giving priority to
+the disciplines with the fewest results. LinkedIn gets the remaining funds
+for full descriptions, first from the past 24 hours and then from the past
+week if there is room.
+
+Both actors use change monitoring. Different searches or time filters can
+still return overlapping rows. Every raw dataset row counts toward the budget.
+The shared queue in `data/jobSpyJobsPending.json` merges HigherEdJobs JobCodes
+and LinkedIn IDs, keeping the richer description. `jobsummary summarize`
+reviews the newest postings first and skips previous decisions in
+`data/jobsDaily.json`.
+
+### Daily budget
+
+The workflow allows $0.16129 per Eastern day, at most $4.99999 over 31 days.
+Both actors charge $0.00005 per start at the configured memory sizes. With
+75 rows in five HigherEdJobs runs, $0.04929 remains for up to 196 LinkedIn
+rows. With 30 rows in ten runs, up to 464 LinkedIn rows fit. Extra starts
+can reduce those limits.
+
+`data/apifyDaily.json` reserves the remaining funds before each paid step and
+prevents another attempt that day. Every run also sets Apify's
+[`maxTotalChargeUsd`](https://docs.apify.com/api/v2/actors-runs-post).
+After a successful run the workflow checks its pricing, dataset size, charged
+events and reported cost before releasing unused funds. On uncertain charges
+or an incomplete run it holds the full request cap and keeps any recovered
+rows. Separate checkouts without the saved state, interrupted workflows that
+never persist it, and other Apify activity can add usage.

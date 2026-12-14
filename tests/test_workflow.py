@@ -11,8 +11,9 @@ class TestPagesWorkflow(unittest.TestCase):
         )
         scrape_names = [
             "Scrape arXiv papers",
-            "Scrape non-Google JobSpy providers",
-            "Scrape Google Jobs",
+            "Scrape Indeed and LinkedIn with JobSpy",
+            "Scrape HigherEdJobs daily",
+            "Scrape additional LinkedIn jobs daily",
             "Discover new Interfolio jobs",
             "Discover new Chronicle jobs",
             "Discover new Inside Higher Ed jobs",
@@ -28,14 +29,23 @@ class TestPagesWorkflow(unittest.TestCase):
         last_scrape = max(workflow.index(name) for name in scrape_names)
         first_summary = min(workflow.index(name) for name in summary_names)
         self.assertLess(last_scrape, first_summary)
-        self.assertIn("jobsummary scan --source other", workflow)
+        self.assertIn("jobsummary scan --source jobspy", workflow)
         # The background scan must be finished before its queue is summarized.
         self.assertLess(
             workflow.index("Wait for JobSpy background scan"),
             workflow.index("Summarize JobSpy jobs"),
         )
-        self.assertIn("jobsummary scan --source google", workflow)
+        self.assertLess(workflow.index("scan --source jobspy"), workflow.index("scan --source higheredjobs"))
+        self.assertLess(workflow.index("scan --source higheredjobs"), workflow.index("scan --source linkedin"))
         self.assertIn("jobsummary summarize", workflow)
+
+    def test_each_actor_gets_only_its_own_secret(self):
+        workflow = (Path(__file__).parents[1] / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        steps = workflow.split("      - name: ")
+        for source, secret in [("linkedin", "LINKEDIN_APIFY_TOKEN"), ("higheredjobs", "HIGHEREDJOBS_APIFY_TOKEN")]:
+            step, = [s for s in steps if f"secrets.{secret} " in s]
+            self.assertIn(f"jobsummary scan --source {source}", step)
+            self.assertEqual(step.count("secrets."), 1)
 
     def test_both_repository_pushes_use_bounded_retries(self):
         workflow = (Path(__file__).parents[1] / ".github/workflows/pages.yml").read_text(
@@ -56,8 +66,8 @@ class TestPagesWorkflow(unittest.TestCase):
         workflow = (Path(__file__).parents[1] / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         self.assertIn("cron: '17 0 * * *'", workflow)
         self.assertIn("timezone: 'America/New_York'", workflow)
-        self.assertIn("LLM_MODEL: gemini-3.8-flash", workflow)
-        self.assertIn("LLM_FALLBACK_MODELS: gemini-3.6-flash,gemini-3.5-flash-lite", workflow)
+        self.assertIn("LLM_MODEL: gemini-4-hydrogen", workflow)
+        self.assertIn("LLM_FALLBACK_MODELS: gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite", workflow)
 
 
 if __name__ == "__main__":

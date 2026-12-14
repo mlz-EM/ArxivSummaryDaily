@@ -59,7 +59,7 @@ class TestDelayedQueueRecovery(unittest.TestCase):
             "LLM_QUOTA_STATE_FILE": str(Path(self.directory) / "llm-state.json"), "GITHUB_RUN_ID": "retry-test",
         }))
         self.stack.enter_context(mock.patch.dict("src.llm_client.LLM_CONFIG", {
-            "api_key": "dummy", "model": "gemini-3.8-flash", "fallback_models": [],
+            "api_key": "dummy", "model": "gemini-4-hydrogen", "fallback_models": [],
             "retry_count": 2, "service_retry_delays": [300, 900, 1800], "retry_jitter_seconds": 0,
             "max_requests_per_model": 18, "max_service_failures_per_model": 4, "max_run_seconds": 5400,
         }))
@@ -102,12 +102,14 @@ class TestDelayedQueueRecovery(unittest.TestCase):
 
     def test_persistent_503_has_three_delayed_passes_and_leaves_work_pending(self):
         queue(self.directory, "chronicle", [1])
-        with mock.patch.dict("src.llm_client.LLM_CONFIG", {"fallback_models": ["gemini-3.6-flash", "gemini-3.5-flash-lite"]}), mock.patch(
+        fallbacks = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+        with mock.patch.dict("src.llm_client.LLM_CONFIG", {"fallback_models": fallbacks}), mock.patch(
             "src.llm_client.requests.post", return_value=response(503, {"error": {"message": "high demand"}})
         ) as post:
             self.assertEqual(chronicle_cli.main(["--output-dir", self.directory, "summarize"]), 1)
             self.assertEqual(retry_pending.main(["--output-dir", self.directory]), 1)
-            self.assertEqual(post.call_count, 12)  # Four attempts per model, across all sources/passes.
+            models = [call.args[0].rsplit("/", 1)[-1].split(":")[0] for call in post.call_args_list]
+            self.assertEqual(models, ["gemini-4-hydrogen", *fallbacks] * 4)
             self.assertIsNone(LLMModelClient("dummy").next_retry_delay())
         report = json.loads(Path(self.directory, "summaryRetryReport.json").read_text())
         self.assertEqual([r["waitSeconds"] for r in report["rounds"]], [300, 900, 1800])
@@ -126,14 +128,14 @@ class TestDelayedQueueRecovery(unittest.TestCase):
         self.assertEqual(post.call_count, 2)
 
     def test_primary_timeout_uses_fallback_and_counts_the_failed_attempt(self):
-        with mock.patch.dict("src.llm_client.LLM_CONFIG", {"fallback_models": ["gemini-3.6-flash"]}), mock.patch(
+        with mock.patch.dict("src.llm_client.LLM_CONFIG", {"fallback_models": ["gemini-3.8-flash"]}), mock.patch(
             "src.llm_client.requests.post", side_effect=[requests.Timeout(), completion()]
         ) as post:
             client = LLMModelClient("dummy")
             client.chat_completion([{"content": "real payload"}])
         self.assertEqual(post.call_count, 2)
-        self.assertEqual(client.models_used, ["gemini-3.6-flash"])
-        self.assertEqual(client.runtime_snapshot()["requests"], {"gemini-3.8-flash": 1, "gemini-3.6-flash": 1})
+        self.assertEqual(client.models_used, ["gemini-3.8-flash"])
+        self.assertEqual(client.runtime_snapshot()["requests"], {"gemini-4-hydrogen": 1, "gemini-3.8-flash": 1})
         self.assertEqual(client.stop_reason, "")
 
     def test_cooldown_larger_than_remaining_budget_is_not_waited_out(self):
