@@ -1,15 +1,39 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-13T15:04:02-05:00",
+    "model": "gemini-4-hydrogen",
+    "generatedAt": "2026-12-14T17:55:20-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 521 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 523 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.18680v1",
+      "title": "Quantitative mapping of light-induced charge redistribution by differential electron holography",
+      "url": "https://arxiv.org/abs/2612.18680v1",
+      "date": "2026-12-11",
+      "summary": "Introduces differential electron holography using continuous-wave laser illumination to quantitatively map light-induced charge redistribution in semiconductor devices. Applied to a Pt/Ti/SiO2/Si junction, subtracting laser-off from laser-on phase maps isolates charge changes scaling sublinearly with power and reveals an asymmetric dipolar feature near a contact corner, consistent with three-dimensional drift-diffusion simulations.",
+      "tags": [
+        "physics-app-ph",
+        "cond-mat-mtrl-sci",
+        "physics-optics"
+      ]
+    },
+    {
+      "id": "arxiv-2612.18152v1",
+      "title": "Magnonic Electron Micro-Optics for Ultrafast Transmission Electron Microscopy",
+      "url": "https://arxiv.org/abs/2612.18152v1",
+      "date": "2026-12-11",
+      "summary": "Presents a micrometer-sized magnetic deflector to achieve sub-nanosecond time resolution in ultrafast transmission electron microscopy. Tuning the electron-beam chopper to magnetic resonance enables beam deflection at multi-GHz frequencies, demonstrated by successfully probing current-driven vortex-core gyration within a micrometer-sized soft-magnetic island.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "physics-app-ph",
+        "physics-ins-det"
+      ]
+    },
     {
       "id": "arxiv-2612.17134v1",
       "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
