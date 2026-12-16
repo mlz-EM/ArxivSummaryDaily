@@ -1,15 +1,93 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-14T17:55:20-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-15T20:25:08-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 523 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 531 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.22442v1",
+      "title": "Fast, CPU-based Electron Event Clustering of TPX3 Files for Electron Microscopy",
+      "url": "https://arxiv.org/abs/2612.22442v1",
+      "date": "2026-12-14",
+      "summary": "The authors developed lightweight, parallelized Rust CPU software to accelerate electron event clustering and scan position extraction for Timepix3 detectors in 4D-STEM. The tool achieves processing speeds exceeding 150 Mhit/s, significantly improving data quality and reducing file sizes.",
+      "tags": [
+        "physics-ins-det",
+        "physics-bio-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.22245v1",
+      "title": "Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects",
+      "url": "https://arxiv.org/abs/2612.22245v1",
+      "date": "2026-12-14",
+      "summary": "This study investigates the mechanisms controlling thermal transport in scandium nitride thin films. The authors find that growth-controlled microstructural disorder—specifically narrow misoriented crystalline columns formed at lower temperatures—dominates cross-plane thermal conductivity reductions over intrinsic finite-size boundary scattering.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.22062v1",
+      "title": "Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans",
+      "url": "https://arxiv.org/abs/2612.22062v1",
+      "date": "2026-12-14",
+      "summary": "The authors introduce a streaming pipeline for live parallax imaging and direct ptychography during defocused, large-step 4D-STEM scans. Operating at 120 kHz, it accurately tunes defocus within 1.5 depths of field, dynamically fits optical aberrations, and improves navigation in low-dose microscopy.",
+      "tags": [
+        "physics-optics",
+        "cond-mat-mtrl-sci",
+        "physics-ins-det"
+      ]
+    },
+    {
+      "id": "arxiv-2612.21089v1",
+      "title": "Nanoscale quality-factor collapse and avoided-crossing phonon conversion at a van der Waals step",
+      "url": "https://arxiv.org/abs/2612.21089v1",
+      "date": "2026-12-13",
+      "summary": "Using ultrafast electron microscopy, the study explores nanomechanical dissipation at a multi-layer surface step in freestanding MoS2. The step causes an 80% collapse in cavity quality factor via unbalanced Poisson stress, which drives avoided-crossing mode conversion of vertical breathing vibrations into guided in-plane Lamb waves.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall",
+        "physics-app-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.20731v1",
+      "title": "Interfacial Engineering of Anisotropic Magnetotransport in Non-Collinear Antiferromagnet-Based IrMn3/Py and IrMn3/Au Bilayers",
+      "url": "https://arxiv.org/abs/2612.20731v1",
+      "date": "2026-12-13",
+      "summary": "The objective was to evaluate the structural, magnetic, and magnetotransport properties of IrMn3/Py and IrMn3/Au bilayers. The findings demonstrate that interfacial coupling dictates anisotropic magnetoresistance amplitudes and exchange bias, highlighting non-collinear antiferromagnet interfaces for tailored spintronic devices.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall",
+        "physics-app-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.20532v1",
+      "title": "Disorder-Driven Conduction and Negative Thermoresistive Behaviour of Manganese-Substituted Brownmillerite: Structural, Topographical, Electrical and Optical Properties",
+      "url": "https://arxiv.org/abs/2612.20532v1",
+      "date": "2026-12-13",
+      "summary": "This work explores the structural, electrical, and optical properties of manganese-substituted brownmillerite (Mn-KBFO). The authors demonstrate that Mn substitution induces structural disorder that governs charge transport, yielding strong negative temperature coefficient thermoresistive behavior and a dual optical band gap suitable for optoelectronics.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.19695v1",
+      "title": "Electrostatically Stabilized Cavity-Induced Ferroelectricity",
+      "url": "https://arxiv.org/abs/2612.19695v1",
+      "date": "2026-12-12",
+      "summary": "The study investigates cavity-induced ferroelectricity in quantum-paraelectric SrTiO3 thin films coupled to terahertz metamaterials. The authors find that metallic screening electrostatically stabilizes polar order even without cavity resonance, whereas persistent electrical polarization switching uniquely requires resonant cavity coupling.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall"
+      ]
+    },
     {
       "id": "arxiv-2612.18680v1",
       "title": "Quantitative mapping of light-induced charge redistribution by differential electron holography",
@@ -32,6 +110,16 @@
         "cond-mat-mtrl-sci",
         "physics-app-ph",
         "physics-ins-det"
+      ]
+    },
+    {
+      "id": "arxiv-2612.19466v1",
+      "title": "Texture Control for Uniform Ferroelectric Switching at the Nanoscale",
+      "url": "https://arxiv.org/abs/2612.19466v1",
+      "date": "2026-12-11",
+      "summary": "To address nanoscale device variability in ferroelectric memories, this study controls crystallographic texture in Hf0.5Zr0.5O2 thin films via electric-field-assisted crystallization. This alignment sharply enhances remanent polarization, narrows coercive field distributions, and ensures uniform polarization switching across nanoscale transistors.",
+      "tags": [
+        "cond-mat-mtrl-sci"
       ]
     },
     {
