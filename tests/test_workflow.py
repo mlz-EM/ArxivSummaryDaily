@@ -69,6 +69,16 @@ class TestPagesWorkflow(unittest.TestCase):
         self.assertIn("LLM_MODEL: gemini-4-hydrogen", workflow)
         self.assertIn("LLM_FALLBACK_MODELS: gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite", workflow)
 
+    def test_scheduled_and_cloudflare_runs_go_through_the_daily_guard(self):
+        root = Path(__file__).parents[1]
+        workflow = (root / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        self.assertIn("    needs: daily-guard\n    if: needs.daily-guard.outputs.run == 'true'", workflow)
+        self.assertIn('[ "$TRIGGER" != "cloudflare" ]', workflow)
+        self.assertIn("select(.id < $GITHUB_RUN_ID", workflow)
+        worker = (root / "cloudflare/daily-trigger/src/index.js").read_text(encoding="utf-8")
+        self.assertIn("inputs: { trigger: 'cloudflare' }", worker)
+        self.assertIn("pages.yml", worker)
+
 
 if __name__ == "__main__":
     unittest.main()

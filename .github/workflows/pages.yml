@@ -2,13 +2,56 @@ name: pages
 on:
   schedule:
     # Runs at 12:17 AM Eastern, off the hour.
+    # GitHub often starts this many hours late, so it is only a backup for the
+    # Cloudflare cron in cloudflare/daily-trigger, which dispatches on time.
     - cron: '17 0 * * *'
       timezone: 'America/New_York'
-  # Or you can trigger it manually
+  # The Cloudflare cron sends trigger=cloudflare; a manual run keeps the default.
   workflow_dispatch:
-  
+    inputs:
+      trigger:
+        description: 'What started this run (manual runs skip the once-a-day check)'
+        required: false
+        default: manual
+
 jobs:
+  # Run the daily job at most once per Eastern calendar day: whichever of the
+  # Cloudflare dispatch and the GitHub schedule arrives first does the work.
+  daily-guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Skip if today's run already started
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          TRIGGER: ${{ inputs.trigger }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$TRIGGER" != "cloudflare" ]; then
+            echo "Manual run: skipping the once-a-day check."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          since="$(python3 -c 'from datetime import datetime, timezone; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo("America/New_York")).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))')"
+          # Only earlier runs count, so two runs that start together cannot both skip.
+          earlier="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/runs?created=%3E%3D$since&per_page=100" \
+            --jq "[.workflow_runs[] | select(.id < $GITHUB_RUN_ID and .conclusion != \"cancelled\")] | map(\"\(.id) \(.event) \(.created_at)\") | .[]")"
+          if [ -n "$earlier" ]; then
+            echo "Today's run (since $since) already started:"
+            echo "$earlier"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "No earlier run since $since; running."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: daily-guard
+    if: needs.daily-guard.outputs.run == 'true'
     # Keep time for summarization and publishing after a full LinkedIn cooldown.
     timeout-minutes: 155
     env:

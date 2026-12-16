@@ -1,0 +1,16 @@
+name = "arxivsummary-daily-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+# 12:17 AM Eastern is 04:17 UTC in summer (EDT) and 05:17 UTC in winter (EST).
+# The worker dispatches only the one that lands at midnight in New York.
+[triggers]
+crons = ["17 4 * * *", "17 5 * * *"]
+
+[observability]
+enabled = true
+
+# Secret (not stored here): GITHUB_TOKEN, a fine-grained token with
+# "Actions: Read and write" on mlz-EM/ArxivSummaryDaily only.
+#   npx wrangler secret put GITHUB_TOKEN
