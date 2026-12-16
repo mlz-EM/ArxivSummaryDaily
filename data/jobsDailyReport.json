@@ -1,120 +1,43 @@
 {
-  "generatedAt": "2026-12-15T20:56:38-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "49690967019",
+  "generatedAt": "2026-12-16T04:42:03-05:00",
+  "model": "gemini-3.8-flash",
+  "runId": "49760430792",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.6-flash"
+    "gemini-3.8-flash"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-4-hydrogen",
       "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.8-flash"
-    },
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.6-flash"
     }
   ],
-  "inputJobs": 430,
-  "alreadyProcessed": 68,
-  "prefiltered": 228,
+  "inputJobs": 115,
+  "alreadyProcessed": 110,
+  "prefiltered": 3,
   "prefilterReasons": {
-    "clinical_or_health": 106,
-    "non_tenure_track": 83,
-    "life_sciences": 20,
-    "humanities_or_social_science": 11,
-    "business_or_law": 2,
-    "administrative": 6
+    "non_tenure_track": 2,
+    "clinical_or_health": 1
   },
-  "accepted": 1,
-  "rejected": 133,
+  "accepted": 0,
+  "rejected": 2,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.linkedin.com/jobs/view/4501858442",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4503013309",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4497900669",
+      "url": "https://www.indeed.com/viewjob?jk=1388a5205272f2b8",
       "reason": "non_tenure_track"
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4502799483",
+      "url": "https://www.linkedin.com/jobs/view/4470083151",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=b3655c2cf8f1870a",
       "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4501856612",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4503000948",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502798854",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4500788759",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4501842783",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=facbe7c9fad9d8a6",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502648638",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4500749254",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502786376",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502769826",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502712760",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502793576",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502628915",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4490787728",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4500785725",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502789265",
-      "reason": "life_sciences"
     }
   ]
 }

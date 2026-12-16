@@ -1,67 +1,19 @@
 {
-  "generatedAt": "2026-12-15T20:25:24-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "49690967019",
+  "generatedAt": "2026-12-16T04:15:41-05:00",
+  "model": "gemini-4-hydrogen",
+  "runId": "49760430792",
   "summaryPasses": 1,
-  "modelsUsed": [
-    "gemini-3.6-flash"
-  ],
-  "modelFallbacks": [
-    {
-      "model": "gemini-4-hydrogen",
-      "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.8-flash"
-    },
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.6-flash"
-    }
-  ],
-  "inputJobs": 16,
+  "modelsUsed": [],
+  "modelFallbacks": [],
+  "inputJobs": 0,
   "alreadyProcessed": 0,
-  "prefiltered": 8,
-  "prefilterReasons": {
-    "clinical_or_health": 8
-  },
+  "prefiltered": 0,
+  "prefilterReasons": {},
   "accepted": 0,
-  "rejected": 8,
+  "rejected": 0,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
-  "prefilterExamples": [
-    {
-      "url": "https://apply.interfolio.com/198769",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/198890",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/198932",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/198968",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/199003",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/199026",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/199035",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://apply.interfolio.com/199111",
-      "reason": "clinical_or_health"
-    }
-  ]
+  "prefilterExamples": []
 }

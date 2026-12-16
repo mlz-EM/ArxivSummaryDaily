@@ -2,14 +2,34 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-15T20:25:08-05:00",
+    "generatedAt": "2026-12-16T04:15:41-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 531 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 533 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.24738v1",
+      "title": "Crystallographic texture and magnetic anisotropy of CeCo5 nanomagnets with functional gradient prepared via a simple melt-spinning route",
+      "url": "https://arxiv.org/abs/2612.24738v1",
+      "date": "2026-12-15",
+      "summary": "This study investigates controlling crystallographic texture and magnetic anisotropy in single-phase CeCo5 ribbons produced via melt spinning. Asymmetric cooling induces a self-organized texture gradient, aligning c-axes parallel to the ribbon plane on the wheel side. Increasing wheel speed refines grain size and alters magnetic domain structures, demonstrating a scalable method for tailoring permanent magnet performance.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.23523v1",
+      "title": "Maraging of LPBF Ti-6242S investigated by tensile testing and correlative atom probe tomography and transmission electron microscopy",
+      "url": "https://arxiv.org/abs/2612.23523v1",
+      "date": "2026-12-15",
+      "summary": "The objective was to characterize the microstructural, chemical, and tensile response of laser powder bed fused Ti-6242S subjected to maraging at 598 °C. Aging induced multimodal β precipitation, but yield strength improved only slightly because precipitation strengthening was offset by reductions in dislocation density, lath-boundary density, and solid-solution strengthening from solute redistribution.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.22442v1",
       "title": "Fast, CPU-based Electron Event Clustering of TPX3 Files for Electron Microscopy",
