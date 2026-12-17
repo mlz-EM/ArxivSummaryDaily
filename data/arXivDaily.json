@@ -1,15 +1,37 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-16T04:15:41-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-17T00:27:02-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 533 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 536 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.26868v1",
+      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
+      "url": "https://arxiv.org/abs/2612.26868v1",
+      "date": "2026-12-16",
+      "summary": "Introduces a machine-learning framework using in situ TEM to quantify grain-boundary migration kinetics in nanocrystalline Ni and Al films. Key findings reveal that Ni grain-boundary velocities vary with strain rate during loading transients, while Al velocities remain constant, and larger grain sizes show enhanced migration likely due to reduced geometrical constraints.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.26520v1",
+      "title": "Electron-beam-controlled gas-liquid interface dynamics of water in confinement",
+      "url": "https://arxiv.org/abs/2612.26520v1",
+      "date": "2026-12-16",
+      "summary": "Demonstrates a liquid-phase transmission electron microscopy approach to generate and actively control gas-liquid interfaces inside confined amorphous carbon nanotubes. The key finding is that modulating electron flux density reliably initiates, reverses, or stops water meniscus motion, using the meniscus as a real-time manometer for bubble and Laplace pressure balance.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall",
+        "physics-app-ph"
+      ]
+    },
     {
       "id": "arxiv-2612.24738v1",
       "title": "Crystallographic texture and magnetic anisotropy of CeCo5 nanomagnets with functional gradient prepared via a simple melt-spinning route",
@@ -26,6 +48,16 @@
       "url": "https://arxiv.org/abs/2612.23523v1",
       "date": "2026-12-15",
       "summary": "The objective was to characterize the microstructural, chemical, and tensile response of laser powder bed fused Ti-6242S subjected to maraging at 598 °C. Aging induced multimodal β precipitation, but yield strength improved only slightly because precipitation strengthening was offset by reductions in dislocation density, lath-boundary density, and solid-solution strengthening from solute redistribution.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.25580v1",
+      "title": "Unraveling hidden structures in embedded nanoparticle Moiré patterns using multislice electron ptychography",
+      "url": "https://arxiv.org/abs/2612.25580v1",
+      "date": "2026-12-15",
+      "summary": "Applies multislice electron ptychography to overcome the visual obscuration caused by Moiré patterns in silicon-on-insulator films with embedded silicon carbide nanoparticles. The key finding is the successful depth-resolved quantification of hidden internal point defects, stacking faults, and interfacial strains that impact quantum emitter properties.",
       "tags": [
         "cond-mat-mtrl-sci"
       ]
