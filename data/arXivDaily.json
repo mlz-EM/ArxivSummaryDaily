@@ -2,14 +2,48 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-17T00:27:02-05:00",
+    "generatedAt": "2026-12-18T00:30:55-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 536 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 540 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.28810v1",
+      "title": "Polarization-controlled transverse electron scattering in optical near fields",
+      "url": "https://arxiv.org/abs/2612.28810v1",
+      "date": "2026-12-17",
+      "summary": "Demonstrates polarization-controlled transverse electron scattering and momentum redistribution using plasmonic near fields in an ultrafast scanning electron microscope.",
+      "tags": [
+        "physics-optics",
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.28535v1",
+      "title": "Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations",
+      "url": "https://arxiv.org/abs/2612.28535v1",
+      "date": "2026-12-17",
+      "summary": "Investigates the mass-invariant structural evolution of radiation-induced defects in silicon into a stable hexagonal phase using in situ HRTEM and DFT.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.28415v1",
+      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+      "url": "https://arxiv.org/abs/2612.28415v1",
+      "date": "2026-12-17",
+      "summary": "Optimizes isotropic and polarization-sensitive Fourier ptychography microscopy using open-source simulation, calibration algorithms, and physics-informed deep learning.",
+      "tags": [
+        "physics-optics",
+        "physics-bio-ph",
+        "physics-comp-ph",
+        "q-bio-qm"
+      ]
+    },
     {
       "id": "arxiv-2612.26868v1",
       "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
@@ -30,6 +64,16 @@
         "cond-mat-mtrl-sci",
         "cond-mat-mes-hall",
         "physics-app-ph"
+      ]
+    },
+    {
+      "id": "arxiv-2612.27518v1",
+      "title": "Comment on \"Endurance beyond 10 billion cycles in wurtzite ferroelectrics by confining nitrogen vacancies\"",
+      "url": "https://arxiv.org/abs/2612.27518v1",
+      "date": "2026-12-16",
+      "summary": "Critically reviews electron microscopy experiments from prior work and argues they do not support claims regarding nitrogen vacancy clustering in wurtzite ferroelectrics.",
+      "tags": [
+        "cond-mat-mtrl-sci"
       ]
     },
     {

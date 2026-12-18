@@ -1,107 +1,124 @@
 {
-  "generatedAt": "2026-12-17T00:49:56-05:00",
-  "model": "gemini-4-hydrogen",
-  "runId": "49982448562",
+  "generatedAt": "2026-12-18T00:51:56-05:00",
+  "model": "gemini-3.5-flash-lite",
+  "runId": "50231075745",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-4-hydrogen"
+    "gemini-3.5-flash-lite"
   ],
-  "modelFallbacks": [],
-  "inputJobs": 145,
-  "alreadyProcessed": 79,
-  "prefiltered": 28,
+  "modelFallbacks": [
+    {
+      "model": "gemini-4-hydrogen",
+      "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.8-flash"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.6-flash"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "reason": "gemini-3.6-flash network request failed; cooling down before retrying unresolved work.",
+      "nextModel": "gemini-3.5-flash-lite"
+    }
+  ],
+  "inputJobs": 148,
+  "alreadyProcessed": 101,
+  "prefiltered": 29,
   "prefilterReasons": {
-    "life_sciences": 1,
-    "business_or_law": 1,
-    "non_tenure_track": 14,
-    "humanities_or_social_science": 6,
-    "clinical_or_health": 6
+    "clinical_or_health": 8,
+    "non_tenure_track": 15,
+    "life_sciences": 2,
+    "administrative": 1,
+    "humanities_or_social_science": 2,
+    "business_or_law": 1
   },
-  "accepted": 2,
-  "rejected": 36,
+  "accepted": 1,
+  "rejected": 17,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://www.indeed.com/viewjob?jk=b4093e79144c4f68",
+      "url": "https://www.linkedin.com/jobs/view/4503792747",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4502054921",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4502061477",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4502077275",
       "reason": "life_sciences"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=a2d0a9ffd5dfbc32",
-      "reason": "business_or_law"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4502334036",
+      "url": "https://www.linkedin.com/jobs/view/4458689495",
       "reason": "non_tenure_track"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=32f6e40920664629",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=2ee76dba4537a1c0",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=b223d4f84e8fca63",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=8c61e7043ade3c4e",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=d3438ac6f7a69726",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4503273201",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4503246165",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4503295114",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=3c50ec87a28ffc18",
-      "reason": "non_tenure_track"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=00a36e7862a56e30",
+      "url": "https://www.linkedin.com/jobs/view/4501680737",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=4afe8fb6cb424dd2",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=0b4f50a70fc27642",
-      "reason": "clinical_or_health"
-    },
-    {
-      "url": "https://www.indeed.com/viewjob?jk=c5a8c7613a83fe15",
+      "url": "https://www.linkedin.com/jobs/view/4478596693",
       "reason": "non_tenure_track"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=b5097fc4458712ca",
-      "reason": "humanities_or_social_science"
+      "url": "https://www.linkedin.com/jobs/view/4503780602",
+      "reason": "administrative"
     },
     {
-      "url": "https://www.indeed.com/viewjob?jk=1ae9e145c6f69c61",
-      "reason": "humanities_or_social_science"
-    },
-    {
-      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179644205",
+      "url": "https://www.linkedin.com/jobs/view/4503755356",
       "reason": "clinical_or_health"
     },
     {
-      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179644140",
+      "url": "https://www.indeed.com/viewjob?jk=2538be7c9320296c",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=a131923d5fea9467",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=162eba6dbe1e7656",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=0cc1285d2d5fe4cc",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.indeed.com/viewjob?jk=aa1cc23db1fcb17b",
+      "reason": "humanities_or_social_science"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4495212435",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179645075",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179645065",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179645237",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179644949",
+      "reason": "non_tenure_track"
+    },
+    {
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179645033",
       "reason": "non_tenure_track"
     }
   ]
