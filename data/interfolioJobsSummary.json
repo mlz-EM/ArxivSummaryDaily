@@ -1,8 +1,8 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-19T00:27:49-05:00",
+    "model": "gemini-4-hydrogen",
+    "generatedAt": "2026-12-20T00:24:50-05:00",
     "source": "Interfolio Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from public Interfolio job pages.",
@@ -10,105 +10,6 @@
     ]
   },
   "items": [
-    {
-      "id": "apply-198957",
-      "title": "Associate Professor of Political Science, American Politics",
-      "url": "https://apply.interfolio.com/198957",
-      "date": "2026-12-18",
-      "location": "The University of Chicago: Department of Political Science at Chicago, IL",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199202",
-      "title": "Associate Professor-Academic Clinician-Director of Anatomy Education-Department of Pathology and Laboratory Medicine/ Anatomic Pathology Division",
-      "url": "https://apply.interfolio.com/199202",
-      "date": "2026-12-18",
-      "location": "University of Pennsylvania: Perelman School of Medicine - Pathology and Laboratory Medicine at Philadelphia, PA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199401",
-      "title": "Faculty Position in Wildlife Health and Conservation Medicine",
-      "url": "https://apply.interfolio.com/199401",
-      "date": "2026-12-18",
-      "location": "Tufts University: Infectious Diseases and Global Health at Cummings School of Veterinary Medicine at Tufts University, North Grafton, MA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199411",
-      "title": "Clinical Assistant Professor of Diesel, Missoula College",
-      "url": "https://apply.interfolio.com/199411",
-      "date": "2026-12-18",
-      "location": "University of Montana: Industrial Technology at Missoula, MT, United States",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199412",
-      "title": "Clinical Assistant Professor of Mathematics, Missoula College",
-      "url": "https://apply.interfolio.com/199412",
-      "date": "2026-12-18",
-      "location": "University of Montana: Applied Arts and Sciences at Missoula, MT, United States",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199413",
-      "title": "Clinical Assistant Professor of Welding, Missoula College",
-      "url": "https://apply.interfolio.com/199413",
-      "date": "2026-12-18",
-      "location": "University of Montana: Industrial Technology at Missoula, MT, United States",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199355",
-      "title": "Tenure/Tenure-Track Faculty Position in Mathematics - Dirks",
-      "url": "https://apply.interfolio.com/199355",
-      "date": "2026-12-17",
-      "location": "University of Notre Dame: Mathematics at Notre Dame, Indiana",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199065",
-      "title": "Neurocritical Care Assistant Professor",
-      "url": "https://apply.interfolio.com/199065",
-      "date": "2026-12-16",
-      "location": "University of Rochester: Neurology: Neuro Critical Care at Rochester - NY",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199376",
-      "title": "Assistant Professor",
-      "url": "https://apply.interfolio.com/199376",
-      "date": "2026-12-16",
-      "location": "Georgetown University: Psychiatry at Med-Dent (HILLTOPBLDG)",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
     {
       "id": "apply-198738",
       "title": "Faculty Teacher-Scholar Awards (FTSA) - Spring 2027",
@@ -148,6 +49,83 @@
       "url": "https://apply.interfolio.com/198906",
       "date": "2027-01-01",
       "location": "Tufts University: Tufts School of Dental Medicine at Boston, MA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-198957",
+      "title": "Associate Professor of Political Science, American Politics",
+      "url": "https://apply.interfolio.com/198957",
+      "date": "2026-12-18",
+      "location": "The University of Chicago: Department of Political Science at Chicago, IL",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199202",
+      "title": "Associate Professor-Academic Clinician-Director of Anatomy Education-Department of Pathology and Laboratory Medicine/ Anatomic Pathology Division",
+      "url": "https://apply.interfolio.com/199202",
+      "date": "2026-12-18",
+      "location": "University of Pennsylvania: Perelman School of Medicine - Pathology and Laboratory Medicine at Philadelphia, PA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199401",
+      "title": "Faculty Position in Wildlife Health and Conservation Medicine",
+      "url": "https://apply.interfolio.com/199401",
+      "date": "2026-12-18",
+      "location": "Tufts University: Infectious Diseases and Global Health at Cummings School of Veterinary Medicine at Tufts University, North Grafton, MA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199411",
+      "title": "Clinical Assistant Professor of Diesel, Missoula College",
+      "url": "https://apply.interfolio.com/199411",
+      "date": "2026-12-18",
+      "location": "University of Montana: Industrial Technology at Missoula, MT, United States",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199412",
+      "title": "Clinical Assistant Professor of Mathematics, Missoula College",
+      "url": "https://apply.interfolio.com/199412",
+      "date": "2026-12-18",
+      "location": "University of Montana: Applied Arts and Sciences at Missoula, MT, United States",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199413",
+      "title": "Clinical Assistant Professor of Welding, Missoula College",
+      "url": "https://apply.interfolio.com/199413",
+      "date": "2026-12-18",
+      "location": "University of Montana: Industrial Technology at Missoula, MT, United States",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199355",
+      "title": "Tenure/Tenure-Track Faculty Position in Mathematics - Dirks",
+      "url": "https://apply.interfolio.com/199355",
+      "date": "2026-12-17",
+      "location": "University of Notre Dame: Mathematics at Notre Dame, Indiana",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -258,6 +236,28 @@
       "url": "https://apply.interfolio.com/197666",
       "date": "2026-12-17",
       "location": "University of Michigan-Flint: College of Arts, Sciences and Education at UM-Flint",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199065",
+      "title": "Neurocritical Care Assistant Professor",
+      "url": "https://apply.interfolio.com/199065",
+      "date": "2026-12-16",
+      "location": "University of Rochester: Neurology: Neuro Critical Care at Rochester - NY",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199376",
+      "title": "Assistant Professor",
+      "url": "https://apply.interfolio.com/199376",
+      "date": "2026-12-16",
+      "location": "Georgetown University: Psychiatry at Med-Dent (HILLTOPBLDG)",
       "description": "",
       "fitScore": 0,
       "isNew": false,
