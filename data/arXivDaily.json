@@ -1,15 +1,25 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-20T00:24:50-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-21T00:35:33-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 540 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 541 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.30688v1",
+      "title": "Single-digit nanometer resolution soft X-ray ptychography at a bending magnet beamline",
+      "url": "https://arxiv.org/abs/2612.30688v1",
+      "date": "2026-12-18",
+      "summary": "This study aims to implement soft X-ray ptychography using a simple bending magnet beamline at a fourth-generation synchrotron rather than an undulator. The authors successfully achieved single-digit nanometer spatial resolution under standard user operation, validating performance on a Siemens star test pattern, low-contrast iron nanoparticles, and a ferromagnetic Fe3GaTe2 sample.",
+      "tags": [
+        "physics-ins-det"
+      ]
+    },
     {
       "id": "arxiv-2612.28810v1",
       "title": "Polarization-controlled transverse electron scattering in optical near fields",

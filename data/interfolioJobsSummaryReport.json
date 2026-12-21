@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-12-20T00:24:50-05:00",
-  "model": "gemini-4-hydrogen",
-  "runId": "50585126555",
+  "generatedAt": "2026-12-21T00:38:14-05:00",
+  "model": "gemini-3.8-flash",
+  "runId": "50734067908",
   "summaryPasses": 1,
-  "modelsUsed": [],
-  "modelFallbacks": [],
-  "inputJobs": 0,
+  "modelsUsed": [
+    "gemini-3.8-flash"
+  ],
+  "modelFallbacks": [
+    {
+      "model": "gemini-4-hydrogen",
+      "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.8-flash"
+    }
+  ],
+  "inputJobs": 1,
   "alreadyProcessed": 0,
   "prefiltered": 0,
   "prefilterReasons": {},
   "accepted": 0,
-  "rejected": 0,
+  "rejected": 1,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
