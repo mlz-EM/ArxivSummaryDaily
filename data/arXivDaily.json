@@ -1,15 +1,25 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.8-flash",
-    "generatedAt": "2026-12-21T00:35:33-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-22T00:29:30-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 541 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 543 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.32291v1",
+      "title": "Page-Wootters mechanism in spontaneous free-electron-photon interactions",
+      "url": "https://arxiv.org/abs/2612.32291v1",
+      "date": "2026-12-19",
+      "summary": "Investigates spontaneous electron-photon interactions in electron microscopy to implement the Page-Wootters mechanism as an internal clock. The study demonstrates that electron position and photonic phase evolve relationally, enabling the engineering of Kerr and cross-Kerr nonlinearities in cavities without external laser clocks.",
+      "tags": [
+        "physics-optics"
+      ]
+    },
     {
       "id": "arxiv-2612.30688v1",
       "title": "Single-digit nanometer resolution soft X-ray ptychography at a bending magnet beamline",
@@ -18,6 +28,18 @@
       "summary": "This study aims to implement soft X-ray ptychography using a simple bending magnet beamline at a fourth-generation synchrotron rather than an undulator. The authors successfully achieved single-digit nanometer spatial resolution under standard user operation, validating performance on a Siemens star test pattern, low-contrast iron nanoparticles, and a ferromagnetic Fe3GaTe2 sample.",
       "tags": [
         "physics-ins-det"
+      ]
+    },
+    {
+      "id": "arxiv-2612.31580v1",
+      "title": "Deterministic real-space phase recovery and gigashot optical endurance of polar vortices",
+      "url": "https://arxiv.org/abs/2612.31580v1",
+      "date": "2026-12-18",
+      "summary": "Applies real-space ultrafast electron microscopy to investigate polar vortices in PbTiO3/SrTiO3 superlattices. The findings reveal deterministic nanometer-scale recovery within 5 microseconds following photoexcitation and demonstrate exceptional gigashot stability across nearly five billion optical pulses without measurable degradation in vortex contrast.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall",
+        "physics-app-ph"
       ]
     },
     {

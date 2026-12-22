@@ -1,27 +1,57 @@
 {
-  "generatedAt": "2026-12-21T00:38:14-05:00",
-  "model": "gemini-3.8-flash",
-  "runId": "50734067908",
+  "generatedAt": "2026-12-22T00:29:35-05:00",
+  "model": "gemini-3.5-flash-lite",
+  "runId": "50979572265",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.8-flash"
+    "gemini-3.5-flash-lite"
   ],
   "modelFallbacks": [
     {
       "model": "gemini-4-hydrogen",
       "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.8-flash"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.6-flash"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "nextModel": "gemini-3.5-flash-lite"
     }
   ],
-  "inputJobs": 1,
+  "inputJobs": 9,
   "alreadyProcessed": 0,
-  "prefiltered": 0,
-  "prefilterReasons": {},
+  "prefiltered": 4,
+  "prefilterReasons": {
+    "clinical_or_health": 3,
+    "life_sciences": 1
+  },
   "accepted": 0,
-  "rejected": 1,
+  "rejected": 5,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
-  "prefilterExamples": []
+  "prefilterExamples": [
+    {
+      "url": "https://apply.interfolio.com/199366",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://apply.interfolio.com/199380",
+      "reason": "life_sciences"
+    },
+    {
+      "url": "https://apply.interfolio.com/199407",
+      "reason": "clinical_or_health"
+    },
+    {
+      "url": "https://apply.interfolio.com/199447",
+      "reason": "clinical_or_health"
+    }
+  ]
 }
