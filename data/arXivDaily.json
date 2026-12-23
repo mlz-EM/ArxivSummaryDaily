@@ -1,15 +1,58 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-22T00:29:30-05:00",
+    "model": "gemini-3.6-flash",
+    "generatedAt": "2026-12-23T00:28:35-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 543 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 547 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.37614v1",
+      "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
+      "url": "https://arxiv.org/abs/2612.37614v1",
+      "date": "2026-12-22",
+      "summary": "This study aims to autonomously explore the time-temperature parameter space of thin-film solid-state metal dealloying using multimodal X-ray techniques. Key findings show that the multi-beamline workflow effectively mapped phase separation, identifying V-rich nanoscale domains in Sc/V-Mn/Sc and a distinct morphological transition above 700 °C during Ni diffusion in Cr/Cu-Ni/Cr films.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.35441v1",
+      "title": "SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy",
+      "url": "https://arxiv.org/abs/2612.35441v1",
+      "date": "2026-12-21",
+      "summary": "The objective is to automate focus and astigmatism correction in scanning electron microscopy for high-throughput characterization. The authors created SEM-FASTGym, a real-specimen SEM aberration dataset, and developed a lightweight reinforcement learning agent that outperformed eleven benchmarked control methods across diverse morphologies and magnifications, particularly under tight step budgets.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.35206v1",
+      "title": "Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge",
+      "url": "https://arxiv.org/abs/2612.35206v1",
+      "date": "2026-12-21",
+      "summary": "This work aims to extend a geometric shell formalism to provide a unified framework for constructing diverse atomic cluster architectures. Implemented in the software AtomClusterForge, the approach generalizes shell construction across multiple symmetries and accommodates asymmetric and twinned structures, generating accurate reference configurations for atomistic simulations and electron microscopy interpretation.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall"
+      ]
+    },
+    {
+      "id": "arxiv-2612.34973v1",
+      "title": "Automated crystal orientation tomography reveals buried grains and 3D twin architectures in dense polycrystals",
+      "url": "https://arxiv.org/abs/2612.34973v1",
+      "date": "2026-12-21",
+      "summary": "The objective is to reconstruct 3D crystal orientations and grain boundaries in dense polycrystals directly from 4D-STEM tilt series. The developed ACOM tomography method overcomes grain-overlap limitations, achieving 84–95% accuracy in simulations and successfully resolving buried grains and twin lamellae in experimental metallic samples.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "eess-iv",
+        "physics-comp-ph"
+      ]
+    },
     {
       "id": "arxiv-2612.32291v1",
       "title": "Page-Wootters mechanism in spontaneous free-electron-photon interactions",
