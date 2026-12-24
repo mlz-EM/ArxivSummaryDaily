@@ -2,7 +2,7 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-23T00:28:37-05:00",
+    "generatedAt": "2026-12-24T00:30:19-05:00",
     "source": "Interfolio Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from public Interfolio job pages.",
@@ -11,6 +11,88 @@
   },
   "items": [
     {
+      "id": "apply-199312",
+      "title": "Assistant Professor of Pediatric Plastic Surgery (Tenure) (CHOP)",
+      "url": "https://apply.interfolio.com/199312",
+      "date": "2026-12-23",
+      "location": "University of Pennsylvania: Perelman School of Medicine - Surgery at Philadelphia, PA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199346",
+      "title": "Assistant Professor without tenure (WOT), Department of Pediatrics, The Center for Child Health, Behavior and Development (CCHBD)",
+      "url": "https://apply.interfolio.com/199346",
+      "date": "2026-12-23",
+      "location": "University of Washington: Pediatrics, Developmental Medicine at Seattle, WA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199439",
+      "title": "Assistant/Associate Professor of Clinical Practice, Ambulatory Care Provider, General Internal Medicine",
+      "url": "https://apply.interfolio.com/199439",
+      "date": "2026-12-23",
+      "location": "University of Washington: Medicine, General Internal Medicine at Seattle, WA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199566",
+      "title": "Faculty Associate: Master of Healthcare Innovation and Health Care Innovation",
+      "url": "https://apply.interfolio.com/199566",
+      "date": "2026-12-23",
+      "location": "Arizona State University: Edson College of Nursing and Health Innovation at Downtown Phoenix Campus",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199572",
+      "title": "Transplant Faculty",
+      "url": "https://apply.interfolio.com/199572",
+      "date": "2026-12-23",
+      "location": "Vanderbilt University School of Medicine: Department of Medicine: Nephrology and Hypertension at Nashville, TN",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199521",
+      "title": "Tenure-Track Faculty Position in AI for Scientific Discovery",
+      "url": "https://apply.interfolio.com/199521",
+      "date": "2026-12-22",
+      "location": "Johns Hopkins University at Baltimore, MD, US",
+      "description": "Developing AI and machine learning methods to analyze structure-property relationships from microscopy and materials characterization data.",
+      "fitScore": 2,
+      "isNew": true,
+      "keywords": [
+        "AI",
+        "materials science",
+        "microscopy",
+        "structure-property relationships"
+      ]
+    },
+    {
+      "id": "apply-198738",
+      "title": "Faculty Teacher-Scholar Awards (FTSA) - Spring 2027",
+      "url": "https://apply.interfolio.com/198738",
+      "date": "2027-02-01",
+      "location": "Hamilton College: Hamilton College Faculty at Clinton, NY",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
       "id": "apply-199530",
       "title": "Assistant Professor of Sociology",
       "url": "https://apply.interfolio.com/199530",
@@ -18,7 +100,7 @@
       "location": "Lafayette College: Anthropology and Sociology at Easton, PA",
       "description": "",
       "fitScore": 0,
-      "isNew": true,
+      "isNew": false,
       "keywords": []
     },
     {
@@ -27,121 +109,6 @@
       "url": "https://apply.interfolio.com/199534",
       "date": "2027-01-14",
       "location": "Lafayette College: Government and Law at Easton, PA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199505",
-      "title": "Associate Professor of Family Medicine and Community Health",
-      "url": "https://apply.interfolio.com/199505",
-      "date": "2026-12-22",
-      "location": "University of Pennsylvania: Perelman School of Medicine - Family Medicine and Community Health at Philadelphia",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199512",
-      "title": "Faculty Clinical Psychologist - Child/Adolescent | Division of Psychology AY27",
-      "url": "https://apply.interfolio.com/199512",
-      "date": "2026-12-22",
-      "location": "Vanderbilt University School of Medicine: Department of Psychiatry and Behavioral Sciences at Nashville, TN",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199515",
-      "title": "Faculty Clinical Psychologist - Adult | Division of Psychology AY27",
-      "url": "https://apply.interfolio.com/199515",
-      "date": "2026-12-22",
-      "location": "Vanderbilt University School of Medicine: Department of Psychiatry and Behavioral Sciences at Nashville, TN",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199506",
-      "title": "Faculty Position in AI for Quantum Matter Theory",
-      "url": "https://apply.interfolio.com/199506",
-      "date": "2026-12-22",
-      "location": "Washington University in St. Louis at St. Louis, MO, US",
-      "description": "Research on AI for quantum matter theory, quantum materials, and quantum phases.",
-      "fitScore": 1,
-      "isNew": true,
-      "keywords": [
-        "quantum materials",
-        "quantum matter",
-        "quantum phases",
-        "defects and interfaces"
-      ]
-    },
-    {
-      "id": "apply-199528",
-      "title": "Faculty Fellow - Religion",
-      "url": "https://apply.interfolio.com/199528",
-      "date": "2026-12-22",
-      "location": "Whitman College: Religion at Walla Walla, WA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199550",
-      "title": "Full-time Faculty in Mathematics",
-      "url": "https://apply.interfolio.com/199550",
-      "date": "2026-12-22",
-      "location": "Bard College: BHSEC - Bronx at Bronx, NY",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199444",
-      "title": "Assistant/ Associate Professor with a focus in Chemical Biology",
-      "url": "https://apply.interfolio.com/199444",
-      "date": "2026-12-21",
-      "location": "NYU Grossman School of Medicine: Biochemistry and Molecular Pharmacology at New York, NY",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199445",
-      "title": "Faculty - All Ranks - Assistant Professor / Associate Professor/ Professor (NYP- Brooklyn Methodist Hospital)",
-      "url": "https://apply.interfolio.com/199445",
-      "date": "2026-12-21",
-      "location": "Columbia University in the City of New York: Orthopedic Surgery at Other 70",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199473",
-      "title": "Associate Professor/Professor, Director of Yale Bone Center",
-      "url": "https://apply.interfolio.com/199473",
-      "date": "2026-12-21",
-      "location": "Yale University: Endocrinology at New Haven, CT",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-198738",
-      "title": "Faculty Teacher-Scholar Awards (FTSA) - Spring 2027",
-      "url": "https://apply.interfolio.com/198738",
-      "date": "2027-02-01",
-      "location": "Hamilton College: Hamilton College Faculty at Clinton, NY",
       "description": "",
       "fitScore": 0,
       "isNew": false,
@@ -175,6 +142,110 @@
       "url": "https://apply.interfolio.com/198906",
       "date": "2027-01-01",
       "location": "Tufts University: Tufts School of Dental Medicine at Boston, MA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199505",
+      "title": "Associate Professor of Family Medicine and Community Health",
+      "url": "https://apply.interfolio.com/199505",
+      "date": "2026-12-22",
+      "location": "University of Pennsylvania: Perelman School of Medicine - Family Medicine and Community Health at Philadelphia",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199512",
+      "title": "Faculty Clinical Psychologist - Child/Adolescent | Division of Psychology AY27",
+      "url": "https://apply.interfolio.com/199512",
+      "date": "2026-12-22",
+      "location": "Vanderbilt University School of Medicine: Department of Psychiatry and Behavioral Sciences at Nashville, TN",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199515",
+      "title": "Faculty Clinical Psychologist - Adult | Division of Psychology AY27",
+      "url": "https://apply.interfolio.com/199515",
+      "date": "2026-12-22",
+      "location": "Vanderbilt University School of Medicine: Department of Psychiatry and Behavioral Sciences at Nashville, TN",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199506",
+      "title": "Faculty Position in AI for Quantum Matter Theory",
+      "url": "https://apply.interfolio.com/199506",
+      "date": "2026-12-22",
+      "location": "Washington University in St. Louis at St. Louis, MO, US",
+      "description": "Research on AI for quantum matter theory, quantum materials, and quantum phases.",
+      "fitScore": 1,
+      "isNew": false,
+      "keywords": [
+        "quantum materials",
+        "quantum matter",
+        "quantum phases",
+        "defects and interfaces"
+      ]
+    },
+    {
+      "id": "apply-199528",
+      "title": "Faculty Fellow - Religion",
+      "url": "https://apply.interfolio.com/199528",
+      "date": "2026-12-22",
+      "location": "Whitman College: Religion at Walla Walla, WA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199550",
+      "title": "Full-time Faculty in Mathematics",
+      "url": "https://apply.interfolio.com/199550",
+      "date": "2026-12-22",
+      "location": "Bard College: BHSEC - Bronx at Bronx, NY",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199444",
+      "title": "Assistant/ Associate Professor with a focus in Chemical Biology",
+      "url": "https://apply.interfolio.com/199444",
+      "date": "2026-12-21",
+      "location": "NYU Grossman School of Medicine: Biochemistry and Molecular Pharmacology at New York, NY",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199445",
+      "title": "Faculty - All Ranks - Assistant Professor / Associate Professor/ Professor (NYP- Brooklyn Methodist Hospital)",
+      "url": "https://apply.interfolio.com/199445",
+      "date": "2026-12-21",
+      "location": "Columbia University in the City of New York: Orthopedic Surgery at Other 70",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199473",
+      "title": "Associate Professor/Professor, Director of Yale Bone Center",
+      "url": "https://apply.interfolio.com/199473",
+      "date": "2026-12-21",
+      "location": "Yale University: Endocrinology at New Haven, CT",
       "description": "",
       "fitScore": 0,
       "isNew": false,

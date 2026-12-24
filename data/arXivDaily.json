@@ -2,20 +2,71 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-23T00:28:35-05:00",
+    "generatedAt": "2026-12-24T00:30:17-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 547 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 552 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.39161v1",
+      "title": "Interfacial control of polar distortions in a ferromagnetic metal",
+      "url": "https://arxiv.org/abs/2612.39161v1",
+      "date": "2026-12-23",
+      "summary": "This study investigates controlling polar distortions in metallic SrRuO3 using epitaxial SrRuO3/SrTiO3 superlattices. STEM and DFT reveal sub-picometer Ru displacements extending ~2 nm into SrRuO3 layers. Varying layer thicknesses suppresses these inward Ru displacements while maintaining low-temperature ferromagnetism, demonstrating the tunability of polar distortions in ferromagnetic metals via interfacial engineering.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.38883v1",
+      "title": "From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3",
+      "url": "https://arxiv.org/abs/2612.38883v1",
+      "date": "2026-12-23",
+      "summary": "This study investigates the structural stabilization and phase transformation mechanisms driven by antiphase boundaries (APBs) in Ni-implanted beta-Ga2O3. Electron microscopy and DFT show that Ga vacancies order at {100} APBs, mimicking beta-Ga2O3 layers. This APB network dictates the gamma-to-beta phase transformation pathways and nanocrystal orientations upon heating, establishing vacancy-rich APBs as key structural motifs for phase engineering.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.38411v1",
+      "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
+      "url": "https://arxiv.org/abs/2612.38411v1",
+      "date": "2026-12-23",
+      "summary": "This study aims to synthesize ultra-low temperature sinterable Ag nanoparticles and analyze their densification behavior. Using hydrothermal reduction with alkanolamine and carboxylic acids, Ag nanoparticles (34.25-56.70 nm) were prepared. The resulting paste produced conductive thin films with volume resistivity as low as 7.14 micro-ohm-cm at 140 degrees Celsius, correlating microstructural evolution with macroscopic physical property changes.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.38186v1",
+      "title": "UV-induced negative growth of In nanodroplets and mounds from ultrathin In layers on sublimated InP(110)",
+      "url": "https://arxiv.org/abs/2612.38186v1",
+      "date": "2026-12-23",
+      "summary": "This study explores how UV exposure and substrate conductivity type influence the growth morphology of ultrathin In layers on InP(110). In situ electron microscopy reveals that UV-induced quantum electronic stress drives layer restructuring, forming nanoscale droplets on mounds for p-type InP but only 2D mounds for n-type InP, proving substrate conductivity type controls metal nanostructure morphology.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "cond-mat-mes-hall"
+      ]
+    },
     {
       "id": "arxiv-2612.37614v1",
       "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
       "url": "https://arxiv.org/abs/2612.37614v1",
       "date": "2026-12-22",
       "summary": "This study aims to autonomously explore the time-temperature parameter space of thin-film solid-state metal dealloying using multimodal X-ray techniques. Key findings show that the multi-beamline workflow effectively mapped phase separation, identifying V-rich nanoscale domains in Sc/V-Mn/Sc and a distinct morphological transition above 700 °C during Ni diffusion in Cr/Cu-Ni/Cr films.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.37864v1",
+      "title": "Predicting Correlated Disordered Nanowire Networks from Local to Global Heterogeneity",
+      "url": "https://arxiv.org/abs/2612.37864v1",
+      "date": "2026-12-22",
+      "summary": "This study aims to predict the macroscopic organization of materials with correlated disorder across length scales. The authors introduce a graph-theoretical framework applied to silver nanowire networks that captures scale-dependent topological relationships. This graph-growth model accurately reconstructs large-area networks from limited electron microscopy data and predicts the size distribution and occurrence of rare mesoscale defects.",
       "tags": [
         "cond-mat-mtrl-sci"
       ]
