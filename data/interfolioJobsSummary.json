@@ -1,8 +1,8 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.5-flash-lite",
-    "generatedAt": "2026-12-24T00:30:19-05:00",
+    "model": "gemini-4-hydrogen",
+    "generatedAt": "2026-12-25T00:29:18-05:00",
     "source": "Interfolio Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from public Interfolio job pages.",
@@ -11,75 +11,15 @@
   },
   "items": [
     {
-      "id": "apply-199312",
-      "title": "Assistant Professor of Pediatric Plastic Surgery (Tenure) (CHOP)",
-      "url": "https://apply.interfolio.com/199312",
-      "date": "2026-12-23",
-      "location": "University of Pennsylvania: Perelman School of Medicine - Surgery at Philadelphia, PA",
+      "id": "apply-199560",
+      "title": "Assistant/Associate Professor of Radiological Sciences (CT Scientist)",
+      "url": "https://apply.interfolio.com/199560",
+      "date": "2026-12-24",
+      "location": "Columbia University in the City of New York: Radiology at 02",
       "description": "",
       "fitScore": 0,
       "isNew": true,
       "keywords": []
-    },
-    {
-      "id": "apply-199346",
-      "title": "Assistant Professor without tenure (WOT), Department of Pediatrics, The Center for Child Health, Behavior and Development (CCHBD)",
-      "url": "https://apply.interfolio.com/199346",
-      "date": "2026-12-23",
-      "location": "University of Washington: Pediatrics, Developmental Medicine at Seattle, WA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199439",
-      "title": "Assistant/Associate Professor of Clinical Practice, Ambulatory Care Provider, General Internal Medicine",
-      "url": "https://apply.interfolio.com/199439",
-      "date": "2026-12-23",
-      "location": "University of Washington: Medicine, General Internal Medicine at Seattle, WA",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199566",
-      "title": "Faculty Associate: Master of Healthcare Innovation and Health Care Innovation",
-      "url": "https://apply.interfolio.com/199566",
-      "date": "2026-12-23",
-      "location": "Arizona State University: Edson College of Nursing and Health Innovation at Downtown Phoenix Campus",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199572",
-      "title": "Transplant Faculty",
-      "url": "https://apply.interfolio.com/199572",
-      "date": "2026-12-23",
-      "location": "Vanderbilt University School of Medicine: Department of Medicine: Nephrology and Hypertension at Nashville, TN",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
-    {
-      "id": "apply-199521",
-      "title": "Tenure-Track Faculty Position in AI for Scientific Discovery",
-      "url": "https://apply.interfolio.com/199521",
-      "date": "2026-12-22",
-      "location": "Johns Hopkins University at Baltimore, MD, US",
-      "description": "Developing AI and machine learning methods to analyze structure-property relationships from microscopy and materials characterization data.",
-      "fitScore": 2,
-      "isNew": true,
-      "keywords": [
-        "AI",
-        "materials science",
-        "microscopy",
-        "structure-property relationships"
-      ]
     },
     {
       "id": "apply-198738",
@@ -146,6 +86,77 @@
       "fitScore": 0,
       "isNew": false,
       "keywords": []
+    },
+    {
+      "id": "apply-199312",
+      "title": "Assistant Professor of Pediatric Plastic Surgery (Tenure) (CHOP)",
+      "url": "https://apply.interfolio.com/199312",
+      "date": "2026-12-23",
+      "location": "University of Pennsylvania: Perelman School of Medicine - Surgery at Philadelphia, PA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199346",
+      "title": "Assistant Professor without tenure (WOT), Department of Pediatrics, The Center for Child Health, Behavior and Development (CCHBD)",
+      "url": "https://apply.interfolio.com/199346",
+      "date": "2026-12-23",
+      "location": "University of Washington: Pediatrics, Developmental Medicine at Seattle, WA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199439",
+      "title": "Assistant/Associate Professor of Clinical Practice, Ambulatory Care Provider, General Internal Medicine",
+      "url": "https://apply.interfolio.com/199439",
+      "date": "2026-12-23",
+      "location": "University of Washington: Medicine, General Internal Medicine at Seattle, WA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199566",
+      "title": "Faculty Associate: Master of Healthcare Innovation and Health Care Innovation",
+      "url": "https://apply.interfolio.com/199566",
+      "date": "2026-12-23",
+      "location": "Arizona State University: Edson College of Nursing and Health Innovation at Downtown Phoenix Campus",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199572",
+      "title": "Transplant Faculty",
+      "url": "https://apply.interfolio.com/199572",
+      "date": "2026-12-23",
+      "location": "Vanderbilt University School of Medicine: Department of Medicine: Nephrology and Hypertension at Nashville, TN",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199521",
+      "title": "Tenure-Track Faculty Position in AI for Scientific Discovery",
+      "url": "https://apply.interfolio.com/199521",
+      "date": "2026-12-22",
+      "location": "Johns Hopkins University at Baltimore, MD, US",
+      "description": "Developing AI and machine learning methods to analyze structure-property relationships from microscopy and materials characterization data.",
+      "fitScore": 2,
+      "isNew": false,
+      "keywords": [
+        "AI",
+        "materials science",
+        "microscopy",
+        "structure-property relationships"
+      ]
     },
     {
       "id": "apply-199505",
