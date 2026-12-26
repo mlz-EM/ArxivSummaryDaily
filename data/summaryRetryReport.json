@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T00:54:33-05:00",
-  "runId": "51730676332",
+  "generatedAt": "2026-12-26T00:52:50-05:00",
+  "runId": "51901873477",
   "complete": true,
   "remainingQueued": {
     "Chronicle": 0,
@@ -12,18 +12,16 @@
   "stopReason": "",
   "rounds": [],
   "runtime": {
-    "runId": "51730676332",
-    "startedAt": 1798176553.9965737,
+    "runId": "51901873477",
+    "startedAt": 1798262853.3595054,
     "requests": {
-      "gemini-4-hydrogen": 3,
-      "gemini-3.8-flash": 2,
-      "gemini-3.6-flash": 2,
-      "gemini-3.5-flash-lite": 1
-    },
-    "serviceFailures": {
       "gemini-4-hydrogen": 2,
       "gemini-3.8-flash": 2,
       "gemini-3.6-flash": 1
+    },
+    "serviceFailures": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.8-flash": 1
     }
   }
 }

@@ -2,7 +2,7 @@
   "header": {
     "title": "Basic Info",
     "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-25T00:29:18-05:00",
+    "generatedAt": "2026-12-26T00:30:24-05:00",
     "source": "Interfolio Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from public Interfolio job pages.",
@@ -10,17 +10,6 @@
     ]
   },
   "items": [
-    {
-      "id": "apply-199560",
-      "title": "Assistant/Associate Professor of Radiological Sciences (CT Scientist)",
-      "url": "https://apply.interfolio.com/199560",
-      "date": "2026-12-24",
-      "location": "Columbia University in the City of New York: Radiology at 02",
-      "description": "",
-      "fitScore": 0,
-      "isNew": true,
-      "keywords": []
-    },
     {
       "id": "apply-198738",
       "title": "Faculty Teacher-Scholar Awards (FTSA) - Spring 2027",
@@ -82,6 +71,17 @@
       "url": "https://apply.interfolio.com/198906",
       "date": "2027-01-01",
       "location": "Tufts University: Tufts School of Dental Medicine at Boston, MA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199560",
+      "title": "Assistant/Associate Professor of Radiological Sciences (CT Scientist)",
+      "url": "https://apply.interfolio.com/199560",
+      "date": "2026-12-24",
+      "location": "Columbia University in the City of New York: Radiology at 02",
       "description": "",
       "fitScore": 0,
       "isNew": false,

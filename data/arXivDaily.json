@@ -1,15 +1,25 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-25T00:29:13-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2026-12-26T00:30:23-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 552 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 553 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.41179v1",
+      "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
+      "url": "https://arxiv.org/abs/2612.41179v1",
+      "date": "2026-12-24",
+      "summary": "This study develops a semi-open gas cell for environmental scanning transmission electron microscopy to enable simultaneous secondary electron and STEM imaging at near-atmospheric pressures. The system achieves a five-order-of-magnitude local pressure enhancement, successfully capturing dynamic reaction phenomena during hematite reduction and magnetite oxidation that are inaccessible under conventional low-pressure conditions.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.39161v1",
       "title": "Interfacial control of polar distortions in a ferromagnetic metal",
