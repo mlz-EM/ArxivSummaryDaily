@@ -1,29 +1,18 @@
 {
-  "generatedAt": "2026-12-26T00:33:38-05:00",
-  "model": "gemini-3.6-flash",
-  "runId": "51901873477",
+  "generatedAt": "2026-12-27T00:25:11-05:00",
+  "model": "gemini-4-hydrogen",
+  "runId": "52061745074",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.6-flash"
+    "gemini-4-hydrogen"
   ],
-  "modelFallbacks": [
-    {
-      "model": "gemini-4-hydrogen",
-      "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.8-flash"
-    },
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash network request failed; cooling down before retrying unresolved work.",
-      "nextModel": "gemini-3.6-flash"
-    }
-  ],
-  "inputJobs": 10,
+  "modelFallbacks": [],
+  "inputJobs": 2,
   "alreadyProcessed": 0,
   "prefiltered": 0,
   "prefilterReasons": {},
-  "accepted": 1,
-  "rejected": 9,
+  "accepted": 0,
+  "rejected": 2,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
