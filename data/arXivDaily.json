@@ -1,15 +1,35 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-28T00:29:43-05:00",
+    "model": "gemini-3.6-flash",
+    "generatedAt": "2026-12-29T00:30:24-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 553 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 555 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.42513v1",
+      "title": "Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper",
+      "url": "https://arxiv.org/abs/2612.42513v1",
+      "date": "2026-12-26",
+      "summary": "This study aims to overcome the strength-ductility trade-off in Al-Cu alloys using heterogeneous precipitation hardening via high-pressure torsion (HPT). The authors find that HPT fragmenting intermetallics into micro- and nanoscale particles forms heterogeneous hard and soft zones in Al-1 at% Cu, achieving a high strength of 605 MPa with 5% uniform elongation through back-stress mechanisms.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.42027v1",
+      "title": "Orientational disorder of local polarization tracks piezoelectricity in (K,Na)NbO3-based lead-free ceramics",
+      "url": "https://arxiv.org/abs/2612.42027v1",
+      "date": "2026-12-25",
+      "summary": "This paper aims to understand why chemically modified (K,Na)NbO3-based lead-free ceramics with similar average structures exhibit different piezoelectric responses. The study reveals that the orientational disorder of local polarization directly correlates with piezoelectric performance, driven primarily by the broadening of B-site (Nb) off-centering directions rather than changes in off-centering magnitude.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.41179v1",
       "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
