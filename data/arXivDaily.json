@@ -1,15 +1,36 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-29T00:30:24-05:00",
+    "model": "gemini-4-hydrogen",
+    "generatedAt": "2026-12-30T00:31:00-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 555 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 557 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.46703v1",
+      "title": "Ultrafast Free-Electron Spatiotemporal Vortices via Matched Space-Time Lensing",
+      "url": "https://arxiv.org/abs/2612.46703v1",
+      "date": "2026-12-29",
+      "summary": "The authors theoretically develop a matched space-time lensing scheme to generate and focus free-electron spatiotemporal vortices in an electron microscope. Using a chirped spatiotemporal optical vortex in PINEM as a time lens and matching magnetic and temporal focal distances aligns both foci at the sample plane, yielding tunable transverse orbital angular momentum parallel to the surface.",
+      "tags": [
+        "quant-ph",
+        "physics-optics"
+      ]
+    },
+    {
+      "id": "arxiv-2612.44433v1",
+      "title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+      "url": "https://arxiv.org/abs/2612.44433v1",
+      "date": "2026-12-28",
+      "summary": "This study investigates layered alpha-In2Se3 as a ferroelastic semiconducting platform for shear-driven electronic functionalities. It demonstrates a record piezoelectric shear coefficient (d15 = 2800 pm/V), where modest electric fields induce reversible martensitic phase transitions via interlayer sliding, moire formation, and intralayer shear, generating gate-tunable negative differential resistance and electromechanical instabilities in transistors.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
     {
       "id": "arxiv-2612.42513v1",
       "title": "Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper",

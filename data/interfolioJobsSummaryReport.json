@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:30:32-05:00",
+  "generatedAt": "2026-12-30T00:34:52-05:00",
   "model": "gemini-3.6-flash",
-  "runId": "52455251033",
+  "runId": "52685520017",
   "summaryPasses": 1,
   "modelsUsed": [
     "gemini-3.6-flash"
@@ -9,7 +9,7 @@
   "modelFallbacks": [
     {
       "model": "gemini-4-hydrogen",
-      "reason": "gemini-4-hydrogen network request failed; cooling down before retrying unresolved work.",
+      "reason": "gemini-4-hydrogen temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "nextModel": "gemini-3.8-flash"
     },
     {
