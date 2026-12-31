@@ -1,15 +1,26 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2026-12-30T00:31:00-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-31T00:27:04-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 557 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 559 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.47993v1",
+      "title": "Spatiotemporal free-electron vortices",
+      "url": "https://arxiv.org/abs/2612.47993v1",
+      "date": "2026-12-30",
+      "summary": "Proposes an all-optical scheme to generate and characterize spatiotemporal electron vortices (STEVs) in an ultrafast electron microscope. By coupling electron pulses to spatiotemporal optical vortices via a tilted dielectric membrane, optical phase singularities are transferred to electron energy sidebands, successfully creating robust, tunable-order coherence vortices confirmed through interferometric readout simulations.",
+      "tags": [
+        "physics-optics",
+        "cond-mat-mes-hall"
+      ]
+    },
     {
       "id": "arxiv-2612.46703v1",
       "title": "Ultrafast Free-Electron Spatiotemporal Vortices via Matched Space-Time Lensing",
@@ -19,6 +30,17 @@
       "tags": [
         "quant-ph",
         "physics-optics"
+      ]
+    },
+    {
+      "id": "arxiv-2612.47413v1",
+      "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+      "url": "https://arxiv.org/abs/2612.47413v1",
+      "date": "2026-12-29",
+      "summary": "Demonstrates the heteroepitaxial integration of erbium-doped calcium tungstate (CaWO4) thin films on (001)-oriented silicon using a thin epitaxial yttria-stabilized zirconia (YSZ) buffer layer. Using molecular beam epitaxy, X-ray, and electron microscopy studies, the work confirms proper epitaxial registry and crystalline structure, while showing that varying strain profiles cause shifts in erbium emission lines.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "physics-app-ph"
       ]
     },
     {

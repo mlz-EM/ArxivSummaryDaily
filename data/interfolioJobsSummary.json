@@ -1,8 +1,8 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-3.6-flash",
-    "generatedAt": "2026-12-30T00:34:52-05:00",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-12-31T00:27:05-05:00",
     "source": "Interfolio Faculty Jobs",
     "notes": [
       "This report contains AI-filtered academic positions discovered from public Interfolio job pages.",
@@ -11,11 +11,33 @@
   },
   "items": [
     {
-      "id": "apply-199609",
-      "title": "Assistant Professor of Biostatistics/Statistics, Mathematical Sciences",
-      "url": "https://apply.interfolio.com/199609",
-      "date": "2026-12-29",
-      "location": "University of Montana: Mathematical Sciences at Missoula, MT, United States",
+      "id": "apply-199615",
+      "title": "Assistant or Associate Professor without tenure (WOT), Pediatric General Neurologist, Neurology",
+      "url": "https://apply.interfolio.com/199615",
+      "date": "2027-01-01",
+      "location": "University of Washington: Neurology at Seattle, Washington",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199638",
+      "title": "ED Radiologist Remote Faculty Position: Evenings Only",
+      "url": "https://apply.interfolio.com/199638",
+      "date": "2026-12-30",
+      "location": "NYU Grossman School of Medicine: Radiology at Remote",
+      "description": "",
+      "fitScore": 0,
+      "isNew": true,
+      "keywords": []
+    },
+    {
+      "id": "apply-199639",
+      "title": "Thoracic Imaging Faculty Positions — On-Site, Hybrid, or Fully Remote (FROM ANY STATE IN THE US) — Build Your Ideal Academic Career at NYU Langone Health.",
+      "url": "https://apply.interfolio.com/199639",
+      "date": "2026-12-30",
+      "location": "NYU Grossman School of Medicine: Radiology at Remote",
       "description": "",
       "fitScore": 0,
       "isNew": true,
@@ -82,6 +104,17 @@
       "url": "https://apply.interfolio.com/198906",
       "date": "2027-01-01",
       "location": "Tufts University: Tufts School of Dental Medicine at Boston, MA",
+      "description": "",
+      "fitScore": 0,
+      "isNew": false,
+      "keywords": []
+    },
+    {
+      "id": "apply-199609",
+      "title": "Assistant Professor of Biostatistics/Statistics, Mathematical Sciences",
+      "url": "https://apply.interfolio.com/199609",
+      "date": "2026-12-29",
+      "location": "University of Montana: Mathematical Sciences at Missoula, MT, United States",
       "description": "",
       "fitScore": 0,
       "isNew": false,
