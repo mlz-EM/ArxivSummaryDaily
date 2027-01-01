@@ -1,43 +1,27 @@
 {
-  "generatedAt": "2026-12-31T00:27:05-05:00",
-  "model": "gemini-3.5-flash-lite",
-  "runId": "52907412576",
+  "generatedAt": "2027-01-01T00:26:03-05:00",
+  "model": "gemini-4-hydrogen",
+  "runId": "53093437313",
   "summaryPasses": 1,
   "modelsUsed": [
-    "gemini-3.5-flash-lite"
+    "gemini-4-hydrogen"
   ],
-  "modelFallbacks": [
-    {
-      "model": "gemini-4-hydrogen",
-      "reason": "gemini-4-hydrogen network request failed; cooling down before retrying unresolved work.",
-      "nextModel": "gemini-3.8-flash"
-    },
-    {
-      "model": "gemini-3.8-flash",
-      "reason": "gemini-3.8-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.6-flash"
-    },
-    {
-      "model": "gemini-3.6-flash",
-      "reason": "gemini-3.6-flash temporarily unavailable (HTTP 503); remaining work deferred. This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "nextModel": "gemini-3.5-flash-lite"
-    }
-  ],
-  "inputJobs": 3,
+  "modelFallbacks": [],
+  "inputJobs": 2,
   "alreadyProcessed": 0,
   "prefiltered": 1,
   "prefilterReasons": {
     "clinical_or_health": 1
   },
   "accepted": 0,
-  "rejected": 2,
+  "rejected": 1,
   "unsummarized": 0,
   "complete": true,
   "stopReason": "",
   "pendingJobs": [],
   "prefilterExamples": [
     {
-      "url": "https://apply.interfolio.com/199615",
+      "url": "https://apply.interfolio.com/199641",
       "reason": "clinical_or_health"
     }
   ]
