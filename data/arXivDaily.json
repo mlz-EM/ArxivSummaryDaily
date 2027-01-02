@@ -1,15 +1,46 @@
 {
   "header": {
     "title": "Basic Info",
-    "model": "gemini-4-hydrogen",
-    "generatedAt": "2027-01-01T00:25:59-05:00",
+    "model": "gemini-3.8-flash",
+    "generatedAt": "2027-01-02T00:28:44-05:00",
     "source": "TTAP Daily Feed",
     "notes": [
-      "This report includes the most recent 559 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
+      "This report includes the most recent 562 arXiv papers related to the keyword \"(all:\"ptychography\" OR all:\"electron microscopy\")\".",
       "This page is powered by [ArxivSummaryDaily](https://github.com/dong-zehao/ArxivSummaryDaily)."
     ]
   },
   "items": [
+    {
+      "id": "arxiv-2612.50740v1",
+      "title": "QPty: A high-performance software package for efficient and robust electron ptychography",
+      "url": "https://arxiv.org/abs/2612.50740v1",
+      "date": "2026-12-31",
+      "summary": "This paper introduces QPty, a CUDA C/C++ package designed to overcome computational bottlenecks and experimental uncertainties in multislice electron ptychography. Benchmarks show it accelerates iteration rates by up to 44.8 times while significantly reducing GPU memory use. It achieves 20 pm lateral resolution and enables near-real-time reconstruction on consumer GPUs, advancing accessible atomic-scale 3D characterization.",
+      "tags": [
+        "cond-mat-mtrl-sci",
+        "physics-data-an"
+      ]
+    },
+    {
+      "id": "arxiv-2612.49797v1",
+      "title": "Language models infer atomic structures from multimodal characterization data",
+      "url": "https://arxiv.org/abs/2612.49797v1",
+      "date": "2026-12-31",
+      "summary": "The authors introduce CharacterizationBench to evaluate multimodal language and vision-language models on determining complete crystal structures from characterization data. They find that providing space group information boosts structural prediction accuracy by a median of 17 percentage points, significantly outperforming individual experimental inputs, with X-ray diffraction and electron microscopy providing the strongest constraints for structure generation.",
+      "tags": [
+        "cond-mat-mtrl-sci"
+      ]
+    },
+    {
+      "id": "arxiv-2612.49676v1",
+      "title": "Axial polariton dispersion reveals diameter-dependent exciton-photon coupling in individual WS2 nanotubes",
+      "url": "https://arxiv.org/abs/2612.49676v1",
+      "date": "2026-12-31",
+      "summary": "This study uses STEM with monochromated electron energy-loss spectroscopy to probe axial polariton dispersion and determine intrinsic exciton-photon coupling in individual WS2 nanotubes. The authors find that Rabi splitting appears only above an 80 nm diameter, showing a nonmonotonic coupling strength that peaks at 219 meV at 115 nm, enabling cavity-free exciton-photon coupling control.",
+      "tags": [
+        "cond-mat-mes-hall"
+      ]
+    },
     {
       "id": "arxiv-2612.47993v1",
       "title": "Spatiotemporal free-electron vortices",
